@@ -52,6 +52,7 @@ pair 7C:9E:BD:DE:AD:BE
 spoof 12:34:56:78:9A:BC
 sniff
 server My-BLE-Device
+server
 keyboard Hello world
 mouse 10 5
 mouse click
