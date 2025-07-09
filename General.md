@@ -18,7 +18,7 @@ They are used to manage the firmware, control settings, or switch modes.
 
 ## 📝 Notes
 
-- You can type `mode` or `m without arguments to select the current mode. You can also type `m uart` or `mode I2C`.
+- You can type `mode` or `m` without arguments to select the current mode. You can also type `m uart` or `mode I2C`.
 - You can type `mode` without arguments to see the current mode.
 - The `P` and `p` commands **enable or disable pull-up resistors intelligently**, based on the currently active mode.
 - The behavior is context-sensitive and applies only to relevant pins:
