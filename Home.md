@@ -24,5 +24,5 @@ Each section describes the purpose, syntax, and examples for using the commands 
 
 ## Other Ressources
 - [Connect to Serial](Serial)
-- [Instructions syntax](Instructions)
+- [Instructions Syntax](Instructions)
 - [Using Python with Bus Pirate](Python)
