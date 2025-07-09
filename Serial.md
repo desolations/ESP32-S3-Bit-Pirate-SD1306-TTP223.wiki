@@ -26,7 +26,6 @@ Whether you're using Windows, macOS, or Linux, several tools are available to op
 - Friendly interface and customizable.
 
 ### 🔄 Alternatives:
-- **Serial** (commercial): [https://www.decisivetactics.com/products/serial/](https://www.decisivetactics.com/products/serial/)
 - **screen** in terminal:
   ```bash
   screen /dev/tty.usbserial-XXXX 115200
