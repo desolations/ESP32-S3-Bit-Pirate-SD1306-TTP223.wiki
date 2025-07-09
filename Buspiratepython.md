@@ -35,12 +35,23 @@ with serial.Serial(PORT, BAUDRATE, timeout=1) as ser:
     # Give device time to reset if needed
     time.sleep(2)
 
-    # Send a command (e.g., enter 1WIRE mode)
+    # Wake up the Bus Pirate: send any random character
+    # This will trigger the welcome banner
+    ser.write(b"\n")  # or any character
+    time.sleep(0.5)
+
+    # Read and print welcome message
+    while ser.in_waiting:
+        print(ser.readline().decode(errors="ignore").strip())
+
+    # Example command (e.g., enter WiFi mode)
     ser.write(b"m wifi\n")
+    time.sleep(0.2)
 
     # Read response
     while ser.in_waiting:
         print(ser.readline().decode(errors="ignore").strip())
+
 ```
 
 ## 💡 Tips
