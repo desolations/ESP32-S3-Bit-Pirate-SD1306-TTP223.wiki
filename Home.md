@@ -21,4 +21,8 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [BLUETOOTH](BLUETOOTH)
 - [WIFI](WIFI)
 - [JTAG](JTAG)
-- [Instructions](Instructions)
+
+## Other Ressources
+- [Connect to Serial](Serial)
+- [Instructions syntax](instructions)
+- [Using Python with bus pirate](Buspiratepython)
