@@ -3,7 +3,7 @@
 This wiki provides a detailed explanation of **all available commands**, organized by mode.  
 Each section describes the purpose, syntax, and examples for using the commands effectively.
 
-## 🔧 Available Modes
+## Available Modes
 
 - [General Commands](General)
 - [HiZ](HiZ)
