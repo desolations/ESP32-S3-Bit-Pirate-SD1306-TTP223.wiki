@@ -1,0 +1,48 @@
+# UART Mode
+
+UART mode allows communication over a standard serial interface using TX/RX pins.  
+This mode is useful for probing unknown serial devices, sending and receiving data, or bridging traffic.
+
+---
+
+## 🧩 Commands
+
+| Command                | Description                                                                 |
+|------------------------|-----------------------------------------------------------------------------|
+| `scan`                | Attempts to detect the correct baud rate using known probe strings          |
+| `ping`                | Sends probes and collects replies to test if a UART device is responsive    |
+| `read`                | Continuously reads from UART until [ENTER] is pressed                       |
+| `write <text>`        | Sends the specified text to the connected device over UART                  |
+| `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)                |
+| `glitch`              | Placeholder for future glitch-based timing attacks (not yet implemented)    |
+| `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
+| `['Hello' r:64] ...`  | Sends custom instruction sequences using bytecode-like syntax               |
+
+---
+
+## 📝 Notes
+
+- `scan` uses entropy and ASCII analysis to guess baudrate automatically.
+- `ping` sends predefined probes and analyzes responses to detect UART activity.
+- `bridge` connects the terminal input/output to the device in real-time. Press any ESP32 button to stop.
+- `config` supports full UART parameter customization:
+  - RX/TX pins
+  - Baudrate
+  - Data bits (5–8)
+  - Parity (None, Even, Odd)
+  - Stop bits (1 or 2)
+  - Inversion (for certain logic-level devices)
+- The custom instruction syntax (`['Hello' r:64]`) lets you build sequences of writes, delays, and reads manually.
+
+---
+
+## 📌 Example Usage
+
+```bash
+mode uart
+config                 # Configure pins and settings
+scan                   # Try to find the right baud rate
+write Hello            # Send text manually
+read                   # View device output
+bridge                 # Real-time serial passthrough
+['AT' r:64]            # Send 'AT' and read 64 bytes
