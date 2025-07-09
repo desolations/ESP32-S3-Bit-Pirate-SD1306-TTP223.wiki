@@ -1,7 +1,6 @@
 # HiZ Mode (High Impedance)
 
-This is the **default mode** when the firmware starts.  
-All I/O pins are placed in a high-impedance (Hi-Z) state, effectively disconnected from the circuit.
+This is the **default mode** when the firmware starts.
 
 ---
 
@@ -21,9 +20,10 @@ You can still use global commands like:
 
 ## 📝 Notes
 
-- This mode is useful as a **safe idle state** — no pins are driven, avoiding unintended interaction with circuits.
-- Switching to a new mode automatically leaves HiZ and reconfigures the pins accordingly.
-- The `P` and `p` commands have **no practical effect** in HiZ mode since no pins are active.
+> ⚠️ **Note on ESP32 hardware limitations**:
+> The term **HiZ** comes from the original Bus Pirate, where pins could be fully tri-stated.  
+> On the ESP32, there is **no true "disconnected" state** — instead, we configure all pins as inputs with no pull-up or pull-down resistors.
+
 
 ---
 
