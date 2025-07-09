@@ -1,70 +1,64 @@
-# 🔌 Connecting to the ESP32 Bus Pirate via Serial
+# Serial Connection Guide
 
-This guide explains how to connect to the ESP32 Bus Pirate using a serial interface across different operating systems.
+This guide explains how to connect to the ESP32 Bus Pirate using a serial terminal on your computer.  
+Whether you're using Windows, macOS, or Linux, several tools are available to open a serial port and interact with the CLI.
 
 ---
 
 ## 🪟 Windows
 
-### Recommended Tool: [Tera Term](https://osdn.net/projects/ttssh2/releases/)
+### ✅ Recommended: [**PuTTY**](https://www.putty.org/)
+- Free, open-source, lightweight.
+- Supports serial (COMx) mode easily.
+- Simple raw text display for command-line interaction.
 
-1. Download and install **Tera Term**.
-2. Launch it and select the correct COM port.
-3. Set the **baud rate** to `115200` and other settings to:
-   - Data: 8 bit
-   - Parity: None
-   - Stop: 1 bit
-   - Flow control: None
-4. Press **Enter** once connected to "wake" the Bus Pirate.
-5. You should see the welcome banner.
-
----
-
-## 🐧 Linux
-
-### Recommended Tool: `minicom`
-
-1. Install minicom:
-   ```bash
-   sudo apt install minicom
-   ```
-2. Open it:
-   ```bash
-   sudo minicom -D /dev/ttyUSB0 -b 115200
-   ```
-3. If needed, configure:
-   ```bash
-   sudo minicom -s
-   ```
-4. Press any key to wake the Bus Pirate.
-
-#### Alternative: `screen`
-```bash
-screen /dev/ttyUSB0 115200
-```
+### 🔄 Alternatives:
+- [**CoolTerm**](https://freeware.the-meiers.org/) — Visual, easy to configure.
+- [**RealTerm**](https://realterm.sourceforge.net/) — Advanced features, older UI.
+- [**YAT (Yet Another Terminal)**](https://sourceforge.net/projects/y-a-terminal/) — Clean and MCU-friendly.
 
 ---
 
 ## 🍎 macOS
 
-### Recommended Tool: `screen`
+### ✅ Recommended: [**CoolTerm**](https://freeware.the-meiers.org/)
+- Auto-detects USB serial ports (CH340, CP210x, FTDI, etc.).
+- Friendly interface and customizable.
 
-1. Open Terminal.
-2. Identify the serial port:
-   ```bash
-   ls /dev/tty.*
-   ```
-3. Connect using `screen`:
-   ```bash
-   screen /dev/tty.usbserial-XXXXX 115200
-   ```
-4. Press **Enter** to wake up the Bus Pirate.
-
-#### Exit screen:
-Press `Ctrl + A`, then `K`, then confirm with `y`.
+### 🔄 Alternatives:
+- **Serial** (commercial): [https://www.decisivetactics.com/products/serial/](https://www.decisivetactics.com/products/serial/)
+- **screen** in terminal:
+  ```bash
+  screen /dev/tty.usbserial-XXXX 115200
+  ```
 
 ---
 
-## ℹ️ Tip
+## 🐧 Linux
 
-If you see nothing after connecting, try pressing **Enter** or sending any character — this will wake the device and trigger its welcome prompt.
+### ✅ Recommended: `screen` or `minicom`
+
+#### 📦 `screen`
+- Pre-installed on most distros.
+- Simple to use:
+  ```bash
+  screen /dev/ttyUSB0 115200
+  ```
+
+#### 🧩 `minicom`
+- Configurable with menus.
+- First time setup: run `sudo minicom -s`
+
+### 🔄 Alternatives:
+- **gtkterm**
+- **CuteCom**
+- **PuTTY for Linux**
+
+---
+
+## ℹ️ Tips
+
+- Make sure to select the correct serial port (e.g. `COM3`, `/dev/ttyUSB0`, or `/dev/tty.usbserial-*`).
+- Use **115200 baud rate**, 8 data bits, no parity, 1 stop bit.
+- If you don’t see the welcome message, **send any key** to “wake” the Bus Pirate and trigger the banner.
+
