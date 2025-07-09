@@ -10,6 +10,7 @@ It supports sniffing, configuration, and accessing SPI flash chips — though mo
 | Command               | Description                                |
 |------------------------|--------------------------------------------|
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
+| `sdcard`               | Monitor SD card operations  [NYI]          |
 | `flash probe`         | Detect and identify attached flash chip [NYI] |
 | `flash read`          | Read data from SPI flash [NYI]             |
 | `flash write`         | Write data to SPI flash [NYI]              |
