@@ -21,7 +21,7 @@ It’s useful for testing, probing and debugging.
 
 ## 📝 Notes
 
-- All pin numbers must be valid GPIOs (e.g., avoid GPIOs 6-11 reserved for flash).
+- All pin numbers must be valid GPIOs.
 - PWM uses `ledcWrite()` and supports 8-bit resolution (0–255).
 - `sniff` will log every rising/falling edge of the pin.
 - `reset` also detaches any PWM channel previously attached.
