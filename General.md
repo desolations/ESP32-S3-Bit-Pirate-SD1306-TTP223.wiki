@@ -1,4 +1,4 @@
-# ⚙️ General Commands
+# General Commands
 
 These commands are available globally, regardless of the active mode.  
 They are used to manage the firmware, control settings, or switch modes.
