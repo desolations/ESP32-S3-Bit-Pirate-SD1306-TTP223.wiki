@@ -7,6 +7,8 @@ M5Stick users must use the `connect <ssid> <password>` command via the terminal 
 
 The credentials will be **saved automatically** to enable future use of the Web CLI mode.
 
+⚠️ Wi-Fi Warning: Avoid using Wi-Fi commands (like disconnect, ap, or reset) while connected via Web CLI, it will break the connection.
+
 ---
 
 ## 🧩 Commands
