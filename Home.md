@@ -26,7 +26,7 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [WIFI](WIFI)
 - [JTAG](JTAG)
 
-## Other Ressources
+## Other Resources
 - [Connect to Serial](Serial)
 - [Instructions Syntax](Instructions)
 - [Using Python with Bus Pirate](Python)
