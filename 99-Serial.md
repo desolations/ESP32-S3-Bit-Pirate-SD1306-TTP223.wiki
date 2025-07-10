@@ -7,6 +7,12 @@ Whether you're using Windows, macOS, or Linux, several tools are available to op
 
 ## 🪟 Windows
 
+### 🔁 Find the COM port
+Open Device Manager and look under Ports (COM & LPT).
+You’ll see something like:
+
+``USB Serial Device (COM3)``
+
 ### ✅ Recommended: [**PuTTY**](https://www.putty.org/)
 - Free, open-source, lightweight.
 - Supports serial (COMx) mode easily.
@@ -21,6 +27,21 @@ Whether you're using Windows, macOS, or Linux, several tools are available to op
 
 ## 🍎 macOS
 
+### 🔁 Find the COM port
+
+In a terminal, run:
+
+```bash
+ls /dev/tty.usb*
+```
+
+You may see something like:
+
+```bash
+/dev/tty.usbserial-0001
+```
+
+
 ### ✅ Recommended: [**CoolTerm**](https://freeware.the-meiers.org/)
 - Auto-detects USB serial ports (CH340, CP210x, FTDI, etc.).
 - Friendly interface and customizable.
@@ -34,6 +55,21 @@ Whether you're using Windows, macOS, or Linux, several tools are available to op
 ---
 
 ## 🐧 Linux
+
+### 🔁 Find the COM port
+In a terminal, run:
+
+```bash
+ls /dev/ttyUSB*
+ls /dev/ttyACM*
+```
+
+You may see something like:
+
+```bash
+/dev/ttyUSB0
+```
+
 
 ### ✅ Recommended: `screen` or `minicom`
 
