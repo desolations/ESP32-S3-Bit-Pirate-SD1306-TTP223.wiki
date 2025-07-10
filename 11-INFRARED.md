@@ -13,7 +13,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `send <dev> <sub> <cmd>`        | Send an IR command with current protocol, device, sub-device and command    |
 | `receive`                       | Listen for incoming IR signal and decode it                                 |
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
-| `devicebgone`                   | Send a sequence of IR commands to power off TVs using known protocols       |
+| `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
 ---
