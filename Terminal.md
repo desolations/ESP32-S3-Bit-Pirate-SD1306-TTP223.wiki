@@ -1,4 +1,4 @@
-# Terminal
+# Terminal Selection
 
 The ESP32 Bus Pirate firmware supports **two main modes of interaction**:
 
