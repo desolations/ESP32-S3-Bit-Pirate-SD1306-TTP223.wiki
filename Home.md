@@ -3,6 +3,10 @@
 This wiki provides a detailed explanation of **all available commands**, organized by mode.  
 Each section describes the purpose, syntax, and examples for using the commands effectively.
 
+## Introduction
+
+- [Terminal Mode](Terminal)
+
 ## Available Modes
 
 - [General Commands](General)
