@@ -29,7 +29,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 
 ---
 
-## 📌 Notes
+## 📝 Notes
 
 - **connect** stores credentials in NVS for auto-reconnect after reboot.
 - **ap** will fallback to dual mode (AP + STA) if existing credentials are saved.
@@ -41,7 +41,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 
 ---
 
-## 📂 Example Usage
+## 📌 Example Usage
 
 ```bash
 mode wifi
