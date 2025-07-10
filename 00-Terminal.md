@@ -36,4 +36,4 @@ See the dedicated page about [Serial Connection](Serial)
 For example, if you're connected via WiFi and use the disconnect command, the browser terminal will close.
 Similarly using USB commands will end the USB Serial connection.
 
-💡 Tip: For features that generate a large amount of output — such as Bluetooth or I2C sniffers — it's recommended to use the Serial CLI over USB to avoid missing data in the Web terminal.
+💡 Tip: For features that generate a large amount of output — such as 1Wire or I2C sniffers — it's recommended to use the Serial CLI over USB to avoid missing data in the Web terminal.
