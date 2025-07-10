@@ -9,22 +9,22 @@ Each section describes the purpose, syntax, and examples for using the commands 
 
 ## 01 - Available Modes
 
-- [01-General Commands](01-General)
-- [02-HiZ](02-HiZ)
-- [03-1WIRE](03-1WIRE)
-- [04-UART](04-UART)
-- [05-HDUART](05-HDUART)
-- [06-I2C](06-I2C)
-- [07-SPI](07-SPI)
-- [08-2WIRE](08-2WIRE)
-- [09-3WIRE](09-3WIRE)
-- [10-DIO](10-DIO)
-- [11-LED](11-LED)
-- [12-INFRARED](12-INFRARED)
-- [13-USB](13-USB)
-- [14-BLUETOOTH](14-BLUETOOTH)
-- [15-WIFI](15-WIFI)
-- [16-JTAG](16-JTAG)
+- [01-HiZ](01-HiZ)
+- [02-1WIRE](02-1WIRE)
+- [03-UART](03-UART)
+- [04-HDUART](04-HDUART)
+- [05-I2C](05-I2C)
+- [06-SPI](06-SPI)
+- [07-2WIRE](07-2WIRE)
+- [08-3WIRE](08-3WIRE)
+- [09-DIO](09-DIO)
+- [10-LED](10-LED)
+- [11-INFRARED](11-INFRARED)
+- [12-USB](12-USB)
+- [13-BLUETOOTH](13-BLUETOOTH)
+- [14-WIFI](14-WIFI)
+- [15-JTAG](15-JTAG)
+- [16-General Commands](16-General)
 
 ## 99 - Other Resources
 
