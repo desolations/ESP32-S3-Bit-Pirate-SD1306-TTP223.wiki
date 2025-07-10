@@ -18,8 +18,3 @@ This mode provides access to JTAG-related utilities.
 
 
 ---
-
-## ⚠️ Limitations
-
-This mode is not yet implemented. Commands currently show placeholder messages.  
-"""
