@@ -1,7 +1,7 @@
 # HDUART Mode (Half-Duplex UART)
 
 This mode enables **half-duplex UART** communication, where TX and RX share a single data line.  
-Useful for devices using a single-wire serial protocol, such as some smart cards or IR modules.
+Useful for devices using a single-wire serial protocol, such as some smart cards.
 
 ---
 
