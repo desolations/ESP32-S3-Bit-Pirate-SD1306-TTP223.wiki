@@ -28,3 +28,10 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 ## Serial Connection
 
 See the dedicated page about [Serial Connection](Serial)
+
+## Note
+
+⚠️ Some commands can interrupt the current terminal session depending on your connection type.
+
+For example, if you're connected via WiFi and use the disconnect command, the browser terminal will close.
+Similarly using USB commands will end the USB Serial connection.
