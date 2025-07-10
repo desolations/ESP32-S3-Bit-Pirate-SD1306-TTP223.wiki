@@ -1,0 +1,30 @@
+# Terminal Mode
+
+The ESP32 Bus Pirate firmware supports **two main modes of interaction**:
+
+- 🖥️ **Serial CLI** – Connect over USB to send commands via a terminal.
+- 🌐 **Web CLI** – Connect via Wi-Fi and access a browser-based interface (no USB required).
+
+Both modes offer the same commands and features, but their setup differs depending on your device.
+
+
+
+## Getting Started with M5Stick
+
+Since the **M5Stick** has no built-in keyboard, you must:
+
+1. Connect to the device via **Serial** using USB.  
+2. Select WiFi mode and use the `connect <ssid> <password>` command to join your Wi-Fi.
+3. Restart the device and select **WiFi Web** mode to use the browser-based CLI.
+
+
+## Instant Setup with Cardputer
+
+The **M5Stack Cardputer** includes a built-in keyboard, so:
+
+- On first boot, you can **type your Wi-Fi credentials directly** on the device.
+- Once connected, it will launch the **Web CLI** immediately — no need for Serial.
+
+## Serial Connection
+
+See the dedicated page about [Serial Connection](wiki/Serial)
