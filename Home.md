@@ -3,30 +3,31 @@
 This wiki provides a detailed explanation of **all available commands**, organized by mode.  
 Each section describes the purpose, syntax, and examples for using the commands effectively.
 
-## Introduction
+## 00 - Introduction
 
-- [Terminal Selection](Terminal)
+- [00-Terminal Selection](00-Terminal)
 
-## Available Modes
+## 01 - Available Modes
 
-- [General Commands](General)
-- [HiZ](HiZ)
-- [1WIRE](1WIRE)
-- [UART](UART)
-- [HDUART](HDUART)
-- [I2C](I2C)
-- [SPI](SPI)
-- [2WIRE](2WIRE)
-- [3WIRE](3WIRE)
-- [DIO](DIO)
-- [LED](LED)
-- [INFRARED](INFRARED)
-- [USB](USB)
-- [BLUETOOTH](BLUETOOTH)
-- [WIFI](WIFI)
-- [JTAG](JTAG)
+- [01-General Commands](01-General)
+- [02-HiZ](02-HiZ)
+- [03-1WIRE](03-1WIRE)
+- [04-UART](04-UART)
+- [05-HDUART](05-HDUART)
+- [06-I2C](06-I2C)
+- [07-SPI](07-SPI)
+- [08-2WIRE](08-2WIRE)
+- [09-3WIRE](09-3WIRE)
+- [10-DIO](10-DIO)
+- [11-LED](11-LED)
+- [12-INFRARED](12-INFRARED)
+- [13-USB](13-USB)
+- [14-BLUETOOTH](14-BLUETOOTH)
+- [15-WIFI](15-WIFI)
+- [16-JTAG](16-JTAG)
 
-## Other Resources
-- [Connect to Serial](Serial)
-- [Instructions Syntax](Instructions)
-- [Using Python with Bus Pirate](Python)
+## 99 - Other Resources
+
+- [99-Connect to Serial](99-Serial)
+- [99-Instructions Syntax](99-Instructions)
+- [99-Using Python with Bus Pirate](99-Python)
