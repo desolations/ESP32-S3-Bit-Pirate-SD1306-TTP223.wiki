@@ -1,4 +1,4 @@
-# 🧪 Using Python with the ESP32 Bus Pirate
+# Using Python with the ESP32 Bus Pirate
 
 This page shows how to communicate with the ESP32 Bus Pirate using Python over a serial connection.
 
