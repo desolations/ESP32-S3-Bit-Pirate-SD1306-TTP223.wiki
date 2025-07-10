@@ -3,11 +3,11 @@
 This wiki provides a detailed explanation of **all available commands**, organized by mode.  
 Each section describes the purpose, syntax, and examples for using the commands effectively.
 
-## 00 - Introduction
+## Introduction
 
 - [00-Terminal Selection](00-Terminal)
 
-## 01 - Available Modes
+## Available Modes
 
 - [01-HiZ](01-HiZ)
 - [02-1WIRE](02-1WIRE)
@@ -26,7 +26,7 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [15-JTAG](15-JTAG)
 - [16-General Commands](16-General)
 
-## 99 - Other Resources
+## Other Resources
 
 - [99-Connect to Serial](99-Serial)
 - [99-Instructions Syntax](99-Instructions)
