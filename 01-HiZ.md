@@ -1,0 +1,33 @@
+# HiZ Mode (High Impedance)
+
+This is the **default mode** when the firmware starts.
+
+---
+
+## 🧩 Commands
+
+There are **no specific commands** available in HiZ mode.
+
+You can still use global commands like:
+
+| Command         | Description                        |
+|-----------------|------------------------------------|
+| `mode <name>`   | Switch to another mode             |
+| `help`          | Display available commands         |
+| `P`, `p`        | Pull-up management (has no effect) |
+
+---
+
+## 📝 Notes
+
+> ⚠️ **Note on ESP32 hardware limitations**:
+> The term **HiZ** comes from the original Bus Pirate, where pins could be fully tri-stated.  
+> On the ESP32, there is **no true "disconnected" state** — instead, we configure all pins as inputs with no pull-up or pull-down resistors.
+
+
+---
+
+## 📌 Example Usage
+
+```bash
+mode         # open mode selector
