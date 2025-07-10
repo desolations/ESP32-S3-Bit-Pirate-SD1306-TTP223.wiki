@@ -32,13 +32,6 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 - `keyboard`, `mouse`, and `mouse click` only work in server mode (BLE HID).
 - `reset` is useful to clear the Bluetooth state (e.g., before re-pairing or spoofing).
 - Keyboard and mouse actions follow standard HID protocol behavior.
-
----
-
-## ⚠️ Warnings
-
-- Some operations may require BLE support to be enabled on the ESP32.
-- Only one Bluetooth mode (Client or Server) can be active at a time.
 - **Bluetooth HID commands will not work unless `server` has been started** and a device is connected.
 
 ---
