@@ -5,7 +5,7 @@ Each section describes the purpose, syntax, and examples for using the commands 
 
 ## Introduction
 
-- [Terminal Interface](Terminal)
+- [Terminal Selection](Terminal)
 
 ## Available Modes
 
