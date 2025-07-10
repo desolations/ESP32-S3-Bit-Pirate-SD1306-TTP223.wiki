@@ -27,4 +27,4 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 ## Serial Connection
 
-See the dedicated page about [Serial Connection](wiki/Serial)
+See the dedicated page about [Serial Connection](Serial)
