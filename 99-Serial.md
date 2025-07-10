@@ -57,7 +57,7 @@ Whether you're using Windows, macOS, or Linux, several tools are available to op
 
 ## ℹ️ Tips
 
-- Make sure to select the correct serial port (e.g. `COM3`, `/dev/ttyUSB0`, or `/dev/tty.usbserial-*`).
+- Make sure to select the correct serial port (e.g. `COM3`, `/dev/ttyUSB0` `/dev/ttyACMO`, or `/dev/tty.usbserial-*`).
 - Use **115200 baud rate**, 8 data bits, no parity, 1 stop bit.
 - If you don’t see the welcome message, **send any key** to “wake” the Bus Pirate and trigger the banner.
 
