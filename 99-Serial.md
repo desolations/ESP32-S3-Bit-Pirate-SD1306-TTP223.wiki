@@ -85,6 +85,7 @@ You may see something like:
 - First time setup: run `sudo minicom -s`
 
 ### 🔄 Alternatives:
+- **picocom**
 - **gtkterm**
 - **CuteCom**
 - **PuTTY for Linux**
