@@ -42,7 +42,7 @@ You may see something like:
 ```bash
 /dev/tty.usbserial-0001
 ```
-If you're using M5Burner, plug in the device while M5Burner is open — the the USB interface will appear automatically when the board is connected.
+If you're using M5Burner, plug in the device while M5Burner is open — the USB interface will appear automatically when the board is connected.
 
 ### ✅ Recommended: [**CoolTerm**](https://freeware.the-meiers.org/)
 - Auto-detects USB serial ports (CH340, CP210x, FTDI, etc.).
