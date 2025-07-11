@@ -35,6 +35,8 @@ mode dio
 read 21           # Print digital level on GPIO 21
 set 21 O          # Set GPIO 21 as OUTPUT
 set 21 H          # Set GPIO 21 to HIGH
+set 21 high       # Set GPIO 21 to HIGH
+set 21 low        # Set GPIO 21 to LOW
 pullup 19         # Enable internal pull-up on GPIO 19
 sniff 22          # Monitor GPIO 22 transitions
 pwm 5 1000 75     # Output PWM at 1kHz, 75% duty on GPIO 5
