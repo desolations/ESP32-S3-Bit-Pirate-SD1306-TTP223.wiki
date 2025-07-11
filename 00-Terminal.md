@@ -27,7 +27,7 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 ## Serial Connection
 
-See the dedicated page about [Serial Connection](Serial)
+See the dedicated page about [Serial](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Serial)
 
 ## Note
 
