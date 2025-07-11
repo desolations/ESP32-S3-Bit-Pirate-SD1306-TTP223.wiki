@@ -38,6 +38,7 @@ It supports sniffing, configuration, and accessing SPI flash chips — though mo
 ```bash
 mode spi
 config
+sdcard        # Enter SD card operations mode
 flash probe
 flash read
 flash write
