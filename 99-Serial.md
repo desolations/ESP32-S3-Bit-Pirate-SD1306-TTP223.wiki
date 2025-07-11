@@ -13,6 +13,8 @@ You’ll see something like:
 
 ``USB Serial Device (COM3)``
 
+If you're using M5Burner, plug in the device while M5Burner is open — the COM port will appear automatically when the board is connected.
+
 ### ✅ Recommended: [**PuTTY**](https://www.putty.org/)
 - Free, open-source, lightweight.
 - Supports serial (COMx) mode easily.
@@ -40,7 +42,7 @@ You may see something like:
 ```bash
 /dev/tty.usbserial-0001
 ```
-
+If you're using M5Burner, plug in the device while M5Burner is open — the the USB interface will appear automatically when the board is connected.
 
 ### ✅ Recommended: [**CoolTerm**](https://freeware.the-meiers.org/)
 - Auto-detects USB serial ports (CH340, CP210x, FTDI, etc.).
@@ -69,7 +71,7 @@ You may see something like:
 ```bash
 /dev/ttyUSB0
 ```
-
+If you're using M5Burner, plug in the device while M5Burner is open — the USB interface port will appear automatically when the board is connected.
 
 ### ✅ Recommended: `screen` or `minicom`
 
