@@ -50,6 +50,8 @@ connect MyWiFi mypassword        # Connect to a Wi-Fi network
 status                           # Show connection and IP info
 sniff                            # Passive monitor of Wi-Fi packets
 spoof sta AA:BB:CC:DD:EE:FF      # Spoof STA MAC address
+ping 8.8.8.8                     # Ping google DNS
+ping google.com                  # Ping google website
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
