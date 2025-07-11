@@ -71,7 +71,7 @@ You may see something like:
 ```bash
 /dev/ttyUSB0
 ```
-If you're using M5Burner, plug in the device while M5Burner is open — the USB interface port will appear automatically when the board is connected.
+If you're using M5Burner, plug in the device while M5Burner is open — the USB interface will appear automatically when the board is connected.
 
 ### ✅ Recommended: `screen` or `minicom`
 
