@@ -42,7 +42,9 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 mode uart
 config                 # Configure pins and settings
 scan                   # Try to find the right baud rate
-write Hello            # Send text manually
+ping                   # Send probes for a response
+write AT               # Send AT text
+write Hello\n          # Send Hello with a line return
 read                   # View device output
 bridge                 # Real-time serial passthrough
 ['AT' r:64]            # Send 'AT' and read 64 bytes
