@@ -1,4 +1,4 @@
-# DIO Mode
+# Digital I/O Mode
 
 This mode allows full manual control of any GPIO pin on the ESP32.  
 Use it to read, write, sniff, or generate PWM signals on individual pins.  
