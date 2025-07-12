@@ -13,7 +13,7 @@ They allow you to directly express sequences of read/write/start/stop/delay in a
 |---------------------|----------------------------------------|
 | `[0xAA 0xBB]`       | Write two bytes                        |
 | `[r:4]`             | Read 4 bytes                           |
-| `[0xA1 r]`          | Write 0xA1 → Read →                    |
+| `[0xA1 r]`          | Write 0xA1 → Read 1 bytes              |
 | `['A']`             | Write ASCII 'A' (char literal)         |
 | `["ABC"]`           | Write ASCII string ABC                 |
 | `[d:10]`            | Delay 10 microseconds                  |
@@ -37,7 +37,6 @@ They allow you to directly express sequences of read/write/start/stop/delay in a
 
 - Anything inside `[]` is considered an instruction.
 - Special characters like `r`, `d`, `D` map to specific bytecode actions.
-- ByteCode enums are generated per token.
 
 ## 🧪 Example Usages
 
