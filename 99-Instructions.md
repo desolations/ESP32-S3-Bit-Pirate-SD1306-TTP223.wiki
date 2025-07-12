@@ -11,7 +11,7 @@ They allow you to directly express sequences of read/write/start/stop/delay in a
 
 | Syntax              | Meaning                                |
 |---------------------|----------------------------------------|
-| `[0xAA 0xBB]`       | Write two bytes                        |
+| `[0xAA 0xBB]`       | Write two bytes 0xAA 0xBB              |
 | `[r:4]`             | Read 4 bytes                           |
 | `[0xA1 r]`          | Write 0xA1 → Read 1 bytes              |
 | `['A']`             | Write ASCII 'A' (char literal)         |
