@@ -42,6 +42,6 @@ They allow you to directly express sequences of read/write/start/stop/delay in a
 
 - `[0xA0 r:1 0xB1 r]` → Write 0xA0, Read, Write 0xB1, Read
 - `[d:100 D:2]`       → Delay 100µs then 2ms
-- `[0xFF d:10 r:255]` → Write 0xFF, Delay 10µs, then read 255 bytes
+- `["AT" d:10 r:255]` → Write AT, Delay 10µs, then read 255 bytes
 
 > This syntax is parsed but not all instructions are currently executed in all modes.
