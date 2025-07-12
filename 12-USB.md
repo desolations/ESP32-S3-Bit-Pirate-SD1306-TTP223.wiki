@@ -26,6 +26,7 @@ Only available on **Cardputer**. Not supported on M5Stick.
 
 - USB commands are **only supported on Cardputer**.
 - HID interfaces (keyboard, mouse, gamepad) send their data via native USB.
+- Mouse move values are capped to -127 to 127.
 - The `stick` command exposes the SD card over USB as a storage drive (may take up to 30 seconds).
 - The `config` command lets you define the SPI pins used for the SD card:
   - CS (Chip Select)
@@ -43,7 +44,8 @@ Only available on **Cardputer**. Not supported on M5Stick.
 ```bash
 mode usb
 keyboard Hello World
-mouse 100 200
+mouse 100 -120
+mouse 10 127
 mouse click
 gamepad A
 gamepad left
