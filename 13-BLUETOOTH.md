@@ -47,6 +47,7 @@ sniff
 server My-BLE-Device
 server
 keyboard Hello world
-mouse 100 50
+mouse -100 -50
+mouse move 100 100
 mouse click
 reset
