@@ -12,8 +12,8 @@ It supports sniffing, configuration, and accessing SPI flash chips — though mo
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
 | `sdcard`               | Monitor SD card operations  [NYI]          |
 | `flash probe`         | Detect and identify attached flash chip [NYI] |
-| `flash read`          | Read data from SPI flash [NYI]             |
-| `flash write`         | Write data to SPI flash [NYI]              |
+| `flash read <adr> <len>`          | Read data from SPI flash [NYI]             |
+| `flash write <adr> <data>`         | Write data to SPI flash [NYI]              |
 | `flash erase`         | Erase sectors/blocks of flash [NYI]        |
 | `config`              | Configure SPI pins and settings [NYI]      |
 | `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID) [NYI] |
