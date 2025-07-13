@@ -41,5 +41,5 @@ flash read 0x0 1024
 flash read 128 32
 flash write 0x0 0xAA 0xBB 0xCC... 
 flash write 0x1 "hello\\0"
-flsh write 64 16 16 16
+flash write 64 16 16 16
 [0x9F r:3]    # Read JEDEC ID
