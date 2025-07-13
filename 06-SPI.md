@@ -1,7 +1,7 @@
 # SPI Mode
 
 This mode allows interaction with devices using the Serial Peripheral Interface (SPI) protocol.  
-It supports sniffing, configuration, and accessing SPI flash chips — though most features are currently not implemented.
+It supports sniffing, sd operations, and accessing SPI flash chips.
 
 ---
 
