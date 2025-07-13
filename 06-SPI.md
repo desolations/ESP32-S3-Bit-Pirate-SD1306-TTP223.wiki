@@ -40,6 +40,6 @@ mode spi
 config
 sdcard        # Enter SD card operations mode
 flash probe
-flash read
-flash write
+flash read 0x0 1024
+flash write 0x0 0xAA 0xBB 0xCC... 
 [0x9F r:3]    # Read JEDEC ID
