@@ -22,14 +22,11 @@ It supports sniffing, configuration, and accessing SPI flash chips — though mo
 
 ## 📝 Notes
 
-- SPI mode is **under development**, and commands are currently placeholders.
-- The goal is to support:
-  - Passive sniffing of SPI traffic.
-  - Basic flash chip detection (`0x9F` JEDEC ID).
-  - Reading/writing to SPI NOR flash (e.g., W25Q series).
-  - Custom instructions via bytecode syntax (`[0x... r:N]`).
-- The `config` command will later allow selection of pins (MOSI, MISO, SCK, CS), speed, and mode (0–3).
-- Bytecode instruction syntax is planned but **not yet functional**.
+- JEDEC ID detection using command flash probe (0x9F).
+- Reading and writing SPI NOR flash (e.g., W25Q series) using flash read, flash write, and flash erase.
+- Patch write: flash writes that automatically preserve the target sector.
+- ASCII and hex/decimal input, including escaped strings (e.g., "Hello\\0").
+- Custom bytecode instructions.
 
 ---
 
