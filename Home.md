@@ -25,7 +25,7 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [14-WIFI](14-WIFI)
 - [15-JTAG](15-JTAG)
 - [16-I2S](16-I2S)
-- [17-General Commands](16-General)
+- [17-General Commands](17-General)
 
 ## Other Resources
 
