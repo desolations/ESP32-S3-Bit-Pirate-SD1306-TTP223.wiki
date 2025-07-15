@@ -55,4 +55,4 @@ bridge                 # Real-time serial passthrough
 
 🔧 Hardware
 
-<img width="1000" height="1000" alt="dupont-male-front" src="https://github.com/user-attachments/assets/8c7ca68a-3e6c-4b97-b69e-406331896481" />
+<img width="400" height="400" alt="dupont-male-front" src="https://github.com/user-attachments/assets/8c7ca68a-3e6c-4b97-b69e-406331896481" />
