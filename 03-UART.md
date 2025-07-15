@@ -13,7 +13,8 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 | `ping`                | Sends probes and collects replies to test if a UART device is responsive    |
 | `read`                | Continuously reads from UART until [ENTER] is pressed                       |
 | `write <text>`        | Sends the specified text to the connected device over UART                  |
-| `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)                |
+| `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)
+| `spam <text> <m>`              |Continuously write text every given ms               |
 | `glitch`              | Placeholder for future glitch-based timing attacks (not yet implemented)    |
 | `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
 | `['Hello' r:64] ...`  | Sends custom instruction sequences using bytecode-like syntax               |
