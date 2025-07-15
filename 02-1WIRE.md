@@ -44,3 +44,9 @@ sniff
 write id 0x1 0x2 0x3 0x4 0x5 0x6 0x7 0x8
 write sp 0xDE 0xCD 0xAA 0x4 0x5 0x6 0x7 0x8
 [0x33 r:8] # Send read cmd and read 8 bytes
+```
+
+## 🔧 Hardware
+
+
+![ds9092-ibutton-okuyucu-prob-ds1990-ds19xx-maxim-metal-panel-kcm51885337-1-21a27824a758419b9da326c4de49d9f7](https://github.com/user-attachments/assets/e5ddf22f-9b19-4d57-8a06-fb6c44fc2aee)
