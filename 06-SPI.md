@@ -10,13 +10,16 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | Command               | Description                                |
 |------------------------|--------------------------------------------|
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
-| `sdcard`               | Monitor SD card operations  [NYI]          |
-| `flash probe`         | Detect and identify attached flash chip [NYI] |
-| `flash read <addr> <len>`          | Read data from SPI flash [NYI]             |
-| `flash write <addr> <data>`         | Write data to SPI flash [NYI]              |
-| `flash erase`         | Erase sectors/blocks of flash [NYI]        |
-| `config`              | Configure SPI pins and settings [NYI]      |
-| `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID) [NYI] |
+| `sdcard`               | Monitor SD card operations          |
+| `flash probe`         | Detect and identify attached flash chip  |
+| flash analyze	Analyze | flash for entropy, signatures, secrets | 
+| flash strings [minlen]	| Extract printable ASCII strings from flash | 
+| flash search <keyword>	| Search flash memory for a specific ASCII/hex string | 
+| `flash read <addr> <len>`          | Read data from SPI flash              |
+| `flash write <addr> <data>`         | Write data to SPI flash              |
+| `flash erase`         | Erase sectors/blocks of flash       |
+| `config`              | Configure SPI pins and settings     |
+| `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID)  |
 
 ---
 
