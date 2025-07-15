@@ -11,6 +11,7 @@ They are used to manage the firmware, control settings, or switch modes.
 |--------------------|------------------------------------------|
 | `help`             | Show the list of available commands       |
 | `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
+| `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
 | `P`                | Enable internal pull-up resistors         |
 | `p`                | Disable internal pull-up resistors        |
 
@@ -40,5 +41,6 @@ mode uart   # direct switch to UART
 m           # select mode
 mode        # select mode
 m spi       # direct switch to SPI
+logic 1     # Logic start on pin 1
 P           # enable pull-up
 p           # disable pull-up
