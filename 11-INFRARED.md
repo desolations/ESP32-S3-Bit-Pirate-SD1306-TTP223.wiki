@@ -37,3 +37,8 @@ setprotocol                # Select a protocol (e.g. NEC, Sony)
 send 0 0 64                # Send command (device=0, sub=0, command=64)
 receive                    # Wait for and decode IR signals
 devicebgone                # Try turning off all nearby devices
+```
+
+## 🔧 Hardware
+![S7d82489ac25345fa9146425cfb5a0cb4o jpg_960x960](https://github.com/user-attachments/assets/ed817ad4-7b13-4d09-9172-f9d53d093aeb)
+
