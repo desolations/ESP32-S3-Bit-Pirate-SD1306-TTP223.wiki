@@ -48,4 +48,9 @@ flash write 64 16 16 16
 ## ▶️ Demo
 ![demo3](https://github.com/user-attachments/assets/4d5c2e86-07ee-4056-a632-b6422e375ff4)
 
+## 🔧 Hardware
+
+
+![flash-dip8-ff3a91001150163130bcc8f3e015165f](https://github.com/user-attachments/assets/569ceccb-dcc7-4a09-9776-3c03b212b2a2)
+
 
