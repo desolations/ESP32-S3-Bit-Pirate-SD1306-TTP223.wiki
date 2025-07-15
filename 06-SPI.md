@@ -43,3 +43,9 @@ flash write 0x0 0xAA 0xBB 0xCC...
 flash write 0x1 "hello\\0"
 flash write 64 16 16 16
 [0x9F r:3]    # Read JEDEC ID
+```
+
+## ▶️ Demo
+![demo3](https://github.com/user-attachments/assets/4d5c2e86-07ee-4056-a632-b6422e375ff4)
+
+
