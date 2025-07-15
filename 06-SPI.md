@@ -54,4 +54,5 @@ flash write 64 16 16 16
 ![flash-dip8-ff3a91001150163130bcc8f3e015165f](https://github.com/user-attachments/assets/569ceccb-dcc7-4a09-9776-3c03b212b2a2)
 
 ![sd](https://github.com/user-attachments/assets/ddb2d82e-c3b9-414f-95fd-bfc05ce0962f)
+![71QG61eK5tL](https://github.com/user-attachments/assets/d7e9f28a-cba1-4e9e-9357-71e57ded3e5e)
 
