@@ -12,9 +12,9 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
 | `sdcard`               | Monitor SD card operations          |
 | `flash probe`         | Detect and identify attached flash chip  |
-| flash analyze	Analyze | flash for entropy, signatures, secrets | 
-| flash strings [minlen]	| Extract printable ASCII strings from flash | 
-| flash search <keyword>	| Search flash memory for a specific ASCII/hex string | 
+| `flash analyze`	Analyze | flash for entropy, signatures, secrets | 
+| `flash strings [minlen]`	| Extract printable ASCII strings from flash | 
+| `flash search <keyword>`	| Search flash memory for a specific ASCII/hex string | 
 | `flash read <addr> <len>`          | Read data from SPI flash              |
 | `flash write <addr> <data>`         | Write data to SPI flash              |
 | `flash erase`         | Erase sectors/blocks of flash       |
