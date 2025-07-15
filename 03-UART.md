@@ -48,7 +48,7 @@ write AT               # Send AT text
 write Hello\n          # Send Hello with a line return
 read                   # View device output
 bridge                 # Real-time serial passthrough
-spam Hello 1000        # Write Hello every seconds
+spam Hello 1000        # Write Hello every second
 ['AT' r:64]            # Send 'AT' and read 64 bytes
 ```
 ## ▶️ Demo
