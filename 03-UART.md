@@ -53,6 +53,6 @@ bridge                 # Real-time serial passthrough
 
 ![demo2](https://github.com/user-attachments/assets/6c6752c8-dc4e-47a8-b10c-7e178987f9b1)
 
-🔧 Hardware
+## 🔧 Hardware
 
 <img width="400" height="400" alt="dupont-male-front" src="https://github.com/user-attachments/assets/8c7ca68a-3e6c-4b97-b69e-406331896481" />
