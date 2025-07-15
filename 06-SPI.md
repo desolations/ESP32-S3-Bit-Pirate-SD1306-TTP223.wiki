@@ -40,6 +40,11 @@ mode spi
 config
 sdcard        # Enter SD card operations mode
 flash probe
+flash analyze
+flash analyze 0x0
+flash strings
+flash strings 12
+flash search buffer
 flash read 0x0 1024
 flash read 128 32
 flash write 0x0 0xAA 0xBB 0xCC... 
