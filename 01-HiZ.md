@@ -31,3 +31,7 @@ You can still use global commands like:
 
 ```bash
 mode         # open mode selector
+logic 1
+help
+P
+p
