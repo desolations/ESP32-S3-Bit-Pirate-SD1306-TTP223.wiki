@@ -13,7 +13,7 @@ You can still use global commands like:
 | Command         | Description                        |
 |-----------------|------------------------------------|
 | `mode <name>`   | Switch to another mode             |
-| `logic`          | Display a logic analyzer on the ESP32 screen         |
+| `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
 | `help`          | Display available commands         |
 | `P`, `p`        | Pull-up management (has no effect) |
 
