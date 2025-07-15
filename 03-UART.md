@@ -48,3 +48,6 @@ write Hello\n          # Send Hello with a line return
 read                   # View device output
 bridge                 # Real-time serial passthrough
 ['AT' r:64]            # Send 'AT' and read 64 bytes
+
+![demo2](https://github.com/user-attachments/assets/6c6752c8-dc4e-47a8-b10c-7e178987f9b1)
+
