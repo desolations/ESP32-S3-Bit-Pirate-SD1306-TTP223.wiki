@@ -16,6 +16,7 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 | `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)
 | `spam <text> <ms>`              |Continuously write text every given ms until ENTER is pressed               |
 | `glitch`              | Placeholder for future glitch-based timing attacks (not yet implemented)    |
+| `xmodem <recv/send> <path>` | Transfer file using XMODEM protocol (send or receive from SD)               |
 | `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
 | `['Hello' r:64] ...`  | Sends custom instruction sequences using bytecode-like syntax               |
 
@@ -27,6 +28,7 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 - `ping` sends predefined probes and analyzes responses to detect UART activity.
 - `bridge` connects the terminal input/output to the device in real-time. Press any ESP32 button to stop.
 - `config` supports full UART parameter customization:
+- `xmodem` send and receive operations require an SD card, as files are read from or written to the SD.
   - RX/TX pins
   - Baudrate
   - Data bits (5–8)
@@ -50,6 +52,8 @@ read                   # View device output
 bridge                 # Real-time serial passthrough
 spam Hello 1000        # Write Hello every second
 spam \n 5              # Send ENTER every 5ms
+xmodem send /file.txt  # Send a file via XMODEM from SD
+xmodem recv /file.txt  # Receive a file via XMODEM to SD
 ['AT' r:64]            # Send 'AT' and read 64 bytes
 ```
 ## ▶️ Demo
