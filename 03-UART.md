@@ -28,7 +28,7 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 - `ping` sends predefined probes and analyzes responses to detect UART activity.
 - `bridge` connects the terminal input/output to the device in real-time. Press any ESP32 button to stop.
 - `xmodem` send and receive operations require an SD card, as files are read from or written to the SD.
-- xmodem`  at 115200 baud (≈11.5 kB/s), transferring a 1 MB file over XMODEM takes approximately 90 seconds.
+- `xmodem`  at 115200 baud (≈11.5 kB/s), transferring a 1 MB file over XMODEM takes approximately 90 seconds.
 - `config` supports full UART parameter customization:
   - RX/TX pins
   - Baudrate
