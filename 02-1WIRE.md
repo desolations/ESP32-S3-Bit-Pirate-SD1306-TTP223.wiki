@@ -54,4 +54,5 @@ temp
 ![ds9092-ibutton-okuyucu-prob-ds1990-ds19xx-maxim-metal-panel-kcm51885337-1-21a27824a758419b9da326c4de49d9f7](https://github.com/user-attachments/assets/e5ddf22f-9b19-4d57-8a06-fb6c44fc2aee)
 
 ![DS18B20](https://github.com/user-attachments/assets/79ad71e8-b17e-45aa-82e9-8e58c188e353)
+![ibutton-key-tag-ds1990a-f5](https://github.com/user-attachments/assets/3a71a85b-906a-4a33-8947-03e9e2c5f70c)
 
