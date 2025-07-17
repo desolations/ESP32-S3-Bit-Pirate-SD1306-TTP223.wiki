@@ -56,3 +56,4 @@ temp
 ![DS18B20](https://github.com/user-attachments/assets/79ad71e8-b17e-45aa-82e9-8e58c188e353)
 ![ibutton-key-tag-ds1990a-f5](https://github.com/user-attachments/assets/3a71a85b-906a-4a33-8947-03e9e2c5f70c)
 
+![fezfzeezf](https://github.com/user-attachments/assets/383583b9-0c60-4729-8fb4-ea0cb9f36b08)
