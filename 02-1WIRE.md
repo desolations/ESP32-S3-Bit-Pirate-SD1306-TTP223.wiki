@@ -15,6 +15,7 @@ It supports basic scanning, reading, writing, and sniffing features.
 | `read`                  | Reads both the ROM ID and scratchpad of a connected device                           |
 | `write id <8 bytes>`    | Programs a new ROM ID to a supported device (RW1990 compatible)                      |
 | `write sp <8 bytes>`    | Writes 8 bytes to the scratchpad memory (via 0x0F command)                           |
+| `temp`                  | Reads and decodes the temperature from a connected DS18B20 sensor                      |
 | `config`                | Lets you change the data pin used for 1-Wire communication                           |
 | `[0xAA r:8]` ...        | Allows sending manual 1-Wire instructions with precise control over command flow     |
 
@@ -43,6 +44,7 @@ read
 sniff
 write id 0x1 0x2 0x3 0x4 0x5 0x6 0x7 0x8
 write sp 0xDE 0xCD 0xAA 0x4 0x5 0x6 0x7 0x8
+temp
 [0x33 r:8] # Send read cmd and read 8 bytes
 ```
 
@@ -50,3 +52,6 @@ write sp 0xDE 0xCD 0xAA 0x4 0x5 0x6 0x7 0x8
 
 
 ![ds9092-ibutton-okuyucu-prob-ds1990-ds19xx-maxim-metal-panel-kcm51885337-1-21a27824a758419b9da326c4de49d9f7](https://github.com/user-attachments/assets/e5ddf22f-9b19-4d57-8a06-fb6c44fc2aee)
+
+![DS18B20](https://github.com/user-attachments/assets/79ad71e8-b17e-45aa-82e9-8e58c188e353)
+
