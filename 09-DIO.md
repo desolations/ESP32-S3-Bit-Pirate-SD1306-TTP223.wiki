@@ -43,3 +43,7 @@ sniff 22          # Monitor GPIO 22 transitions
 pwm 5 1000 75     # Output PWM at 1kHz, 75% duty on GPIO 5
 toggle 1 100      # Toggle pin 1 every 100ms
 reset 5           # Reset pin 5 to neutral state
+```
+
+## ▶️ Demo
+![demo7](https://github.com/user-attachments/assets/12d493a4-9dcb-491f-aa8f-ec386809edfa)
