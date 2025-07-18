@@ -39,6 +39,10 @@ receive                    # Wait for and decode IR signals
 devicebgone                # Try turning off all nearby devices
 ```
 
+## ▶️ Demo
+![demo6](https://github.com/user-attachments/assets/92f36161-f969-445a-bcab-3cdb85ee31c6)
+
+
 ## 🔧 Hardware
 ![S7d82489ac25345fa9146425cfb5a0cb4o jpg_960x960](https://github.com/user-attachments/assets/ed817ad4-7b13-4d09-9172-f9d53d093aeb)
 
