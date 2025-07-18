@@ -48,6 +48,11 @@ temp
 [0x33 r:8] # Send read cmd and read 8 bytes
 ```
 
+## ▶️ Demo
+![demo5](https://github.com/user-attachments/assets/a211d7ce-524f-4cdf-b8ff-50592703cc58)
+
+
+
 ## 🔧 Hardware
 
 
