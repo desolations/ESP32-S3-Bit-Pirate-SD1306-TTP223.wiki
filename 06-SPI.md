@@ -33,7 +33,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 
 ---
 
-## 📌 Example Usage (Future)
+## 📌 Example Usage
 
 ```bash
 mode spi
