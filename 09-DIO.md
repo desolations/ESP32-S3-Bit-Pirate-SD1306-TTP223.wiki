@@ -15,6 +15,7 @@ It’s useful for testing, probing and debugging.
 | `pullup <pin>`                | Configure the pin as INPUT with internal pull-up resistor             |
 | `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
 | `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (duty in %)                          |
+| `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
 | `reset <pin>`                 | Reset the pin: detach PWM, set to INPUT with no pull-up               |
 
 ---
