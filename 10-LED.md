@@ -55,4 +55,3 @@ chase                # Show chasing pattern
 reset                # Turn off all LEDs
 reset 1              # Turn of the LED 1
 setprotocol          # Manually set protocol
-scan                 # Try to detect working protocol
