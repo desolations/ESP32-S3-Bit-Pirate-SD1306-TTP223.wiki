@@ -13,7 +13,7 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 | `scan`                           | Auto-detect LED protocol by testing multiple known chipsets              |
 | `fill <color>`                  | Fill all LEDs with the specified color                                   |
 | `set <index> <color>`          | Set a specific LED at index to the color                                 |
-| `reset`                          | Turn off all LEDs (sets all pixels to black)                             |
+| `reset [led num]`               | Turn off a specified LED or all LEDs (sets all pixels to black)                             |
 | `blink`                          | Blink the whole LED strip with the current color                         |
 | `rainbow`                        | Show a rainbow animation along the strip                                 |
 | `chase`                          | Run a chasing dot animation                                              |
@@ -50,5 +50,6 @@ set 2 0 255 255      # Set LED 2 to cyan
 blink                # Blink all LEDs
 chase                # Show chasing pattern
 reset                # Turn off all LEDs
+reset 1              # Turn of the LED 1
 setprotocol          # Manually set protocol
 scan                 # Try to detect working protocol
