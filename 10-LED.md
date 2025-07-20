@@ -33,8 +33,10 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
   - Decimal RGB: `255 0 255`
 - `set` could also be used with `on` or `off`.
 - `scan` tries known chipsets/protocols and run animation to find a working match.
+- `set` starts to count at 0, that means the first LED index of the strip is zero.
 - `setprotocol` shows the massive list of supported LED protocols, type the index of the protocol to chose it
 - If unsure about your LED model, use `scan` or try `setprotocol`.
+
 
 ---
 
