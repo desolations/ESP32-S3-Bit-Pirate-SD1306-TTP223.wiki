@@ -31,6 +31,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 - Patch write: flash writes that automatically preserve the target sector.
 - ASCII and hex/decimal input, including escaped strings (e.g., "Hello\\0").
 - Custom bytecode instructions.
+- Slave mode is not available on M5Stick.
 
 ---
 
