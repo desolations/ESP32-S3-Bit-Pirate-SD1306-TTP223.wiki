@@ -31,7 +31,8 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
   - HTML name: `red`, `aqua`, `darkblue`...
   - Hex: `#FF00FF`, `0x00FF00`
   - Decimal RGB: `255 0 255`
-- `scan` tries known chipsets/protocols and lights the first LED to find a working match.
+- `scan` tries known chipsets/protocols and run animation to find a working match.
+- `setprotocol` shows the massive list of supported LED protocols, type the index of the protocol to chose it
 - If unsure about your LED model, use `scan` or try `setprotocol`.
 
 ---
