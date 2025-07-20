@@ -46,7 +46,7 @@ config               # Configure pin/protocol/length
 fill green           # All LEDs to red
 fill 0 255 0         # Set led 0 to to green
 set 3 #0000ff        # Set LED 3 to blue
-set 1 white           # Set LED 1 to white
+set 1 white          # Set LED 1 to white
 set 2 0 255 255      # Set LED 2 to cyan
 set 1 off            # Set LED 1 to black (off)
 set 1 on             # Set LED 1 to white (on)
