@@ -14,10 +14,10 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 | `fill <color>`                  | Fill all LEDs with the specified color                                   |
 | `set <index> <color>`          | Set a specific LED at index to the color                                 |
 | `reset [led num]`               | Turn off a specified LED or all LEDs (sets all pixels to black)                             |
-| `blink`                          | Blink the whole LED strip with the current color                         |
+| `blink`                          | Blink the whole LED strip with the white color                         |
 | `rainbow`                        | Show a rainbow animation along the strip                                 |
 | `chase`                          | Run a chasing dot animation                                              |
-| `cycle`                          | Shift all LEDs continuously                                              |
+| `cycle`                          | Shift all LEDs color continuously                                              |
 | `wave`                           | Display a wave-style sine animation                                      |
 | `setprotocol`                    | Select the LED protocol manually (WS2812, APA102, etc.)                  |
 | `config`                         | Configure LED pin, length and protocol                                   |
