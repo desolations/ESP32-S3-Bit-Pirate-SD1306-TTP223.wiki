@@ -26,7 +26,7 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 ## 📝 Notes
 
 - Only chipsets supported by FastLED are available (~50 protocols).
-- `config` sets the pin and protocol, required before using other commands.
+- `config` sets the pin, the brightness and the number of LEDs.
 - `fill` and `set` support multiple formats for `<color>`:
   - HTML name: `red`, `blue`, `silver`, `darkblue`...
   - Hex: `#FF00FF`, `0x00FF00`
