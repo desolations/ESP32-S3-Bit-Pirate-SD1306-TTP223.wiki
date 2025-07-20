@@ -43,7 +43,7 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 ```bash
 scan                 # Try to detect LEDs protocol
 config               # Configure pin/protocol/length
-fill green           # All LEDs to red
+fill green           # All LEDs to green
 fill 0 255 0         # Set led 0 to to green
 set 3 #0000ff        # Set LED 3 to blue
 set 1 white          # Set LED 1 to white
