@@ -10,7 +10,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | Command               | Description                                |
 |------------------------|--------------------------------------------|
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
-| `sniff`               | Acts as a slave device monitoring master input              |
+| `slave`               | Acts as a slave device monitoring master input              |
 | `sdcard`               | Monitor SD card operations          |
 | `flash probe`         | Detect and identify attached flash chip  |
 | `flash analyze`	| Analyze flash for entropy, signatures, secrets | 
