@@ -31,6 +31,7 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
   - HTML name: `red`, `blue`, `silver`, `darkblue`...
   - Hex: `#FF00FF`, `0x00FF00`
   - Decimal RGB: `255 0 255`
+- `set` could also be used with `on` or `off`.
 - `scan` tries known chipsets/protocols and run animation to find a working match.
 - `setprotocol` shows the massive list of supported LED protocols, type the index of the protocol to chose it
 - If unsure about your LED model, use `scan` or try `setprotocol`.
@@ -47,6 +48,7 @@ fill 0 255 0         # Set led 0 to to green
 set 3 #0000ff        # Set LED 3 to blue
 set 1 blue           # Set LED 1 to blue
 set 2 0 255 255      # Set LED 2 to cyan
+set 1 off            # Set LED 1 to black (off)
 blink                # Blink all LEDs
 chase                # Show chasing pattern
 reset                # Turn off all LEDs
