@@ -28,7 +28,7 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 - Only chipsets supported by FastLED are available.
 - `config` sets the pin and protocol, required before using other commands.
 - `fill` and `set` support multiple formats for `<color>`:
-  - HTML name: `red`, `aqua`, `darkblue`...
+  - HTML name: `red`, `blue`, `silver`, `darkblue`...
   - Hex: `#FF00FF`, `0x00FF00`
   - Decimal RGB: `255 0 255`
 - `scan` tries known chipsets/protocols and run animation to find a working match.
@@ -40,11 +40,13 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 ## 📌 Example Usage
 
 ```bash
-mode led
+scan                 # Try to detect LEDs protocol
 config               # Configure pin/protocol/length
-fill red             # All LEDs to red
-set 3 #00ff00        # Set LED 3 to green
-set 1 blue
+fill green           # All LEDs to red
+fill 0 255 0         # Set led 0 to to green
+set 3 #0000ff        # Set LED 3 to blue
+set 1 blue           # Set LED 1 to blue
+set 2 0 255 255      # Set LED 2 to cyan
 blink                # Blink all LEDs
 chase                # Show chasing pattern
 reset                # Turn off all LEDs
