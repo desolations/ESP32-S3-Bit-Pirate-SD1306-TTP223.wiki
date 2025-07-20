@@ -1,26 +1,51 @@
 # LED Mode
 
-This mode is intended for controlling addressable LEDs (WS2812, APA102, etc.) via supported commands.  
-It is currently under development and not yet implemented.
+This mode allows full control of addressable RGB LEDs connected to the ESP32.  
+Use it to configure the LED type, fill colors, run test animations, or manipulate individual pixels.  
+Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 
 ---
 
 ## 🧩 Commands
 
-| Command     | Description                            |
-|-------------|----------------------------------------|
-| —           | No commands available at this time     |
-
+| Command                          | Description                                                              |
+|----------------------------------|--------------------------------------------------------------------------|
+| `scan`                           | Auto-detect LED protocol by testing multiple known chipsets              |
+| `fill <color>`                  | Fill all LEDs with the specified color                                   |
+| `set <index> <color>`          | Set a specific LED at index to the color                                 |
+| `reset`                          | Turn off all LEDs (sets all pixels to black)                             |
+| `blink`                          | Blink the whole LED strip with the current color                         |
+| `rainbow`                        | Show a rainbow animation along the strip                                 |
+| `chase`                          | Run a chasing dot animation                                              |
+| `cycle`                          | Shift all LEDs continuously                                              |
+| `wave`                           | Display a wave-style sine animation                                      |
+| `setprotocol`                    | Select the LED protocol manually (WS2812, APA102, etc.)                  |
+| `config`                         | Configure LED pin, length and protocol                                   |
 ---
 
 ## 📝 Notes
 
-- The LED mode is designed to support simple animations, colors, and GPIO mapping.
-- Future versions may support chipsets like WS2812, APA102, SK6812.
-- Configuration will likely include data pin, LED count, brightness, and patterns.
+- Only chipsets supported by FastLED are available.
+- `config` sets the pin and protocol, required before using other commands.
+- `fill` and `set` support multiple formats for `<color>`:
+  - HTML name: `red`, `aqua`, `darkblue`...
+  - Hex: `#FF00FF`, `0x00FF00`
+  - Decimal RGB: `255 0 255`
+- `scan` tries known chipsets/protocols and lights the first LED to find a working match.
+- If unsure about your LED model, use `scan` or try `setprotocol`.
 
 ---
 
 ## 📌 Example Usage
 
-_(To be defined in a future release.)_
+```bash
+mode led
+config               # Configure pin/protocol/length
+fill red             # All LEDs to red
+set 3 #00ff00        # Set LED 3 to green
+set 1 blue
+blink                # Blink all LEDs
+chase                # Show chasing pattern
+reset                # Turn off all LEDs
+setprotocol          # Manually set protocol
+scan                 # Try to detect working protocol
