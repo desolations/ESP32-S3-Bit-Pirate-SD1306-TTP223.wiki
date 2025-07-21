@@ -24,7 +24,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `scan`                      | Lists all nearby Wi-Fi networks, with details                               |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
-| `ssh <hst> <usr> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22)                            |
+| `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22)                            |
 | `webui`                     | Displays the current Web UI URL if connected                                |
 | `reset`                     | Resets the Wi-Fi interface                                                  |
 
