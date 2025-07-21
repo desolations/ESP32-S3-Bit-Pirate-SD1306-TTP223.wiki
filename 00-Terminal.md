@@ -7,9 +7,10 @@ The ESP32 Bus Pirate firmware supports **two main modes of interaction**:
 
 Both modes offer the same commands and features, but their setup differs depending on your device.
 
-
+---
 
 ## Getting Started with M5Stick
+![m5stick](https://github.com/user-attachments/assets/a0e50c47-dc77-4a6c-820b-b2069971872e)
 
 Since the **M5Stick** has no built-in keyboard, you must:
 
@@ -19,11 +20,55 @@ Since the **M5Stick** has no built-in keyboard, you must:
 
 
 ## Instant Setup with Cardputer
+![cardputer](https://github.com/user-attachments/assets/021fa815-8016-47d3-a5be-d76246964cef)
 
 The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 - On first boot, you can **type your Wi-Fi credentials directly** on the device.
 - Once connected, it will launch the **Web CLI** immediately — no need for Serial.
+
+
+---
+
+## Getting Started with M5StampS3
+![stamps3](https://github.com/user-attachments/assets/7a074dca-e483-4460-9281-fe381a7e42a3)
+
+The **M5StampS3** has no built-in screen or keyboard, so initial setup must be done **via Serial**.
+
+### 🔧 First-Time Setup
+
+Before using the Web CLI, you **must connect over USB Serial**:
+
+1. Open a terminal (see [Serial](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Serial)) on your computer.
+2. Type:  
+   ```
+   mode wifi
+   connect <ssid> <password>
+   ```
+3. Wait for connection confirmation, ssid and password are now saved to NVS (non-volatile memory).
+4. Reboot the device normally.
+
+### 🚨 Boot Procedure and LED Feedback
+
+On each boot if the board button is pressed within 3 seconds, the device enters in **Wi-Fi connection process** to be able to use the WEBUI instead of Serial.
+
+- ⚪ A **white LED** will turn on indicating the start of the WiFi connection.
+- 🔵 If the LED **flashes blue**, no saved Wi-Fi credentials were found on the device.
+- 🟢 If the LED **flashes green**, the device successfully connected to Wi-Fi.
+- 🔴 If it **flashes red**, the connection failed.
+
+> ⚠️ **Important:**  
+> Do **not hold the BOOT button** when powering the device, or it will enter **USB boot mode**, which is not used for normal operation.
+
+### 🔁 Fallback to Serial
+
+If the Wi-Fi connection fails (invalid credentials or no network), you can always:
+
+- Reconnect via **Serial**.
+- Re-enter valid Wi-Fi credentials using `connect <ssid> <password>`.
+- Reboot to retry.
+
+---
 
 ## Serial Connection
 
