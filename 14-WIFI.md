@@ -24,6 +24,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `scan`                      | Lists all nearby Wi-Fi networks, with details                               |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
+| `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22)                            |
 | `webui`                     | Displays the current Web UI URL if connected                                |
 | `reset`                     | Resets the Wi-Fi interface                                                  |
 
@@ -52,6 +53,8 @@ sniff                            # Passive monitor of Wi-Fi packets
 spoof sta AA:BB:CC:DD:EE:FF      # Spoof STA MAC address
 ping 8.8.8.8                     # Ping google DNS
 ping google.com                  # Ping google website
+ssh myssh.com user password      # Connect to myssh.com via SSH
+ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
