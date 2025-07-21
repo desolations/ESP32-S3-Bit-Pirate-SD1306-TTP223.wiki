@@ -54,7 +54,7 @@ On each boot if the board button is pressed within 3 seconds, the device enters 
 
 - ⚪ A **white LED** will turn on indicating the start of the WiFi connection.
 - 🔵 If the LED **flashes blue**, no saved Wi-Fi credentials were found on the device.
-- 🟢 If the LED **flashes green**, the device successfully connected to Wi-Fi.
+- 🟢 If the LED **flashes green**, the device successfully connected to Wi-Fi, you can now acces the WEBUI
 - 🔴 If it **flashes red**, the connection failed.
 
 > ⚠️ **Important:**  
