@@ -35,7 +35,7 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 The **M5StampS3** has no built-in screen or keyboard, so initial setup must be done **via Serial**.
 
-### 🔧 First-Time Setup
+### First-Time Setup
 
 Before using the Web CLI, you **must connect over USB Serial**:
 
