@@ -48,7 +48,7 @@ Before using the Web CLI, you **must connect over USB Serial**:
 3. Wait for connection confirmation, ssid and password are now saved to NVS (non-volatile memory).
 4. Reboot the device normally.
 
-### 🚨 Boot Procedure and LED Feedback
+### Boot Procedure and LED Feedback
 
 On each boot if the board button is pressed within 3 seconds, the device enters in **Wi-Fi connection process** to be able to use the WEBUI instead of Serial.
 
@@ -60,7 +60,7 @@ On each boot if the board button is pressed within 3 seconds, the device enters 
 > ⚠️ **Important:**  
 > Do **not hold the BOOT button** when powering the device, or it will enter **USB boot mode**, which is not used for normal operation.
 
-### 🔁 Fallback to Serial
+### Fallback to Serial
 
 If the Wi-Fi connection fails (invalid credentials or no network), you can always:
 
