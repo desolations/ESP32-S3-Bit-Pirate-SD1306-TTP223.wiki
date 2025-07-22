@@ -14,7 +14,6 @@ such as UART-like or proprietary bus sniffing. Most functionality is **not imple
 | `smartcard probe`    | Read ATR (Answer to Reset) from smartcard        |
 | `smartcard security` | Read security memory and remaining attempts      |
 | `smartcard dump`     | Dump all memory (main, security, protection)     |
-
 | `[0xAB r:4]`  | Raw instruction syntax for 2WIRE bit patterns [NYI] |
 
 ---
