@@ -57,3 +57,9 @@ chase                # Show chasing pattern
 reset                # Turn off all LEDs
 reset 1              # Turn of the LED 1
 setprotocol          # Manually set protocol
+```
+
+## 🔧 Hardware
+![led-strip-rgb-ws2812-5050-x-8-leds-53mm](https://github.com/user-attachments/assets/dc5e98c0-6d03-4890-9cf5-cc68af792a7f)
+
+![61TWrCVhq-L _UF1000,1000_QL80_](https://github.com/user-attachments/assets/719f1776-304d-46f7-b6a7-001e85694d25)
