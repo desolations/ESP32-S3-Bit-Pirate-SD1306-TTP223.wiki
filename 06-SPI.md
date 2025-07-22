@@ -32,6 +32,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 - ASCII and hex/decimal input, including escaped strings (e.g., "Hello\\0").
 - Custom bytecode instructions.
 - Slave mode is not available on M5Stick.
+- Slave mode uses the following library: https://github.com/hideakitai/ESP32SPISlave
 
 ---
 
