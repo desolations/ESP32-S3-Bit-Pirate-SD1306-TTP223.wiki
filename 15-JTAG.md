@@ -1,20 +1,31 @@
 # JTAG Mode
 
-This mode provides access to JTAG-related utilities.  
+This mode provides access to JTAG-related utilities.
 
 ---
 
 ## 🧩 Commands
 
-| Command   | Description                                      |
-|-----------|--------------------------------------------------|
-| `scan`    | Attempts a BlueTag-style pinout scan (Not Yet Implemented) |
+| Command     | Description                                                   |
+|-------------|---------------------------------------------------------------|
+| `scan swd`  | Attempts to detect a SWD device by brute-force pin scanning   |
+| `scan jtag` | Performs a BlueTag-style brute-force JTAG pinout scan         |
+| `config`    | Configure which GPIOs are used for scanning                   |
 
 ---
 
 ## 📝 Notes
 
-- The `scan` command is planned to detect and report JTAG-compatible pinouts automatically.
-
-
+- The `scan swd` command will try combinations of GPIOs to identify SWDIO and SWCLK.
+- The `scan jtag` command tries all permutations of 4 GPIOs to detect TDI, TDO, TCK, TMS (and optionally TRST).
+- You can configure which GPIOs to test using the `config` command.
+- See https://github.com/Aodrulez/blueTag/ for more details
 ---
+
+## 📌 Example Usage
+
+```bash
+scan swd
+scan jtag
+config
+```
