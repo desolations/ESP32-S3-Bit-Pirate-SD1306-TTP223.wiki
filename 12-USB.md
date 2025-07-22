@@ -1,5 +1,5 @@
 
-# USB Mode (Cardputer Only)
+# USB Mode
 
 This mode allows you to emulate USB HID devices or expose a USB mass storage interface.  
 Only available on **Cardputer**. Not supported on M5Stick.
@@ -24,7 +24,7 @@ Only available on **Cardputer**. Not supported on M5Stick.
 
 ## 📝 Notes
 
-- USB commands are **only supported on Cardputer**.
+- USB commands are **not supported on M5Stick**.
 - HID interfaces (keyboard, mouse, gamepad) send their data via native USB.
 - Mouse move values are capped to -127 to 127.
 - The `stick` command exposes the SD card over USB as a storage drive (may take up to 30 seconds).
