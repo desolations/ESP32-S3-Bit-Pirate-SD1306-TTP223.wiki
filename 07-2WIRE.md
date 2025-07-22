@@ -1,7 +1,6 @@
 # 2WIRE Mode
 
-This mode is intended for basic serial communication protocols using 2 wires (typically clockless or synchronous),  
-such as UART-like or proprietary bus sniffing. Most functionality is **not implemented yet**.
+This mode is designed for interacting with smartcards and synchronous serial devices over a simple 2-wire interface, typically used in memory cards.
 
 ---
 
