@@ -15,7 +15,7 @@ Both modes offer the same commands and features, but their setup differs dependi
 Since the **M5Stick** has no built-in keyboard, you must:
 
 1. Connect to the device via **Serial** using USB.  
-2. Select WiFi mode and use the `connect <ssid> <password>` command to join your Wi-Fi. You credentials are now saved.
+2. Select WiFi mode and use the `connect <ssid> <password>` command to join your Wi-Fi.
 3. Restart the device and select **WiFi Web** mode to use the browser-based CLI.
 
 
@@ -72,7 +72,7 @@ If the Wi-Fi connection fails (invalid credentials or no network), you can alway
 ![tembedcc1101](https://github.com/user-attachments/assets/bac4ae2e-25c0-46b8-9481-f9db42f2e787)
 
 1. Connect to the device via **Serial** using USB.  
-2. Select WiFi mode and use the `connect <ssid> <password>` command to join your Wi-Fi. Your credentials are now saved.
+2. Select WiFi mode and use the `connect <ssid> <password>` command to join your Wi-Fi.
 3. Restart the device and select **WiFi Web** mode to use the browser-based CLI.
 
 
