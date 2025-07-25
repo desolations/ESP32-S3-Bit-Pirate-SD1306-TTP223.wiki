@@ -14,7 +14,7 @@ This document summarizes the GPIO pin mappings for common M5Stack ESP32-S3 devic
 
 ---
 
-## M5Stick (S3)
+## M5Stick C Plus 2
 
 | Function       | GPIO   | Notes            |
 |----------------|--------|------------------|
@@ -24,7 +24,7 @@ This document summarizes the GPIO pin mappings for common M5Stack ESP32-S3 devic
 
 ---
 
-## 📦 StampS3
+## M5 StampS3
 
 | Function       | GPIOs  | Notes            |
 |----------------|--------|------------------|
@@ -33,7 +33,7 @@ This document summarizes the GPIO pin mappings for common M5Stack ESP32-S3 devic
 
 ---
 
-## 🧱 AtomS3 Lite
+## M5 AtomS3 Lite
 
 | Function       | GPIOs  | Notes            |
 |----------------|--------|------------------|
@@ -43,13 +43,13 @@ This document summarizes the GPIO pin mappings for common M5Stack ESP32-S3 devic
 
 ---
 
-## T-Embed
+## LILYGO T-Embed
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/121be945-3eaa-464a-9f15-264518abb94f" />
 
 ---
 
-## T-Embed CC1101
+## LILYGO T-Embed CC1101
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/6ee66b4e-ab82-428c-8d37-6e7548a82472" />
 
