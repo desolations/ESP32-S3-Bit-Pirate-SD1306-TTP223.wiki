@@ -32,9 +32,10 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 ## Getting Started with M5StampS3 & AtomS3
 ![stamps3](https://github.com/user-attachments/assets/7a074dca-e483-4460-9281-fe381a7e42a3)
-![atom](https://github.com/user-attachments/assets/194950d6-ae64-421b-ab3b-c5de008fb42d)
+![atom](https://github.com/user-attachments/assets/569fd6ca-93be-4140-b962-4c0f230ccfdc)
 
-The **M5StampS3** has no built-in screen or keyboard, so initial setup must be done **via Serial**.
+
+The **M5StampS3/AtomS3** has no built-in screen or keyboard, so initial setup must be done **via Serial**.
 
 ### First-Time Setup
 
