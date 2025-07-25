@@ -23,7 +23,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 ---
 
-## 📌 Example Usage (Planned)
+## 📌 Example Usage
 
 ```bash
 smartcard probe
@@ -33,6 +33,9 @@ sniff
 config
 [0x5A r:1]
 ```
+## ▶️ Demo
+![demo9](https://github.com/user-attachments/assets/e569d43b-e60f-4ede-8784-943f750f2863)
+
 
 ## 🔧 Hardware
 
