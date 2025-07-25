@@ -1,4 +1,4 @@
-# 📌 Pinout Reference for M5Stack ESP32-S3 Devices
+# 📌 Pinout Reference
 
 This document summarizes the GPIO pin mappings for common M5Stack ESP32-S3 devices.
 
