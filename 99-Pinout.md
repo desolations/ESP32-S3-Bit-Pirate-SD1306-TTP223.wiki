@@ -53,4 +53,3 @@ This document summarizes the GPIO pin mappings for common M5Stack ESP32-S3 devic
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/6ee66b4e-ab82-428c-8d37-6e7548a82472" />
 
-"""
