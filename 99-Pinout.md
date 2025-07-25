@@ -52,4 +52,5 @@ This document summarizes the GPIO pin mappings available for the firmware.
 ## LILYGO T-Embed CC1101
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/6ee66b4e-ab82-428c-8d37-6e7548a82472" />
+<img width="447" height="278" alt="image-2" src="https://github.com/user-attachments/assets/a23fa007-b93a-4ee3-9d7b-6fc34a24d5f7" />
 
