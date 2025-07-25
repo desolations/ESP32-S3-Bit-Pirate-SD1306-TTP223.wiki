@@ -59,6 +59,11 @@ reset 1              # Turn of the LED 1
 setprotocol          # Manually set protocol
 ```
 
+## ▶️ Demo
+![demo10](https://github.com/user-attachments/assets/bd6989dc-9b29-4564-b44f-ebd2f35fb4f5)
+
+
+
 ## 🔧 Hardware
 ![led-strip-rgb-ws2812-5050-x-8-leds-53mm](https://github.com/user-attachments/assets/dc5e98c0-6d03-4890-9cf5-cc68af792a7f)
 
