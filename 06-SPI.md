@@ -34,15 +34,14 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 - Slave mode is not available on M5Stick.
 - Slave mode uses the following library: https://github.com/hideakitai/ESP32SPISlave
 - Sd Card shell supports operations such as: 
-  - `cd` – Change directory  
+  - `cd [dir]` – Change directory  
   - `ls` – List files and directories  
-  - `cat` – Display file content  
-  - `touch` – Create an empty file  
-  - `rm` – Delete a file  
-  - `mkdir` – Create a new directory  
-  - `rmdir` – Remove a directory  
-  - `write` – Write data to a file (overwrite)  
-  - `append` – Append data to a file  
+  - `cat <filepath>` – Display file content  
+  - `touch <filepath>` – Create an empty file  
+  - `rm <file|dir>` – Delete a file  
+  - `mkdir <dir>` – Create a new directory  
+  - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
+  - `eco TEXT >> <filepath>` – Append data to a file  
 
 
 ---
