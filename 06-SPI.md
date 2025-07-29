@@ -41,7 +41,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
   - `rm <file|dir>` – Delete a file  
   - `mkdir <dir>` – Create a new directory  
   - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
-  - `eco TEXT >> <filepath>` – Append data to a file  
+  - `echo TEXT >> <filepath>` – Append data to a file  
 
 
 ---
