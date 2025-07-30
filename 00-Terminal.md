@@ -30,9 +30,10 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 ---
 
-## Getting Started with M5StampS3 & AtomS3
+## Getting Started with M5StampS3, AtomS3, S3 DevKit
 ![stamps3](https://github.com/user-attachments/assets/7a074dca-e483-4460-9281-fe381a7e42a3)
 ![atom](https://github.com/user-attachments/assets/569fd6ca-93be-4140-b962-4c0f230ccfdc)
+![s3-devkit](https://github.com/user-attachments/assets/809a5f81-f376-44ac-89db-601ec4a137c2)
 
 
 The **M5StampS3/AtomS3** has no built-in screen or keyboard, so initial setup must be done **via Serial**.
@@ -70,12 +71,12 @@ If the Wi-Fi connection fails (invalid credentials or no network), you can alway
 - Re-enter valid Wi-Fi credentials using `connect <ssid> <password>`.
 - Reboot to retry.
 
-## Getting Started with the T-Embed
+## Instant WiFi Setup with the T-Embed
 ![tembedcc1101](https://github.com/user-attachments/assets/bac4ae2e-25c0-46b8-9481-f9db42f2e787)
 
-1. Connect to the device via **Serial** using USB.  
-2. Select WiFi mode and use the `connect <ssid> <password>` command to join your Wi-Fi.
-3. Restart the device and select **WiFi Web** mode to use the browser-based CLI.
+1. Power the device and choose WiFi Web temrinal mode.  
+2. Select your WiFi and type your password.
+3. If the connection is successful, the WEB UI IP will show on the screen.
 
 
 
