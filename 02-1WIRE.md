@@ -15,7 +15,7 @@ It supports basic scanning, reading, writing, and sniffing features.
 | `read`                  | Reads both the ROM ID and scratchpad of a connected device                           |
 | `write id <8 bytes>`    | Programs a new ROM ID to a supported device (RW1990 compatible)                      |
 | `write sp <8 bytes>`    | Writes 8 bytes to the scratchpad memory (via 0x0F command)                           |
-| `copy ibutton`          | Reads a source ibutton tag to copy its id on a target ibutton tag                     |
+| `copy ibutton`          | Reads a source ibutton tag to copy its id on a target ibutton tag (RW1990 compatible) |
 | `temp`                  | Reads and decodes the temperature from a connected DS18B20 sensor                      |
 | `config`                | Lets you change the data pin used for 1-Wire communication                           |
 | `[0xAA r:8]` ...        | Allows sending manual 1-Wire instructions with precise control over command flow     |
