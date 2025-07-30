@@ -12,8 +12,8 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 |----------------------------------|--------------------------------------------------------------------------|
 | `scan`                           | Auto-detect LED protocol by testing multiple known chipsets              |
 | `fill <color>`                  | Fill all LEDs with the specified color                                   |
-| `set <index> <color>`          | Set a specific LED at index to the color                                 |
-| `reset [led num]`               | Turn off a specified LED or all LEDs (sets all pixels to black)                             |
+| `set <index> <color>`          | Set a specific LED at index to the color (index starts at 0)                                 |
+| `reset [index]`               | Turn off a specified LED or all LEDs (sets all pixels to black)                             |
 | `blink`                          | Blink the whole LED strip with the white color                         |
 | `rainbow`                        | Show a rainbow animation along the strip                                 |
 | `chase`                          | Run a chasing dot animation                                              |
