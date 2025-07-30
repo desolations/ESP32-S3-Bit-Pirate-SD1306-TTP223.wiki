@@ -75,10 +75,9 @@ If the Wi-Fi connection fails (invalid credentials or no network), you can alway
 ![tembedcc1101](https://github.com/user-attachments/assets/bac4ae2e-25c0-46b8-9481-f9db42f2e787)
 ![tembed](https://github.com/user-attachments/assets/4693a582-cec7-4636-b6af-9fb9d3e853d7)
 
-1. Power the device and choose WiFi Web temrinal mode.  
-2. Select your WiFi and type your password.
+1. Power the device and choose WiFi Web terminal mode.  
+2. Select your WiFi and type your password with the encoder.
 3. If the connection is successful, the WEB UI IP will show on the screen.
-
 
 
 ---
