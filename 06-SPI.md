@@ -38,7 +38,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
   - `ls` – List files and directories  
   - `cat <filepath>` – Display file content  
   - `touch <filepath>` – Create an empty file  
-  - `rm <file|dir>` – Delete a file  
+  - `rm <file|dir>` – Delete a file or a directory
   - `mkdir <dir>` – Create a new directory  
   - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
   - `echo TEXT >> <filepath>` – Append data to a file  
