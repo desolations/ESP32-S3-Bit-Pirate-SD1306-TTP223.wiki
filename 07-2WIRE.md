@@ -6,20 +6,28 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 ## 🧩 Commands
 
-| Command       | Description                                      |
-|----------------|--------------------------------------------------|
-| `sniff`       | Sniff 8-bit data with start/stop bits [NYI]      |
-| `config`      | Configure pins and detection thresholds    |
-| `smartcard probe`    | Read ATR (Answer to Reset) from smartcard        |
-| `smartcard security` | Read security memory and remaining attempts      |
-| `smartcard dump`     | Dump all memory (main, security, protection)     |
-| `[0xAB r:4]`  | Raw instruction syntax for 2WIRE bit patterns [NYI] |
+| Command                | Description                                              |
+|------------------------|----------------------------------------------------------|
+| `sniff`                | Sniff 8-bit data with start/stop bits [NYI]              |
+| `config`               | Configure pins and detection thresholds                  |
+| `smartcard probe`      | Read ATR (Answer to Reset) from smartcard                |
+| `smartcard security`   | Read security memory and remaining attempts              |
+| `smartcard dump`       | Dump all memory (main, security, protection)             |
+| `smartcard unlock`     | Unlock smartcard using the PSC (PIN code)                |
+| `smartcard psc [get]`  | Read current PSC (if smartcard is unlocked)              |
+| `smartcard psc set`    | Update PSC (PIN code) if smartcard is unlocked           |
+| `smartcard write`      | Write a given byte at a given offset                     |
+| `smartcard protect`    | Lock smartcard memory by setting protection bits to 1    |
+| `[0xAB r:4]`           | Raw instruction syntax for 2WIRE bit patterns [NYI]      |
 
 ---
 
 ## 📝 Notes
 
 - `smartcard` subcommands support reading from SLE44XX-compatible cards.
+- `psc get`, `psc set`, `write` and `protect` require unlocking the card.
+- `write` will prompt for an offset (memory address) and the data byte to write.
+- Some SLE4442 clone cards ignore the protection memory, even after setting protection bits, writing to memory may still be possible.
 
 ---
 
@@ -29,6 +37,11 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 smartcard probe
 smartcard dump
 smartcard security
+smartcard unlock
+smartcard psc
+smartcard psc set
+smartcard protect
+smartcard write
 sniff
 config
 [0x5A r:1]
