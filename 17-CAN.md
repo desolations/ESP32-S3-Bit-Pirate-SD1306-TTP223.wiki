@@ -1,0 +1,49 @@
+
+# CAN Mode
+
+These commands are available to manage operations on the CAN bus.  
+They allow you to configure and interact with the CAN bus via the MCP2515 module.
+
+---
+
+## 🧩 Commands
+
+| Command              | Description                                       |
+|----------------------|---------------------------------------------------|
+| `sniff`              | Captures and display all CAN frames               |
+| `send [id]`          | Send a CAN frame with the specified ID            |
+| `receive [id]`       | Wait for CAN frames with the specified ID         |
+| `status`             | Show MCP2515 controller status and error flags    |
+| `config`             | Configure CAN speed (kbps), pins, and settings    |
+
+---
+
+## 📝 Notes
+
+- The `config` command allows setting:
+ - CAN speed (e.g. 125, 250, 500, 1000 kbps)
+ - CS, SO, SI, SCK pins (for CAN module MCP2515)
+- `send` accepts up to 8 bytes as hexadecimal input, separated by spaces (AA BB 01...)
+- `receive` filters by a specific ID, or display all traffic.
+
+---
+
+## 📌 Example Usage
+
+```bash
+mode can        # Switch to CAN mode
+config          # Configure bitrate and pins
+sniff           # Captures all CAN frames
+send 0x123      # Prompt data to send to ID 0x123
+send            # Prompt ID and DATA to send
+receive         # Prompt for ID and capture frames with specified ID
+receive 0x123   # Wait for framesswith ID 0x123
+status          # Check controller status and errors
+```
+
+## 🔧 Hardware
+
+
+![71t8urCvZWL _UF1000,1000_QL80_](https://github.com/user-attachments/assets/91fdcd07-5331-4cfb-abe8-7923dd10cde4)
+
+
