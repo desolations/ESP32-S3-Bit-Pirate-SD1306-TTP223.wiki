@@ -36,9 +36,9 @@ They allow you to configure and interact with the CAN bus via the MCP2515 module
 mode can        # Switch to CAN mode
 config          # Configure bitrate and pins
 sniff           # Captures all CAN frames
-send 0x123      # Prompt data to send to ID 0x123
-send            # Prompt ID and DATA to send
-receive         # Prompt for ID and capture frames with specified ID
+send 0x123      # Prompt frame data to send with frame ID 0x123
+send            # Prompt frame ID and frame DATA to send
+receive         # Prompt for frame ID and capture frames with specified ID
 receive 0x123   # Wait for framess ith ID 0x123
 status          # Check controller status and errors
 ```
