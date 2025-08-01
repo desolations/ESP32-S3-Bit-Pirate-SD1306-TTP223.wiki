@@ -21,7 +21,8 @@ They allow you to configure and interact with the CAN bus via the MCP2515 module
 ## 📝 Notes
 
  - The `config` command allows setting:
- - CAN speed (e.g. 125, 250, 500, 1000 kbps)
+ - CAN speed in kbps (e.g. 125, 250, 500, 1000 kbps)
+ - The CAN speed will be automatically adjusted to the closest supported bitrate.
  - CS, SO, SI, SCK pins (for CAN module MCP2515)
  - The default CS pin is locked for the device and can't be changed.
  - `send` accepts up to 8 bytes as hexadecimal input, separated by spaces (AA BB 01...)
