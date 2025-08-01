@@ -43,6 +43,7 @@ pullup 19         # Enable internal pull-up on GPIO 19
 sniff 22          # Monitor GPIO 22 transitions
 pwm 5 1000 75     # Output PWM at 1kHz, 75% duty on GPIO 5
 toggle 1 100      # Toggle pin 1 every 100ms
+analog 1          # Read pin 1 analog value 
 reset 5           # Reset pin 5 to neutral state
 ```
 
