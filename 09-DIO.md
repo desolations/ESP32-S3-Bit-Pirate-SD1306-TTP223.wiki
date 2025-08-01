@@ -16,6 +16,7 @@ It’s useful for testing, probing and debugging.
 | `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
 | `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (duty in %)                          |
 | `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
+| `analog <pin>`                | Read and display analog value in give pin until ENTER is pressed                   |
 | `reset <pin>`                 | Reset the pin: detach PWM, set to INPUT with no pull-up               |
 
 ---
