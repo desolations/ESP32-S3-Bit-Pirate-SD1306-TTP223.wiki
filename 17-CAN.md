@@ -37,7 +37,7 @@ sniff           # Captures all CAN frames
 send 0x123      # Prompt data to send to ID 0x123
 send            # Prompt ID and DATA to send
 receive         # Prompt for ID and capture frames with specified ID
-receive 0x123   # Wait for framesswith ID 0x123
+receive 0x123   # Wait for framess ith ID 0x123
 status          # Check controller status and errors
 ```
 
