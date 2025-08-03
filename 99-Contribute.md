@@ -43,12 +43,12 @@ void UartController::handleRead() {
 
 ---
 
-### 3. Use Helpers for Parsing Arguments
+### 3. Use Helpers to validate and parse Arguments
 
 For commands with arguments, you can use:
 
 - `ArgTransformer` to convert strings into `uint8_t`, `uint32_t`, hex, etc.
-- `UserInputManager` for interactive prompts and validation (yes/no, number input, validated strings).
+- `UserInputManager` for interactive prompts and validation (yes/no, pin number, validated strings, hex list, etc.).
 
 ---
 
