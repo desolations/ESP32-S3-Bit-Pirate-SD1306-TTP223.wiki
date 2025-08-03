@@ -117,3 +117,4 @@ void UartService::write(char c) {
 | terminalInput     | Input from user (web and serial)               |
 | ArgTransformer    | String arguments to typed value            |
 | UserInputManager  | Ask for a certain input type and validate it  |
+| GlobalState  | Application state shared between controllers |
