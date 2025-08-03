@@ -109,6 +109,9 @@ void UartService::write(char c) {
 
 ### 📎 Summary
 
+These components are already integrated into each controller, you can simply use them directly in your new handleXXX method.
+
+
 | Component         | Responsibility                  |
 |------------------|----------------------------------|
 | Controller        | High-level logic, terminal I/O  |
