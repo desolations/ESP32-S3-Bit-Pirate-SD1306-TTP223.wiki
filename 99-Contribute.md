@@ -55,9 +55,9 @@ spam Hello 10
 
 Will be interpreted as:
 
-- `root = "spam"`
-- `subcommand = "Hello"`
-- `args = "10"`
+- `cmd.getRoot() -> "spam"`
+- `cmd.getSubCommand() -> "Hello"`
+- `cmd.getArgs() -> "10"`
 
 You can then use `ArgTransformer` to parse and validate these arguments as needed.
 
