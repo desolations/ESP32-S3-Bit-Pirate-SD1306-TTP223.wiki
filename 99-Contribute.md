@@ -57,6 +57,18 @@ For commands with arguments, you can use:
 The **Controller** is for high-level logic and user interaction.
 The **Service** handles protocol-level actions.
 
+Example:
+```cpp
+char UartService::read() {
+    return Serial1.read();
+}
+
+void UartService::write(char c) {
+    Serial1.write(c);
+}
+
+```
+
 ---
 
 ### 📎 Summary
