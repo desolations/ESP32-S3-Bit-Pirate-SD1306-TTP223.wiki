@@ -49,8 +49,8 @@ Your `handleXXX` method can optionally take a `const TerminalCommand& cmd` param
 
 For example, the UART command:
 
-```
-spam Hello 10
+```cpp
+void UartController::handleSpam(const TerminalCommand& cmd); // Usage: spam <text> <ms>
 ```
 
 Will be interpreted as:
