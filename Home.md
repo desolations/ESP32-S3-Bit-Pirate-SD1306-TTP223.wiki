@@ -34,4 +34,7 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [99-Instructions Syntax](99-Instructions)
 - [99-Using Python with Bus Pirate](99-Python)
 - [99-Devices Pinout](99-Pinout)
+
+## Contribute
+
 - [99-How To Contribute](99-Contribute)
