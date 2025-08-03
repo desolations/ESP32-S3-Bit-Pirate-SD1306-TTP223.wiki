@@ -39,7 +39,48 @@ void UartController::handleRead() {
 ### 2. Use `terminalView` and `terminalInput` for I/O
 
 - `terminalView` handles output (print, println).
+```cpp
+class ITerminalView {
+public:
+    virtual ~ITerminalView() = default;
+    
+    // Initialize the terminal
+    virtual void initialize() = 0;
+
+    // Show welcome message with logo and infos
+    virtual void welcome(TerminalTypeEnum& terminalType, std::string& terminalInfos) = 0;
+
+    // Print to the terminal
+    virtual void print(const std::string& text) = 0;
+    virtual void println(const std::string& text) = 0;
+    virtual void printPrompt(const std::string& mode = "HIZ") = 0;
+
+    // Wait press
+    virtual void waitPress() = 0;
+
+    // Clear the terminal
+    virtual void clear() = 0;
+};
+
+```
+
 - `terminalInput` handles input (readChar for keypresses, etc.).
+```cpp
+class IInput {
+public:
+    virtual ~IInput() = default;
+
+    // Blocking read
+    virtual char handler() = 0;
+
+    // Non blocking read
+    virtual char readChar() = 0;
+
+    // Wait an input
+    virtual void waitPress() = 0;
+    
+};
+```
 
 ---
 
