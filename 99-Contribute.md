@@ -38,7 +38,7 @@ void UartController::handleRead() {
 
 ### 2. Use `terminalView` and `terminalInput` for I/O
 
-- `terminalView` handles output (print, println).
+- `terminalView` handles output (print, println) in the web or serial terminal.
 ```cpp
 class ITerminalView {
 public:
@@ -64,7 +64,7 @@ public:
 
 ```
 
-- `terminalInput` handles input (readChar for keypresses, etc.).
+- `terminalInput` handles input (readChar for keypresses, etc.) in the web or serial terminal.
 ```cpp
 class IInput {
 public:
