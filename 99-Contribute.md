@@ -186,6 +186,7 @@ void FictiveController::handleXXX(const TerminalCommand& cmd) {
     std::string rawValue = cmd.getSubCommand();
     if (rawValue.empty()) {
         terminalView.println("[FICTIVE] No value provided. Please enter a number");
+        return;
     }
 
     // Validate string using ArgTransformer
