@@ -156,7 +156,7 @@ void FictiveController::handleXXX(const TerminalCommand& cmd) {
     // Convert string arg into int using ArgTransformer
     uint8_t value = argTransformer.toUint8(rawValue);
    
-    // Ask user confirmation
+    // Ask user confirmation using UserInputManager
     bool confirmation = userInputManager.readYesNo("Are you sure?", false);
     if (!confirmation) {
         terminalView.println("[FICTIVE] User is not sure. Stopped.");
