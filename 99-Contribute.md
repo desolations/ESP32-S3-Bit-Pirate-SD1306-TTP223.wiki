@@ -43,16 +43,52 @@ void UartController::handleRead() {
 
 ---
 
-### 3. Use Helpers to validate and parse Arguments
+### 3. Use Helpers to validate and parse arguments
 
 For commands with arguments, you can use:
 
 - `ArgTransformer` to convert strings into `uint8_t`, `uint32_t`, hex, etc.
 - `UserInputManager` for interactive prompts and validation (yes/no, pin number, validated strings, hex list, etc.).
 
+Example:
+```cpp
+
+// Split args into a list of string
+std::vector<std::string> args = argTransformer.splitArgs(cmd.getArgs());
+
+// Validate arg
+bool valid = argTransformer.isValidSignedNumber(args[0])
+
+// Transform arg into a clampled int (-127 to 127)
+int8_t y = argTransformer.toClampedInt8(args[0]);
+
+// Ask and validate a char choice
+char parityChar = userInputManager.readCharChoice("Parity (N/E/O)", defaultParity, {'N', 'E', 'O'});
+
+// Ask yes or no
+bool inverted = userInputManager.readYesNo("Inverted?", state.isUartInverted());
+
+```
+
 ---
 
-### 4. Delegate Low-Level Logic to Services
+### 4. Use `GlobalState` to Share State Between Controllers
+
+The `GlobalState` object provides a centralized way to share data across controllers.
+
+You can use it to:
+- Store and access **pin mappings** for each protocol (e.g., UART RX/TX pins, I2C SCL/SDA).
+- Share **global configuration or flags** (e.g., current terminal mode, webui IP, etc).
+
+Example:
+```cpp
+int rxPin = state.getUartRxPin();
+state.setUartRxPin(rxPin);
+```
+
+---
+
+### 5. Delegate Low-Level Logic to Services
 
 The **Controller** is for high-level logic and user interaction.
 The **Service** handles protocol-level actions.
