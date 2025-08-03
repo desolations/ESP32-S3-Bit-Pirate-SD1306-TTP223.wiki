@@ -141,22 +141,22 @@ Example:
 void FictiveController::handleXXX(const TerminalCommand& cmd) {
     terminalView.println("[FICTIVE] Command execution started.");
 
-    // 1. Read arguments from the TerminalCommand
+    // Read arguments from the TerminalCommand
     std::string rawValue = cmd.getSubCommand();
     if (rawValue.empty()) {
         terminalView.println("[FICTIVE] No value provided. Please enter a number");
     }
 
-    // 2. Validate string using ArgTransformer
-    if (!argTransformer.isValidSignedNumber(rawValue)) {
+    // Validate string using ArgTransformer
+    if (!argTransformer.isValidNumber(rawValue)) {
         terminalView.println("[FICTIVE] Invalid number format.");
         return;
     }
    
-    // 3. Convert string arg into int using ArgTransformer
-    auto value = argTransformer.toUint8(rawValue);
+    // Convert string arg into int using ArgTransformer
+    uint8_t value = argTransformer.toUint8(rawValue);
 
-    // 3. Use service logic (e.g., simulate sending the value somewhere)
+    // Use service logic (e.g., simulate sending the value somewhere)
     bool result = fictiveService.sendValue(value);
     if (result) {
         terminalView.println("[FICTIVE] Value sent successfully.");
@@ -164,9 +164,12 @@ void FictiveController::handleXXX(const TerminalCommand& cmd) {
         terminalView.println("[FICTIVE] Failed to send value.");
     }
 
-    // 4. Access shared state (e.g., configured pin for this protocol)
+    // Access shared state (e.g., configured pin for this protocol)
     int pin = state.getFictiveDataPin();
     terminalView.println("[FICTIVE] Used data pin: " + std::to_string(pin));
+   
+   // Ask user confirmation
+   bool confirmation = userInputManager.readYesNo("Are you sure?", false);
 }
 
 ```
