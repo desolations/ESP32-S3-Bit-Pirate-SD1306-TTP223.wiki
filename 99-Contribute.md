@@ -71,7 +71,7 @@ uartService.sendBytes(data);
 |------------------|----------------------------------|
 | Controller        | High-level logic, terminal I/O  |
 | Service           | Low-level protocol logic        |
-| terminalView      | Output to terminal (web and serial              |
+| terminalView      | Output to terminal (web and serial)             |
 | terminalInput     | Input from user (web and serial)               |
 | ArgTransformer    | String arguments to typed value            |
 | UserInputManager  | Ask for a certain input type and validate it  |
