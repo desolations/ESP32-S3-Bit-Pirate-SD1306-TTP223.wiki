@@ -114,8 +114,7 @@ These components are already integrated into each controller, you can simply use
 
 | Component         | Responsibility                  |
 |------------------|----------------------------------|
-| Controller        | High-level logic, terminal I/O  |
-| Service           | Low-level protocol logic        |
+| service (uartService, i2cService, etc)          | Low-level protocol logic        |
 | terminalView      | Output to terminal (web and serial)             |
 | terminalInput     | Input from user (web and serial)               |
 | argTransformer    | String arguments to typed value            |
