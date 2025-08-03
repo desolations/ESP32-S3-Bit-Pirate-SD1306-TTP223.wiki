@@ -59,8 +59,8 @@ std::vector<std::string> args = argTransformer.splitArgs(cmd.getArgs());
 // Validate string arg
 bool valid = argTransformer.isValidNumber(args[0])
 
-// Transform string arg into an int
-int8_t pin = argTransformer.toUint8(args[0]);
+// Transform string arg into an unsigned int
+uint8_t pin = argTransformer.toUint8(args[0]);
 
 // Ask and validate a char choice
 char parityChar = userInputManager.readCharChoice("Parity (N/E/O)", defaultParity, {'N', 'E', 'O'});
