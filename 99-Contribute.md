@@ -57,12 +57,6 @@ For commands with arguments, you can use:
 The **Controller** is for high-level logic and user interaction.
 The **Service** handles protocol-level actions.
 
-Example:
-```cpp
-// Controller
-uartService.sendBytes(data);
-```
-
 ---
 
 ### 📎 Summary
