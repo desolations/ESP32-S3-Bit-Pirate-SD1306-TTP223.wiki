@@ -45,9 +45,23 @@ void UartController::handleRead() {
 
 ### 3. Use Helpers to validate and parse arguments
 
-For commands with arguments, you can use:
+Your `handleXXX` method can optionally take a `const TerminalCommand& command` parameter, which contains the user's input split into `root`, `subcommand`, and `args`.
 
-- `ArgTransformer` to convert strings into `uint8_t`, `uint32_t`, hex, etc.
+For example, the UART command:
+
+```
+spam Hello 10
+```
+
+Will be interpreted as:
+
+- `root = "spam"`
+- `subcommand = "Hello"`
+- `args = "10"`
+
+You can then use `ArgTransformer` to parse and validate these arguments as needed.
+
+- `ArgTransformer` to validate and convert strings into `uint8_t`, `uint32_t`, hex, etc.
 - `UserInputManager` for interactive prompts and validation (yes/no, pin number, validated strings, hex list, etc.).
 
 Example:
