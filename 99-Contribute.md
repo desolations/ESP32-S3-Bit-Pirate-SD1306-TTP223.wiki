@@ -155,6 +155,13 @@ void FictiveController::handleXXX(const TerminalCommand& cmd) {
    
     // Convert string arg into int using ArgTransformer
     uint8_t value = argTransformer.toUint8(rawValue);
+   
+    // Ask user confirmation
+    bool confirmation = userInputManager.readYesNo("Are you sure?", false);
+    if (!confirmation) {
+        terminalView.println("[FICTIVE] User is not sure. Stopped.");
+        return;
+    }
 
     // Use service logic (e.g., simulate sending the value somewhere)
     bool result = fictiveService.sendValue(value);
@@ -167,9 +174,7 @@ void FictiveController::handleXXX(const TerminalCommand& cmd) {
     // Access shared state (e.g., configured pin for this protocol)
     int pin = state.getFictiveDataPin();
     terminalView.println("[FICTIVE] Used data pin: " + std::to_string(pin));
-   
-   // Ask user confirmation
-   bool confirmation = userInputManager.readYesNo("Are you sure?", false);
+
 }
 
 ```
