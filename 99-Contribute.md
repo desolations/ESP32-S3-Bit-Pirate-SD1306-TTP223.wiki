@@ -174,7 +174,6 @@ void FictiveController::handleXXX(const TerminalCommand& cmd) {
     // Access shared state (e.g., configured pin for this protocol)
     int pin = state.getFictiveDataPin();
     terminalView.println("[FICTIVE] Used data pin: " + std::to_string(pin));
-
 }
 
 ```
