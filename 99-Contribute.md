@@ -118,6 +118,6 @@ These components are already integrated into each controller, you can simply use
 | Service           | Low-level protocol logic        |
 | terminalView      | Output to terminal (web and serial)             |
 | terminalInput     | Input from user (web and serial)               |
-| ArgTransformer    | String arguments to typed value            |
-| UserInputManager  | Ask for a certain input type and validate it  |
-| GlobalState  | Application state shared between controllers |
+| argTransformer    | String arguments to typed value            |
+| userInputManager  | Ask for a certain input type and validate it  |
+| state  | Application state shared between controllers |
