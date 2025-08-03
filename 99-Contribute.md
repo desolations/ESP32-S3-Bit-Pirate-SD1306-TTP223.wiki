@@ -56,10 +56,10 @@ Example:
 // Split args into a list of string
 std::vector<std::string> args = argTransformer.splitArgs(cmd.getArgs());
 
-// Validate arg
+// Validate string arg
 bool valid = argTransformer.isValidSignedNumber(args[0])
 
-// Transform arg into a clampled int (-127 to 127)
+// Transform string arg into a clampled int (-127 to 127)
 int8_t y = argTransformer.toClampedInt8(args[0]);
 
 // Ask and validate a char choice
