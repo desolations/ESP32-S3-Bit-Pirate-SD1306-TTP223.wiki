@@ -11,7 +11,7 @@ Contributing to this firmware is **simple**. As a contributor, you only need to 
 
 Each terminal command is handled in a *Controller* (e.g., `UartController`, `I2cController`, `LedController`, etc.).
 
-Example:
+Example: `src/Controllers/UartController`
 ```cpp
 void UartController::handleRead() {
     terminalView.println("UART Read: Streaming until [ENTER] is pressed...");
