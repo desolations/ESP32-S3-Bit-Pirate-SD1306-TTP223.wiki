@@ -19,10 +19,9 @@ void UartController::handleRead() {
 
     while (true) {
         // Stop if ENTER is pressed
-        char key = terminalInput.readChar(); // non blocking
+        char key = terminalInput.readChar(); // read a char, non blocking
         if (key == '\r' || key == '\n') {
-            terminalView.println("");
-            terminalView.println("UART Read: Stopped by user.");
+            terminalView.println("\nUART Read: Stopped by user.");
             break;
         }
 
