@@ -45,7 +45,7 @@ void UartController::handleRead() {
 
 ### 3. Use Helpers to validate and parse arguments
 
-Your `handleXXX` method can optionally take a `const TerminalCommand& command` parameter, which contains the user's input split into `root`, `subcommand`, and `args`.
+Your `handleXXX` method can optionally take a `const TerminalCommand& cmd` parameter, which contains the user's input split into `root`, `subcommand`, and `args`.
 
 For example, the UART command:
 
