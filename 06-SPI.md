@@ -42,6 +42,9 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
   - `mkdir <dir>` – Create a new directory  
   - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
   - `echo TEXT >> <filepath>` – Append data to a file  
+- Standard SPI flash pinout:
+<img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
+
 
 
 ---
