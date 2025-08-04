@@ -29,6 +29,10 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 - `write` will prompt for an offset (memory address) and the data byte to write.
 - Some SLE44XX clone cards ignore the protection memory, even after setting protection bits, writing to memory may still be possible.
 - Most SLE44XX cards require a 5V power supply to operate reliably
+- SLE44XX pinout:
+
+![Smart-Card-Pin-out-3](https://github.com/user-attachments/assets/038dad60-d2a3-452d-8e3f-2ba08d2d4508)
+
 
 ---
 
