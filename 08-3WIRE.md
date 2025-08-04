@@ -43,3 +43,4 @@ config
 ## 🔧 Hardware
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/1b3f714c-ca91-41f6-be71-d67f216f17b3" />
 
+![AD56042 uJPM](https://github.com/user-attachments/assets/670ae6cc-6e13-40ed-82f6-f98a6c043161)
