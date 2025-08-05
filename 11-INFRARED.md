@@ -14,7 +14,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `receive`                       | Listen for incoming IR signal and decode it                                 |
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
 | `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
-| `remote`                        | Launch an interactive shell to a universal remote control         |
+| `remote`                        | Launch an interactive shell to universal remote control features        |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
 ---
