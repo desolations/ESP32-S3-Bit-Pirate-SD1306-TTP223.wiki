@@ -14,6 +14,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `receive`                       | Listen for incoming IR signal and decode it                                 |
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
 | `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
+| `remote`                        | Launch an interactive shell to a universal remote control         |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
 ---
@@ -23,6 +24,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 - `send` uses the current protocol defined in `setprotocol` and repeats the command 3 times.
 - `receive` continuously listens for IR signals and displays the protocol + data when valid.
 - `devicebgone` loops through a list of known "off" commands from 83 common IR protocols.
+- `remote` opens an interactive menu to blast common keys (VOL, MUTE, POWER...) across many protocols (200 commands per action).
 - `setprotocol` displays a list of all available protocols and lets you choose one.
 - `config` allows you to set which GPIOs are used for IR transmit (TX) and receive (RX).
 
@@ -36,6 +38,7 @@ config                     # Set TX and RX pins
 setprotocol                # Select a protocol (e.g. NEC, Sony)
 send 0 0 64                # Send command (device=0, sub=0, command=64)
 receive                    # Wait for and decode IR signals
+remote                     # Open an universal remote shell
 devicebgone                # Try turning off all nearby devices
 ```
 
