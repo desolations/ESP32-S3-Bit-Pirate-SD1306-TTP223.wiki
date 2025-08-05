@@ -25,7 +25,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
-| nc <host> <port> | Start a raw TCP connection to the given host and port using Netcat |
+| `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
 | `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   |                       
 | `webui`                     | Displays the current Web UI URL if connected                                |
 | `reset`                     | Resets the Wi-Fi interface                                                  |
