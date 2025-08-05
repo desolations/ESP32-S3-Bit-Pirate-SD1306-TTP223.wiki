@@ -25,6 +25,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
+| nc <host> <port> | Start a raw TCP connection to the given host and port using Netcat |
 | `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   |                       
 | `webui`                     | Displays the current Web UI URL if connected                                |
 | `reset`                     | Resets the Wi-Fi interface                                                  |
@@ -39,6 +40,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **scan** displays encryption type, BSSID, channel, RSSI, and flags like `[open]`, `[vulnerable]`, `[hidden]`.
 - **sniff** cycles through Wi-Fi channels (1–13) and logs packets in real time.
 - **webui** URL is shown if connected via Wi-Fi STA.
+- **nc** Debugging raw protocols, testing server responses, or communicating with custom services directly over TCP.
 - **deauth** Works on most 2.4 GHz Wi-Fi devices up to WPA2, though some modern clients may resist.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
 
