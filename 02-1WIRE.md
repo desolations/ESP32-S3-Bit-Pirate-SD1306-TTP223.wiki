@@ -13,8 +13,8 @@ It supports basic scanning, reading, writing, and sniffing features.
 | `ping`                  | Sends a reset pulse and checks for presence response from a device                   |
 | `sniff`                 | Passively monitors the data line, detecting timing patterns (reset, presence, bits)  |
 | `read`                  | Reads both the ROM ID and scratchpad of a connected device                           |
-| `write id <8 bytes>`    | Programs a new ROM ID to a supported device (RW1990 compatible)                      |
-| `write sp <8 bytes>`    | Writes 8 bytes to the scratchpad memory (via 0x0F command)                           |
+| `write id [8 bytes]`    | Programs a new ROM ID to a supported device (RW1990 compatible), prompt for 8 bytes if not given                      |
+| `write sp [8 bytes]`    | Writes 8 bytes to the scratchpad memory (via 0x0F command), , prompt for 8 bytes if not given                           |
 | `copy ibutton`          | Reads a source ibutton tag to copy its id on a target ibutton tag (RW1990 compatible) |
 | `temp`                  | Reads and decodes the temperature from a connected DS18B20 sensor                      |
 | `config`                | Lets you change the data pin used for 1-Wire communication                           |
@@ -43,6 +43,7 @@ scan
 read
 sniff
 write id 0x1 0x2 0x3 0x4 0x5 0x6 0x7 0x8
+write id # Prompt for 8 bytes: AA BB 01...
 write sp 0xDE 0xCD 0xAA 0x4 0x5 0x6 0x7 0x8
 temp
 copy ibutton
