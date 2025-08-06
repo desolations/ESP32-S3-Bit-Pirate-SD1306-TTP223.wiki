@@ -12,13 +12,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
 | `slave`               | Acts as a slave device logging master input              |
 | `sdcard`               | Monitor SD card operations          |
-| `flash probe`         | Detect and identify attached flash chip  |
-| `flash analyze`	| Analyze flash for entropy, signatures, secrets | 
-| `flash strings [minlen]`	| Extract printable ASCII strings from flash | 
-| `flash search <keyword>`	| Search flash memory for a specific ASCII/hex string | 
-| `flash read <addr> <len>`          | Read data from SPI flash              |
-| `flash write <addr> <data>`         | Write data to SPI flash              |
-| `flash erase`         | Erase sectors/blocks of flash       |
+| `flash`         | Open an interactive shell for SPI NOR Flash operations  |
 | `config`              | Configure SPI pins and settings     |
 | `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID)  |
 
