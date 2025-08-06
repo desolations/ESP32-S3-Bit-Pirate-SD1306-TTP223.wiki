@@ -13,9 +13,9 @@ It supports basic scanning, reading, writing, and sniffing features.
 | `ping`                  | Sends a reset pulse and checks for presence response from a device                   |
 | `sniff`                 | Passively monitors the data line, detecting timing patterns (reset, presence, bits)  |
 | `read`                  | Reads both the ROM ID and scratchpad of a connected device                           |
-| `write id [8 bytes]`    | Programs a new ROM ID to a supported device (RW1990 compatible), prompt for 8 bytes if not given                      |
+| `write id [8 bytes]`    | Programs a new ROM ID to a supported device, prompt for 8 bytes if not given                      |
 | `write sp [8 bytes]`    | Writes 8 bytes to the scratchpad memory (via 0x0F command), , prompt for 8 bytes if not given                           |
-| `copy ibutton`          | Reads a source ibutton tag to copy its id on a target ibutton tag (RW1990 compatible) |
+| `ibutton`          | Open an interactive shell to copy, read and write iButtons |
 | `temp`                  | Reads and decodes the temperature from a connected DS18B20 sensor                      |
 | `config`                | Lets you change the data pin used for 1-Wire communication                           |
 | `[0xAA r:8]` ...        | Allows sending manual 1-Wire instructions with precise control over command flow     |
@@ -31,7 +31,7 @@ It supports basic scanning, reading, writing, and sniffing features.
 - Without data provided, the `write id|sp` commands will prompt for 8 bytes.
 - The `write id` implementation follows the **official Dallas 1-Wire protocol** for ID programming, including the proper timing sequence and command structure.
 - `sniff` is useful when passively monitoring a 1-Wire bus connected to another master device.   It attempts to **automatically detect known 1-Wire timing patterns**, including **reset pulses**, **presence responses**, and **bit-slots**, to reconstruct readable transactions.
-- `copy ibutton` ROM ID is read from the source tag, you'll be prompted to insert the target iButton tag. Works with RW1990 tag (rewrittable)
+- `ibutton` Operations on Rom ID for classic iButtons. Works with RW1990 tag (rewrittable)
 - The instruction syntax (`[0x... r:N]`) allows precise control of low-level communication, including bit-level reads, delays, and raw hex sequences.
 
 ---
@@ -48,7 +48,7 @@ write id # Prompt for 8 bytes: AA BB 01...
 write sp
 write sp 0xDE 0xCD 0xAA 0x4 0x5 0x6 0x7 0x8
 temp
-copy ibutton
+ibutton   # open interactive shell
 [0x33 r:8] # Send read cmd and read 8 bytes
 ```
 
