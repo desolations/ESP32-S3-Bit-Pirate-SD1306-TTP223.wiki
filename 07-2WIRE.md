@@ -10,14 +10,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 |------------------------|----------------------------------------------------------|
 | `sniff`                | Sniff 8-bit data with start/stop bits [NYI]              |
 | `config`               | Configure pins and detection thresholds                  |
-| `smartcard probe`      | Read ATR (Answer to Reset) from smartcard                |
-| `smartcard security`   | Read security memory and remaining attempts              |
-| `smartcard dump`       | Dump all memory (main, security, protection)             |
-| `smartcard unlock`     | Unlock smartcard using the PSC (PIN code)                |
-| `smartcard psc [get]`  | Read current PSC (if smartcard is unlocked)              |
-| `smartcard psc set`    | Update PSC (PIN code) if smartcard is unlocked           |
-| `smartcard write`      | Write a given byte at a given offset                     |
-| `smartcard protect`    | Lock smartcard memory by setting protection bits to 1    |
+| `smartcard probe`      | Open an interactive shell for smartcard (SLE44XX) operations |
 | `[0xAB r:4]`           | Raw instruction syntax for 2WIRE bit patterns [NYI]      |
 
 ---
