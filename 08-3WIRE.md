@@ -9,7 +9,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 | Command                     | Description                                                   |
 |-----------------------------|---------------------------------------------------------------|
 | `eeprom`              | Launch an interactive EEPROM shell with 3WIRE EEPROM operations              |
-| `config`                    | Configure 3-wire pin mapping and ORG mode                     |
+| `config`                    | Configure 3-wire pin mapping                    |
 
 ---
 
