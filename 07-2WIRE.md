@@ -19,7 +19,6 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 - `smartcard` subcommands support reading from SLE44XX-compatible cards.
 - `psc get`, `psc set`, `write` and `protect` require unlocking the card.
-- `write` will prompt for an offset (memory address) and the data byte to write.
 - `smartcard` allows you to probe, dump, read, write, protect, unlock, set/get PSC (Pin Code)
 - Some SLE44XX clone cards ignore the protection memory, even after setting protection bits, writing to memory may still be possible.
 - Most SLE44XX cards require a 5V power supply to operate reliably
