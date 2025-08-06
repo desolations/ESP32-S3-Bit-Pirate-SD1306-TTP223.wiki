@@ -10,7 +10,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 |------------------------|----------------------------------------------------------|
 | `sniff`                | Sniff 8-bit data with start/stop bits [NYI]              |
 | `config`               | Configure pins and detection thresholds                  |
-| `smartcard probe`      | Open an interactive shell for smartcard (SLE44XX) operations |
+| `smartcard`      | Open an interactive shell for smartcard (SLE44XX) operations |
 | `[0xAB r:4]`           | Raw instruction syntax for 2WIRE bit patterns [NYI]      |
 
 ---
@@ -20,6 +20,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 - `smartcard` subcommands support reading from SLE44XX-compatible cards.
 - `psc get`, `psc set`, `write` and `protect` require unlocking the card.
 - `write` will prompt for an offset (memory address) and the data byte to write.
+- `smartcard` allows you to probe, dump, read, write, protect, unlock, set/get PSC (Pin Code)
 - Some SLE44XX clone cards ignore the protection memory, even after setting protection bits, writing to memory may still be possible.
 - Most SLE44XX cards require a 5V power supply to operate reliably
 - SLE44XX pinout:
@@ -32,14 +33,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 ## 📌 Example Usage
 
 ```bash
-smartcard probe
-smartcard dump
-smartcard security
-smartcard unlock
-smartcard psc
-smartcard psc set
-smartcard protect
-smartcard write
+smartcard   # Operations on smartcard
 sniff
 config
 [0x5A r:1]
