@@ -8,11 +8,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 
 | Command                     | Description                                                   |
 |-----------------------------|---------------------------------------------------------------|
-| `eeprom probe`              | Detect if a 3-wire EEPROM is present                          |
-| `eeprom read <addr> [n]`    | Read one or more words/bytes starting at `<addr>`             |
-| `eeprom write <addr> [val]` | Write a value at address `<addr>` or multiple bytes (prompt)  |
-| `eeprom dump`               | Dump the entire EEPROM memory                                 |
-| `eeprom erase`              | Erase the entire memory (sets all bits to 1)                  |
+| `eeprom`              | Launch an interactive EEPROM shell with 3WIRE EEPROM operations              |
 | `config`                    | Configure 3-wire pin mapping and ORG mode                     |
 
 ---
