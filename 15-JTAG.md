@@ -17,6 +17,7 @@ This mode provides access to JTAG-related utilities.
 ## 📝 Notes
 
 - The `scan swd` command will try combinations of GPIOs to identify SWDIO and SWCLK.
+- You can select the group of pin to scan with `config` (eg,. 1 3 5 7...)
 - The `scan jtag` command tries all permutations of 4 GPIOs to detect TDI, TDO, TCK, TMS (and optionally TRST).
 - You can configure which GPIOs to test using the `config` command.
 - See https://github.com/Aodrulez/blueTag/ for more details
@@ -29,3 +30,7 @@ scan swd
 scan jtag
 config
 ```
+
+## ▶️ Demo
+
+![demo11](https://github.com/user-attachments/assets/6f94f50e-29cd-47bc-b123-e50c22501e5b)
