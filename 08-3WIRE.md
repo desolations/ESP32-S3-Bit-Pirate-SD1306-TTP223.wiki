@@ -15,6 +15,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 
 ## 📝 Notes
 
+- `eeprom` lets you probe, read, write, erase, dump the chip
 - EEPROMs with an `ORG` pin allow selecting between x8 and x16 organization.
 - ORG tied to **GND** → x8 (8-bit) mode.
 - ORG tied to **VCC** → x16 (16-bit) mode.
@@ -28,14 +29,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 ## 📌 Example Usage
 
 ```bash
-eeprom probe
-eeprom read 0x10
-eeprom read 0x00 32
-eeprom write 0x20 0xAA
-eeprom write 0x20 128
-eeprom write 0x30        # Prompt for multiple bytes
-eeprom dump
-eeprom erase
+eeprom  # Open an interactive shell for EEPROM operations
 config
 ```
 ## 🔧 Hardware
