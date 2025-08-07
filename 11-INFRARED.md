@@ -27,7 +27,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 - `remote` opens an interactive menu to blast common keys (VOL, MUTE, POWER...) across many protocols (200 commands per action).
 - `setprotocol` displays a list of all available protocols and lets you choose one, it will be used with `send`.
 - `config` allows you to set which GPIOs are used for IR transmit (TX) and receive (RX).
-- See https://github.com/probonopd/irdb for a massive database of `device` `subdevice` `function` to use with the `send` command
+- See https://github.com/probonopd/irdb for a massive database of IR commands (`device` `subdevice` `function`) to use with the `send` command
 
 ---
 
