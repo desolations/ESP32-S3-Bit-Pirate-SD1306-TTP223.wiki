@@ -9,7 +9,7 @@ This mode provides access to JTAG-related utilities.
 | Command     | Description                                                   |
 |-------------|---------------------------------------------------------------|
 | `scan swd`  | Attempts to detect a SWD device by brute-force pin scanning   |
-| `scan jtag` | Performs a BlueTag-style brute-force JTAG pinout scan         |
+| `scan jtag` | Performs a JTAGULATOR-style brute-force JTAG pinout scan         |
 | `config`    | Configure which GPIOs are used for scanning                   |
 
 ---
