@@ -13,6 +13,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | `slave`               | Acts as a slave device logging master input              |
 | `sdcard`               | Open an interactive shell to monitor SD card operations          |
 | `flash`         | Open an interactive shell for SPI NOR Flash operations  |
+| `eeprom`         | Open an interactive shell for SPI EEPROM operations (25X series)  |
 | `config`              | Configure SPI pins and settings     |
 | `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID)  |
 
@@ -36,6 +37,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
   - `mkdir <dir>` – Create a new directory  
   - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
   - `echo TEXT >> <filepath>` – Append data to a file  
+  - `eeprom` supports 25X-series SPI EEPROMs from 128 bytes to 512 KB, with page sizes from 8 to 256 bytes, using 1 to 3 address bytes.
 - Standard SPI flash pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
@@ -52,6 +54,7 @@ sniff
 slave
 sdcard        # Enter SD card operations mode
 flash         # Enter Flash operations mode
+eeprom        # Enter SPI EEPRIM operations modes (25x series)
 [0x9F r:3]    # Read JEDEC ID
 ```
 
