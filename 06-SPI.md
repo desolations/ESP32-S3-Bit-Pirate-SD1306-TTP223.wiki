@@ -38,7 +38,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
   - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
   - `echo TEXT >> <filepath>` – Append data to a file  
   - `eeprom` supports 25X-series SPI EEPROMs from 128 bytes to 512 KB, with page sizes from 8 to 256 bytes, using 1 to 3 address bytes.
-- Standard SPI flash pinout:
+- Standard SPI `flash/eeprom` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
 
