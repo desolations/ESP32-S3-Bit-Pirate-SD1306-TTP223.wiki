@@ -20,7 +20,7 @@ This mode provides access to JTAG-related utilities.
 - You can select the group of pin to scan with `config` (eg,. 1 3 5 7...)
 - The `scan jtag` command tries all permutations of 4 GPIOs to detect TDI, TDO, TCK, TMS (and optionally TRST).
 - You can configure which GPIOs to test using the `config` command.
-- Original source fom RP2040 https://github.com/Aodrulez/blueTag/, ported to ESP32
+- Original source for RP2040 https://github.com/Aodrulez/blueTag/, ported to ESP32
 ---
 
 ## 📌 Example Usage
