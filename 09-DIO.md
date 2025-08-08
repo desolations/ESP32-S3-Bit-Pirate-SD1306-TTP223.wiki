@@ -28,7 +28,7 @@ It’s useful for testing, probing and debugging.
 - PWM uses `ledcWrite()` and supports 8-bit resolution (0–255).
 - `sniff` will log every rising/falling edge of the pin.
 - `reset` also detaches any PWM channel previously attached.
-- `measure` can take the duration in ms as a paramaters (max 5000ms)/
+- `measure` can take the duration in ms as a paramaters (max 5000ms).
 
 ---
 
