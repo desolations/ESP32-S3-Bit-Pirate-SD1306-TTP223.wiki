@@ -16,6 +16,7 @@ It’s useful for testing, probing and debugging.
 | `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
 | `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (duty in %)                          |
 | `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
+| `measure <pin> [ms]`          | Count raising and falling edges to calculate frequency                 |
 | `analog <pin>`                | Read and display analog values of the given pin until ENTER is pressed                   |
 | `reset <pin>`                 | Reset the pin: detach PWM, set to INPUT with no pull-up               |
 
@@ -27,6 +28,7 @@ It’s useful for testing, probing and debugging.
 - PWM uses `ledcWrite()` and supports 8-bit resolution (0–255).
 - `sniff` will log every rising/falling edge of the pin.
 - `reset` also detaches any PWM channel previously attached.
+- `measure` can take the duration in ms as a paramaters (max 5000ms)/
 
 ---
 
@@ -43,6 +45,8 @@ pullup 19         # Enable internal pull-up on GPIO 19
 sniff 22          # Monitor GPIO 22 transitions
 pwm 5 1000 75     # Output PWM at 1kHz, 75% duty on GPIO 5
 toggle 1 100      # Toggle pin 1 every 100ms
+measure 5         # Calculate falling/raising edges for 1sec
+measure 5 2000    # Calculate edges for 2 sec
 analog 1          # Read pin 1 analog value 
 reset 5           # Reset pin 5 to neutral state
 ```
