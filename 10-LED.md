@@ -4,6 +4,8 @@ This mode allows full control of addressable RGB LEDs connected to the ESP32.
 Use it to configure the LED type, fill colors, run test animations, or manipulate individual pixels.  
 Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 
+⚠️ Warning: Connecting too many LEDs may overload your USB port or damage your battery. Ensure you don't exceed the power limitations to avoid potential harm.
+
 ---
 
 ## 🧩 Commands
