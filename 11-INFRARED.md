@@ -42,7 +42,8 @@ setprotocol                # Select a protocol (e.g. NEC, Sony)
 send 0 0 64                # Send command (device=0, sub=0, command=64)
 receive                    # Wait for and decode IR signals
 remote                     # Open an universal remote shell
-replay                     # Records up to 64 IR signals and replay
+replay                     # Records up to 64 IR signals and replay until ENTER is pressed
+replay 10                  # Records up to 64 IR signals and replay 10 times or until ENTER is pressed
 devicebgone                # Try turning off all nearby devices
 ```
 
