@@ -26,6 +26,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
+| `nmap <host> <port>` | Check port <port> on <host> and tell if it’s open, closed, or filtered.|
 | `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   |                       
 | `webui`                     | Displays the current Web UI URL if connected                                |
 | `reset`                     | Resets the Wi-Fi interface                                                  |
