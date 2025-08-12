@@ -15,6 +15,7 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 | `write <text>`        | Sends the specified text to the connected device over UART                  |
 | `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)
 | `spam <text> <ms>`              |Continuously write text every given ms until ENTER is pressed               |
+| `at`              | AT commands with guided input and automatic insertion into the template   |
 | `glitch`              | Placeholder for future glitch-based timing attacks (not yet implemented)    |
 | `xmodem <recv/send> <path>` | Transfer file using XMODEM protocol (send or receive from SD)               |
 | `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
