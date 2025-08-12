@@ -15,6 +15,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
 | `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
 | `remote`                        | Launch an interactive shell to universal remote control features        |
+| `replay [count]`                | Records up to 64 frames and replay them with original delays in between        |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
 ---
@@ -25,6 +26,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 - `receive` continuously listens for IR signals and displays the protocol + data when valid.
 - `devicebgone` loops through a list of known "off" commands from 83 common IR protocols.
 - `remote` opens an interactive menu to blast common keys (VOL, MUTE, POWER...) across many protocols (200 commands per action).
+- `replay` asks you to record frames, once it's done, press ENTER to replay them. Optional replay count.
 - `setprotocol` displays a list of all available protocols and lets you choose one, it will be used with `send`.
 - `config` allows you to set which GPIOs are used for IR transmit (TX) and receive (RX).
 - See https://github.com/probonopd/irdb for a massive database of IR remotes (`device` `subdevice` `function`) to use with the `send` command
