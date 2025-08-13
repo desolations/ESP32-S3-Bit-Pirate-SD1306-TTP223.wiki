@@ -23,7 +23,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 
 The **`sdcard`** command provides an interactive environment to explore, manage, and edit files stored on an SD card.
 
-### Available Actions
+### Actions
 
 | Command                              | Description |
 |--------------------------------------|-------------|
