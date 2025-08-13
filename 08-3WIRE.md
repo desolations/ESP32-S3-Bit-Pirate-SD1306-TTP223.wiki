@@ -13,7 +13,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 
 ---
 
-# ⚙️ EEPROM Shell
+## ⚙️ EEPROM Shell
 
 ### Actions
 
