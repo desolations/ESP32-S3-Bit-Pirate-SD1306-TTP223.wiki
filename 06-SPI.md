@@ -14,7 +14,6 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | `sdcard`               | Open an interactive shell to monitor SD card operations          |
 | `eeprom`         | Open an interactive shell for SPI EEPROM operations (25X series)  |
 | `flash`         | Open an interactive shell for SPI NOR Flash operations  |
-
 | `config`              | Configure SPI pins and settings     |
 | `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID)  |
 
