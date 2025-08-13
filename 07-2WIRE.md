@@ -15,17 +15,37 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 ---
 
-## 📝 Notes
+ ## 💳 Smartcard SLE44XX Shell
 
-- `smartcard` subcommands support reading from SLE44XX-compatible cards.
-- `psc get`, `psc set`, `write` and `protect` require unlocking the card.
-- `smartcard` allows you to probe, dump, read, write, protect, unlock, set/get PSC (Pin Code)
+### Actions
+
+- 🔍 **Probe** – Detects the card type and reads the ATR (Answer To Reset).
+- 🛡️ **Security check** – Verifies the current PSC (PIN) attempt counter and status.
+- 🔓 **Unlock card** – Enters the PSC to unlock protected areas.
+- 📝 **PSC Set** – Changes the PSC code to a new value.
+- 📋 **PSC Get** – Reads the current PSC (if security settings allow).
+- ✏️ **Write** – Writes data to a specified memory address.
+- 🗃️ **Dump** – Reads and displays the entire card memory contents.
+- 🚫 **Protect** – Permanently write-protect specific memory zones.
+- 🚪 **Exit Shell** – Leaves the shell and returns to the previous menu.
+
+
+### Supported Models
+
+| Model     | Memory Size | Security Features                          |
+|-----------|------------:|--------------------------------------------|
+| SLE4442   | 256 bytes   | PSC protection, write-protect zones, retry counter |
+| Compatible clones | Various | Same protocol and features as above      |
+
+
+### Notes
+- SLE44XX smartcards use the **2-Wire protocol** (not I²C, not ISO7816).  
+- Typical ATR (Answer To Reset) is **0x3B, 0x65, 0x00, 0x00** for SLE4442 cards.  
+- **PSC (Personal Security Code)** is usually 3 bytes long.  
+- Exceeding the allowed number of incorrect PSC attempts will permanently lock the protected zones.  
 - Some SLE44XX clone cards ignore the protection memory, even after setting protection bits, writing to memory may still be possible.
 - Most SLE44XX cards require a 5V power supply to operate reliably
 - SLE44XX pinout:
-
-![Smart-Card-Pin-out-3](https://github.com/user-attachments/assets/038dad60-d2a3-452d-8e3f-2ba08d2d4508)
-
 
 ---
 
