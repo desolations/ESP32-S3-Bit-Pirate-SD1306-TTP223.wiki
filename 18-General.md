@@ -18,7 +18,7 @@ They are used to manage the firmware, control settings, or switch modes.
 
 ---
 
-## 📟 System actions
+## ⚙️ System actions
 
 
 
