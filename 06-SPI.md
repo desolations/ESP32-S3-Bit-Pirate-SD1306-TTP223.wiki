@@ -46,7 +46,7 @@ The **SD Card Shell** provides an interactive environment to explore, manage, an
 
 ### Actions
 
-- 🔍 **Probe EEPROM** – Detects the connected SPI EEPROM, identifying capacity, page size, addressing mode, and block protection.
+- 🔍 **Probe EEPROM** – Detects the connected SPI EEPROM, identifying capacities.
 - 📖 **Read bytes** – Reads a sequence of bytes starting at a given memory address.
 - ✏️ **Write bytes** – Writes one or more bytes to a specific address, with automatic page handling.
 - 🗃️ **Dump EEPROM** – Outputs the entire EEPROM contents in hex dump format.
