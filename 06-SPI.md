@@ -76,21 +76,36 @@ The **`sdcard`** command provides an interactive environment to explore, manage,
 - Standard SPI `eeprom` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
+---
 
+## ⚙️ SPI Flash Shell
+
+### Actions
+
+- 🔍 **Probe Flash** – Detects the connected SPI flash chip, retrieving manufacturer ID, device ID, size, and features.
+- 📊 **Analyze Flash** – Scans the contents for known file signatures, firmware headers, entropy levels, and partition structures.
+- 🔎 **Search string** – Finds occurrences of a text string or byte pattern in the flash memory.
+- 📜 **Extract strings** – Lists all readable ASCII/UTF-8 strings found in the flash.
+- 📖 **Read bytes** – Reads a sequence of bytes from a specific address.
+- ✏️ **Write bytes** – Writes one or more bytes to the specified address.
+- 🗃️ **Dump Flash** – Outputs the entire flash contents in hex dump format.
+- 💣 **Erase Flash** – Wipes the chip by erasing all sectors or the entire device.
+- 🚪 **Exit Shell** – Leaves the SPI flash shell and returns to the previous menu.
+
+### Supported Models
+
+Compatible with most **SPI NOR Flash chips** from Winbond, Macronix, GigaDevice, ISSI, Micron, etc., using a standard SPI interface (JEDEC-compatible).  
+Common series include **W25Qxx**, **MX25Lxx**, **GD25Qxx**, **IS25LPxx**, and similar, with capacities ranging from **512 Kbit** to **256 Mbit** or more.
+
+- Standard SPI `flash` pinout:
+<img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
 ---
 
 ## 📝 Notes
 
-- JEDEC ID detection using command flash probe (0x9F).
-- Reading and writing SPI NOR flash (e.g., W25Q series) using flash read, flash write, and flash erase.
-- Patch write: flash writes that automatically preserve the target sector.
-- ASCII and hex/decimal input, including escaped strings (e.g., "Hello\\0").
-- Custom bytecode instructions.
 - Slave mode is not available on M5Stick.
 - Slave mode uses the following library: https://github.com/hideakitai/ESP32SPISlave
-- Standard SPI `flash/eeprom` pinout:
-<img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
 
 
