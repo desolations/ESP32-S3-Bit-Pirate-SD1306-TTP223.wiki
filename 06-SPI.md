@@ -19,6 +19,32 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 
 ---
 
+## 💾 SD Card Shell
+
+The **SD Card Shell** provides an interactive environment to explore, manage, and edit files stored on an SD card.
+
+---
+
+### Available Commands
+
+| Command                              | Description |
+|--------------------------------------|-------------|
+| `cd [dir]`                           | Change the current working directory to `dir`. |
+| `ls`                                 | List files and directories in the current directory. |
+| `cat <filepath>`                     | Display the content of a file as plain text. |
+| `touch <filepath>`                   | Create an empty file at the specified path. |
+| `rm <file\|dir>`                     | Delete a file or an entire directory (recursively). |
+| `mkdir <dir>`                        | Create a new directory. |
+| `echo TEXT > <filepath>`             | Write `TEXT` to a file (overwriting existing content). |
+| `echo TEXT >> <filepath>`            | Append `TEXT` to an existing file. |
+
+- Works with most **microSD** and **SD** cards (FAT/FAT32 formatted).
+- Tested with cards from **128 MB** up to **32 GB**.
+- Large file operations may take several seconds depending on SPI speed.
+
+---
+
+
 ## 📝 Notes
 
 - JEDEC ID detection using command flash probe (0x9F).
@@ -28,16 +54,6 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 - Custom bytecode instructions.
 - Slave mode is not available on M5Stick.
 - Slave mode uses the following library: https://github.com/hideakitai/ESP32SPISlave
-- Sd Card shell supports operations such as: 
-  - `cd [dir]` – Change directory  
-  - `ls` – List files and directories  
-  - `cat <filepath>` – Display file content  
-  - `touch <filepath>` – Create an empty file  
-  - `rm <file|dir>` – Delete a file or a directory
-  - `mkdir <dir>` – Create a new directory  
-  - `echo TEXT > <filepath> ` – Write data to a file (overwrite)  
-  - `echo TEXT >> <filepath>` – Append data to a file  
-  - `eeprom` supports 25X-series SPI EEPROMs from 128 bytes to 512 KB, with page sizes from 8 to 256 bytes, using 1 to 3 address bytes.
 - Standard SPI `flash/eeprom` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
