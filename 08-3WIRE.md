@@ -34,6 +34,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 | 93C76  | 1024 bytes    | 512 bytes      |
 | 93C86  | 2048 bytes    | 1024 bytes     |
 
+### Note
 - **ORG** pin selects organization mode:  
   - ORG tied to **GND** → x8 (8-bit) mode  
   - ORG tied to **VCC** → x16 (16-bit) mode  
