@@ -35,5 +35,6 @@ You can still use global commands like:
 mode         # open mode selector
 logic 1
 help
+system
 P
 p
