@@ -12,8 +12,9 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 | `sniff`               | Monitor SPI bus traffic [NYI]              |
 | `slave`               | Acts as a slave device logging master input              |
 | `sdcard`               | Open an interactive shell to monitor SD card operations          |
-| `flash`         | Open an interactive shell for SPI NOR Flash operations  |
 | `eeprom`         | Open an interactive shell for SPI EEPROM operations (25X series)  |
+| `flash`         | Open an interactive shell for SPI NOR Flash operations  |
+
 | `config`              | Configure SPI pins and settings     |
 | `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID)  |
 
