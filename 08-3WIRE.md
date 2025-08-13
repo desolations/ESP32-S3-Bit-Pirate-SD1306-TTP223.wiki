@@ -24,8 +24,6 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 - 💣 **Erase EEPROM** – Wipes all memory by setting all bits to `1`.
 - 🚪 **Exit Shell** – Leaves the shell and returns to the previous menu.
 
----
-
 ### Supported Models
 
 | Model  | Capacity (x8) | Capacity (x16) |
