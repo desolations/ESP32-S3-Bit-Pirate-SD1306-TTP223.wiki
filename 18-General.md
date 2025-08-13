@@ -10,7 +10,7 @@ They are used to manage the firmware, control settings, or switch modes.
 | Command            | Description                              |
 |--------------------|------------------------------------------|
 | `help`             | Show the list of available commands       |
-| `system`           | Opens an interactive shell for s       |
+| `system`           | Opens an interactive shell for system commands       |
 | `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
 | `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
 | `P`                | Enable internal pull-up resistors         |
