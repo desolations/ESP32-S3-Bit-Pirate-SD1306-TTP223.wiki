@@ -10,6 +10,7 @@ They are used to manage the firmware, control settings, or switch modes.
 | Command            | Description                              |
 |--------------------|------------------------------------------|
 | `help`             | Show the list of available commands       |
+| `system`           | Opens an interactive shell for s       |
 | `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
 | `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
 | `P`                | Enable internal pull-up resistors         |
@@ -17,9 +18,43 @@ They are used to manage the firmware, control settings, or switch modes.
 
 ---
 
+## 📟 System actions
+
+
+
+- **📊 System summary**  
+   - High-level snapshot: model, firmware version, uptime, memory size.
+
+- **📟 Hardware info**  
+   - Static details: chip family/revision, cores/clock,  capabilities (Wi-Fi/BT), flash.
+
+- **🗄️ Memory**  
+   - Live RAM view: total/free heap, PSRAM stats (if present).
+
+- **🧩 Partitions**  
+   - Flash layout: partition table and partition usage.
+
+- **🗂️ LittleFS**  
+   Filesystem tools: total/used bytes.
+
+- **🧰 NVS stats**  
+   - Non-Volatile Storage overview.
+
+- **📒 NVS entries**  
+   - Inspect actual keys: namespaces, types.
+
+- **🌐 Network**  
+   - Connectivity status: Wi-Fi mode/SSID/RSSI/IP, DHCP, gateway/DNS.
+
+- **🚪 Exit**  
+   - Leave the System Shell and return to the previous menu.
+
 ## 📝 Notes
 
 - You can type `mode` or `m` without arguments to select the current mode. You can also type `m uart` or `mode I2C`.
+
+
+
 - The `P` and `p` commands **enable or disable pull-up resistors intelligently**, based on the currently active mode.
 - The behavior is context-sensitive and applies only to relevant pins:
 
@@ -37,6 +72,7 @@ They are used to manage the firmware, control settings, or switch modes.
 
 ```bash
 help
+system      # open system shell
 mode uart   # direct switch to UART
 m           # select mode
 mode        # select mode
