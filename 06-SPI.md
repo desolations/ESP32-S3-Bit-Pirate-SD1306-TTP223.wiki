@@ -42,6 +42,43 @@ The **SD Card Shell** provides an interactive environment to explore, manage, an
 
 ---
 
+## ⚙️ SPI EEPROM Shell
+
+### Actions
+
+- 🔍 **Probe EEPROM** – Detects the connected SPI EEPROM, identifying capacity, page size, addressing mode, and block protection.
+- 📖 **Read bytes** – Reads a sequence of bytes starting at a given memory address.
+- ✏️ **Write bytes** – Writes one or more bytes to a specific address, with automatic page handling.
+- 🗃️ **Dump EEPROM** – Outputs the entire EEPROM contents in hex dump format.
+- 💣 **Erase EEPROM** – Wipes the chip by writing 0xFF across all pages.
+- 🚪 **Exit Shell** – Leaves the SPI EEPROM shell and returns to the previous menu.
+
+### Supported Models
+
+| Model     | Capacity | Page Size  | Addr Bytes | Block Prot. | Max Clock |
+|-----------|----------|------------|------------|-------------|-----------|
+| 25X010    | 128 B    | 8 B        | 1          | 0b          | 10 MHz    |
+| 25X020    | 256 B    | 8 B        | 1          | 0b          | 10 MHz    |
+| 25X040    | 512 B    | 8 B        | 1          | 1b          | 10 MHz    |
+| 25X080    | 1 KB     | 16 B       | 2          | 0b          | 10 MHz    |
+| 25X160    | 2 KB     | 16 B       | 2          | 0b          | 10 MHz    |
+| 25X320    | 4 KB     | 32 B       | 2          | 0b          | 10 MHz    |
+| 25X640    | 8 KB     | 32 B       | 2          | 0b          | 10 MHz    |
+| 25X128    | 16 KB    | 64 B       | 2          | 0b          | 10 MHz    |
+| 25X256    | 32 KB    | 64 B       | 2          | 0b          | 10 MHz    |
+| 25X512    | 64 KB    | 128 B      | 2          | 0b          | 10 MHz    |
+| 25X1024   | 128 KB   | 256 B      | 3          | 0b          | 10 MHz    |
+| 25XM01    | 128 KB   | 256 B      | 3          | 0b          | 10 MHz    |
+| 25XM02    | 256 KB   | 256 B      | 3          | 0b          | 5 MHz     |
+| 25XM04    | 512 KB   | 256 B      | 3          | 0b          | 8 MHz     |
+
+- Compatible with most **25X-series SPI EEPROMs** from Winbond, Microchip, Atmel, and others.  
+- Standard SPI `eeprom` pinout:
+<img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
+
+
+
+---
 
 ## 📝 Notes
 
