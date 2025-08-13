@@ -13,14 +13,34 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 
 ---
 
-## 📝 Notes
+# ⚙️ EEPROM Shell
 
-- `eeprom` lets you probe, read, write, erase, dump the chip
-- EEPROMs with an `ORG` pin allow selecting between x8 and x16 organization.
-- ORG tied to **GND** → x8 (8-bit) mode.
-- ORG tied to **VCC** → x16 (16-bit) mode.
-- The probe may misdetect blank chips (all bits = 1). Use `dump` to verify.
-- 93XX56A devices are always x8. 93XX56B devices are always x16.
+### Actions
+
+- 🔍 **Probe** – Detects the connected EEPROM, identifying size, organization (x8 / x16), and features.
+- 📖 **Read bytes** – Reads a sequence of bytes starting at a given address.
+- ✏️ **Write bytes** – Writes one or more bytes to the specified address.
+- 🗃️ **Dump EEPROM** – Outputs the entire EEPROM contents in hex format.
+- 💣 **Erase EEPROM** – Wipes all memory by setting all bits to `1`.
+- 🚪 **Exit Shell** – Leaves the shell and returns to the previous menu.
+
+---
+
+### Supported Models
+
+| Model  | Capacity (x8) | Capacity (x16) |
+|--------|--------------:|---------------:|
+| 93C46  | 128 bytes     | 64 bytes       |
+| 93C56  | 256 bytes     | 128 bytes      |
+| 93C66  | 512 bytes     | 256 bytes      |
+| 93C76  | 1024 bytes    | 512 bytes      |
+| 93C86  | 2048 bytes    | 1024 bytes     |
+
+- **ORG** pin selects organization mode:  
+  - ORG tied to **GND** → x8 (8-bit) mode  
+  - ORG tied to **VCC** → x16 (16-bit) mode  
+- EEPROMs with all bits set to `1` may be misdetected during probe. Use **Dump** to verify contents.  
+- **93XX56A** devices are always x8, **93XX56B** devices are always x16.  
 - Pinout for 93CX6 series: 
 <img width="239" height="211" alt="56" src="https://github.com/user-attachments/assets/4295ea91-4c26-41c7-94db-956fdf442742" />
 
