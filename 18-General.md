@@ -46,8 +46,12 @@ They are used to manage the firmware, control settings, or switch modes.
 - **🌐 Network**  
    - Connectivity status: Wi-Fi mode/SSID/RSSI/IP, DHCP, gateway/DNS.
 
+- **🔄 Reboot**
+  - Reboot the device after confirmation
+
 - **🚪 Exit**  
    - Leave the System Shell and return to the previous menu.
+
 
 ## 📝 Notes
 
