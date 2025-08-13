@@ -47,6 +47,8 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 - Most SLE44XX cards require a 5V power supply to operate reliably
 - SLE44XX pinout:
 
+![Smart-Card-Pin-out-3](https://github.com/user-attachments/assets/4d87a135-2fb2-4d9a-9c31-18aba80b8dc2)
+
 ---
 
 ## 📌 Example Usage
