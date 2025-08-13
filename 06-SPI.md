@@ -82,8 +82,8 @@ The **`sdcard`** command provides an interactive environment to explore, manage,
 
 ### Actions
 
-- 🔍 **Probe Flash** – Detects the connected SPI flash chip, retrieving manufacturer ID, device ID, size, and features.
-- 📊 **Analyze Flash** – Scans the contents for known file signatures, firmware headers, entropy levels, and partition structures.
+- 🔍 **Probe Flash** – Detects the connected SPI flash chip, retrieving manufacturer ID, device ID, size.
+- 📊 **Analyze Flash** – Scans the contents for known file signatures, firmware headers, entropy levels.
 - 🔎 **Search string** – Finds occurrences of a text string or byte pattern in the flash memory.
 - 📜 **Extract strings** – Lists all readable ASCII/UTF-8 strings found in the flash.
 - 📖 **Read bytes** – Reads a sequence of bytes from a specific address.
