@@ -23,8 +23,6 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 
 The **SD Card Shell** provides an interactive environment to explore, manage, and edit files stored on an SD card.
 
----
-
 ### Available Commands
 
 | Command                              | Description |
