@@ -74,7 +74,7 @@ The **`sdcard`** command provides an interactive environment to explore, manage,
 
 - Compatible with most **25X-series SPI EEPROMs** from Winbond, Microchip, Atmel, and others.  
 
-Standard SPI `eeprom` pinout:
+- Standard SPI `eeprom` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
 ---
@@ -98,7 +98,7 @@ Standard SPI `eeprom` pinout:
 Compatible with most **SPI NOR Flash chips** from Winbond, Macronix, GigaDevice, ISSI, Micron, etc., using a standard SPI interface (JEDEC-compatible).  
 Common series include **W25Qxx**, **MX25Lxx**, **GD25Qxx**, **IS25LPxx**, and similar, with capacities ranging from **512 Kbit** to **256 Mbit** or more.
 
-Standard SPI `flash` pinout:
+- Standard SPI `flash` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
 ---
