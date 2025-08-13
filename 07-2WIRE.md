@@ -15,7 +15,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 ---
 
- ## 💳 Smartcard SLE44XX Shell
+## 💳 Smartcard SLE44XX Shell
 
 ### Actions
 
