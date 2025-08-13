@@ -35,7 +35,7 @@ They are used to manage the firmware, control settings, or switch modes.
    - Flash layout: partition table and partition usage.
 
 - **🗂️ LittleFS**  
-   Filesystem tools: total/used bytes.
+   - Filesystem tools: total/used bytes.
 
 - **🧰 NVS stats**  
    - Non-Volatile Storage overview.
