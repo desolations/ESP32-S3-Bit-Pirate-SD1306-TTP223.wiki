@@ -22,35 +22,16 @@ They are used to manage the firmware, control settings, or switch modes.
 
 
 
-- **📊 System summary**  
-   - High-level snapshot: model, firmware version, uptime, memory size.
-
-- **📟 Hardware info**  
-   - Static details: chip family/revision, cores/clock,  capabilities (Wi-Fi/BT), flash.
-
-- **🗄️ Memory**  
-   - Live RAM view: total/free heap, PSRAM stats (if present).
-
-- **🧩 Partitions**  
-   - Flash layout: partition table and partition usage.
-
-- **🗂️ LittleFS**  
-   - Filesystem tools: total/used bytes.
-
-- **🧰 NVS stats**  
-   - Non-Volatile Storage overview.
-
-- **📒 NVS entries**  
-   - Inspect actual keys: namespaces, types.
-
-- **🌐 Network**  
-   - Connectivity status: Wi-Fi mode/SSID/RSSI/IP, DHCP, gateway/DNS.
-
-- **🔄 Reboot**
-  - Reboot the device after confirmation
-
-- **🚪 Exit**  
-   - Leave the System Shell and return to the previous menu.
+- **📊 System summary**: High-level snapshot: model, firmware version, uptime, memory size.
+- **📟 Hardware info**: Static details: chip family/revision, cores/clock,  capabilities (Wi-Fi/BT), flash.
+- **🗄️ Memory**: Live RAM view: total/free heap, PSRAM stats (if present).
+- **🧩 Partitions**: Flash layout: partition table and partition usage.
+- **🗂️ LittleFS**: Filesystem tools: total/used bytes.
+- **🧰 NVS stats**: Non-Volatile Storage overview.
+- **📒 NVS entries**: Inspect actual keys: namespaces, types.
+- **🌐 Network**: Connectivity status: Wi-Fi mode/SSID/RSSI/IP, DHCP, gateway/DNS.
+- **🔄 Reboot**: Reboot the device after confirmation
+- **🚪 Exit**: Leave the System Shell and return to the previous menu.
 
 
 ## 📝 Notes
