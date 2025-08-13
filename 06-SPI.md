@@ -21,7 +21,7 @@ It supports sniffing, sd operations, and accessing SPI flash chips.
 
 ## 💾 SD Card Shell
 
-The **SD Card Shell** provides an interactive environment to explore, manage, and edit files stored on an SD card.
+The **`sdcard`** command provides an interactive environment to explore, manage, and edit files stored on an SD card.
 
 ### Available Commands
 
