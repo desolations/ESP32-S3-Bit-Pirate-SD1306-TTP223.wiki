@@ -39,7 +39,7 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 - **ORG** pin selects organization mode:  
   - ORG tied to **GND** → x8 (8-bit) mode  
   - ORG tied to **VCC** → x16 (16-bit) mode  
-- EEPROMs with all bits set to `1` may be misdetected during probe. Use **Dump** to verify contents.  
+- EEPROMs with all bits set to `1` may be misdetected during probe.
 - **93XX56A** devices are always x8, **93XX56B** devices are always x16.  
 - Pinout for 93CX6 series: 
 <img width="239" height="211" alt="56" src="https://github.com/user-attachments/assets/4295ea91-4c26-41c7-94db-956fdf442742" />
