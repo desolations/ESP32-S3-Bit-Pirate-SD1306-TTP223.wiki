@@ -17,6 +17,8 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 ## 💳 Smartcard SLE44XX Shell
 
+The **`smartcard`** command provides an interactive environment to explore, manage, and erase SLE44XX cards.
+
 ### Actions
 
 - 🔍 **Probe** – Detects the card type and reads the ATR (Answer To Reset).
