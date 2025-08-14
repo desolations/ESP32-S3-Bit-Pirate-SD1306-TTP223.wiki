@@ -42,7 +42,7 @@ The **`smartcard`** command provides an interactive environment to explore, mana
 
 ### Notes
 - SLE44XX smartcards use the **2-Wire protocol** (not I²C, not ISO7816).  
-- Typical ATR (Answer To Reset) is **0x3B, 0x65, 0x00, 0x00** for SLE4442 cards.  
+- Probe executes an ATR (Answer to reset) for SLE4442 cards.  
 - **PSC (Personal Security Code)** is usually 3 bytes long.  
 - Exceeding the allowed number of incorrect PSC attempts will permanently lock the protected zones.  
 - Some SLE44XX clone cards ignore the protection memory, even after setting protection bits, writing to memory may still be possible.
