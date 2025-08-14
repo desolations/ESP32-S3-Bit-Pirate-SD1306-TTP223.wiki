@@ -15,13 +15,13 @@ The credentials will be **saved automatically** to enable future use of the Web 
 
 | Command                      | Description                                                                 |
 |------------------------------|-----------------------------------------------------------------------------|
+| `scan`                      | Lists all nearby Wi-Fi networks, with details                               |
 | `connect`     | Scans and select a Wi-Fi Network to connect with        |
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `spoof sta <mac>`           | Changes MAC address of station interface                                    |
 | `spoof ap <mac>`            | Changes MAC address of access point interface                               |
-| `scan`                      | Lists all nearby Wi-Fi networks, with details                               |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
