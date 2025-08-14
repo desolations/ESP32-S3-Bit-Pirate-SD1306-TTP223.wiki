@@ -43,6 +43,7 @@ The **`sdcard`** command provides an interactive environment to explore, manage,
 ---
 
 ## ⚙️ SPI EEPROM Shell
+The **`eeprom** command provides an interactive environment to explore, manage, and erase SPI eeprom chips.
 
 ### Actions
 
@@ -80,6 +81,8 @@ The **`sdcard`** command provides an interactive environment to explore, manage,
 ---
 
 ## ⚙️ SPI Flash Shell
+
+The **`flash** command provides an interactive environment to explore, manage, and erase flash SPI NOR chips.
 
 ### Actions
 
