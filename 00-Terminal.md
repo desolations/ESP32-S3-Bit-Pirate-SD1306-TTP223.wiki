@@ -46,9 +46,9 @@ Before using the Web CLI, you **must connect over USB Serial**:
 2. Type:  
    ```
    mode wifi
-   connect <ssid> <password>
+   connect
    ```
-3. Wait for connection confirmation, ssid and password are now saved to NVS (non-volatile memory).
+3. Select the network, password, and wait for connection confirmation, ssid and password are now saved to NVS (non-volatile memory).
 4. Reboot the device normally.
 
 ### Boot Procedure and LED Feedback
