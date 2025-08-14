@@ -15,7 +15,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 
 | Command                      | Description                                                                 |
 |------------------------------|-----------------------------------------------------------------------------|
-| `connect <ssid> <pass>`     | Connects to a Wi-Fi network using given SSID and password                   |
+| `connect [ssid] [pass]`     | Connects to a Wi-Fi network using given SSID and password if present or scan for networks and let you select it                  |
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
