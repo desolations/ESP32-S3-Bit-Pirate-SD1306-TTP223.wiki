@@ -53,6 +53,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 mode wifi
 scan                             # List networks
 connect MyWiFi mypassword        # Connect to a Wi-Fi network
+connect                          # Scan networks, ask to select, ask the password
 status                           # Show connection and IP info
 sniff                            # Passive monitor of Wi-Fi packets
 spoof sta AA:BB:CC:DD:EE:FF      # Spoof STA MAC address
