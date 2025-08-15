@@ -48,6 +48,7 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 ### Actions
 
 - 🔍 **Probe EEPROM** – Detects the connected SPI EEPROM, identifying capacities.
+- 📊 **Analyze EEPROM** – Scans the contents for known file signatures, secrets, etc.
 - 📖 **Read bytes** – Reads a sequence of bytes starting at a given memory address.
 - ✏️ **Write bytes** – Writes one or more bytes to a specific address, with automatic page handling.
 - 🗃️ **Dump EEPROM** – Outputs the entire EEPROM contents in hex dump format.
