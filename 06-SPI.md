@@ -74,7 +74,7 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 | 25XM04    | 512 KB   | 256 B      | 3          | 0b          | 8 MHz     |
 
 - Compatible with most **25X-series SPI EEPROMs** from Winbond, Microchip, Atmel, and others.  
-
+- Most **25X-Series** SPI EEPROMS should have **HOLD pin connected to VCC** to be detected.
 - Standard SPI `eeprom` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
