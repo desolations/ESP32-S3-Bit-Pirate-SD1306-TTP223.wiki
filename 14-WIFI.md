@@ -44,6 +44,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **webui** URL is shown if connected via Wi-Fi STA.
 - **nc** Debugging raw protocols, testing server responses, or communicating with custom services directly over TCP.
 - **deauth** Works on most 2.4 GHz Wi-Fi devices up to WPA2, though some modern clients may resist.
+- **probe**continuously scans for open Wi-Fi networks, attempts to connect to each one, and checks internet access is available.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
 
 ---
