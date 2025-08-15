@@ -19,18 +19,19 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `connect`     | Scans and select a Wi-Fi Network to connect with        |
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
-| `probe`                     | scans and connect to open Wi-Fi networks to find internet access
-| `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
-| `spoof sta <mac>`           | Changes MAC address of station interface                                    |
-| `spoof ap <mac>`            | Changes MAC address of access point interface                               |
+| `probe`                     | scans and connect to open Wi-Fi networks to find internet access        |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
+| `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
 | `nmap <host> <port>` | Check port <port> on <host> and tell if it’s open, closed, or filtered.|
-| `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   |                       
+| `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   | 
+| `spoof sta <mac>`           | Changes MAC address of station interface                                    |
+| `spoof ap <mac>`            | Changes MAC address of access point interface                               |                      
 | `webui`                     | Displays the current Web UI URL if connected                                |
 | `reset`                     | Resets the Wi-Fi interface                                                  |
+
 
 ---
 
