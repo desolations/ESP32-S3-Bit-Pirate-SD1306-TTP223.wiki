@@ -19,6 +19,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `connect`     | Scans and select a Wi-Fi Network to connect with        |
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
+| `probe`                     | scans and connect to open Wi-Fi networks to find internet access
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `spoof sta <mac>`           | Changes MAC address of station interface                                    |
 | `spoof ap <mac>`            | Changes MAC address of access point interface                               |
