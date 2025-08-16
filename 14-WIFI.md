@@ -25,7 +25,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
-| `nmap <host> <port>` | Check port <port> on <host> and tell if it’s open, closed, or filtered.|
+| `nmap <host> [-p ports]` | Check port ports on <host> and tell if it’s open, closed, or filtered. Check common 100 ports if no port specified
 | `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   | 
 | `spoof sta <mac>`           | Changes MAC address of station interface                                    |
 | `spoof ap <mac>`            | Changes MAC address of access point interface                               |                      
@@ -44,7 +44,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **sniff** cycles through Wi-Fi channels (1–13) and logs packets in real time.
 - **webui** URL is shown if connected via Wi-Fi STA.
 - **nc** debugs raw protocols, testing server responses, or communicating with custom services directly over TCP.
-- **nmap** to check the state of the given port on the specified hosts.
+- **nmap** to check the state of the given port on the specified hosts. Use `-p 22,80,223` to specify multiples ports.
 - **deauth** Works on most 2.4 GHz Wi-Fi devices up to WPA2, though some modern clients may resist.
 - **probe** continuously scans for open Wi-Fi networks, attempts to connect to each one, and checks internet access is available.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
@@ -68,6 +68,7 @@ ssh myssh.com user password      # Connect to myssh.com via SSH
 ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
-nmap 192.168.1.12 22             # Check port 22 on host
+nmap 192.168.1.12 -p 22          # Check port 22 on host
+nmap 192.168.1.12                # Check all top 100 ports on host
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
