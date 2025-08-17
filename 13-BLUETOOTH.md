@@ -33,7 +33,6 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 - `reset` is useful to clear the Bluetooth state (e.g., before re-pairing or spoofing).
 - Keyboard and mouse actions follow standard HID protocol behavior.
 - **Bluetooth HID commands will not work unless `server` has been started** and a device is connected.
-- Bluetoot HID commands are not supported on M5Stick.
 
 ---
 
