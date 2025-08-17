@@ -58,5 +58,8 @@ ssh host user pass 2222   # SSH on custom port
 nc example.com 80         # Open a TCP connection (netcat)
 nmap example.com -p 22,80 # Quick TCP scan
 reset                     # Hardware reset via RST of the W5500
+```
 
 ## 🔧 Hardware
+![w5500-ethernet-netzwerk-internet-modul-192960](https://github.com/user-attachments/assets/48cec3b8-b936-4770-b871-51feb6d98cb5)
+
