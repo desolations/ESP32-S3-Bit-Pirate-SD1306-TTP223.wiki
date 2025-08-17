@@ -33,7 +33,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP3.
 
 Configure the SPI bus pins/params and the MAC used by the Ethernet interface.
 
-**Supported parameters (from the service):**
+**Supported parameters:**
 
 - **CS** (Chip Select) — `pinCS`
 - **SCK / MISO / MOSI** — `pinSCK`, `pinMISO`, `pinMOSI`
