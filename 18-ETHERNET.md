@@ -48,15 +48,15 @@ Configure the SPI bus pins/params and the MAC used by the Ethernet interface.
 ## 📌 Example Usage
 
 ```bash
-mode ethernet     # Switch to Ethernet mode
-config            # Configure SPI pins, IRQ, MAC and SPI speed
-connect           # Acquire IP via DHCP
-status            # Show link & IP details
-ping 8.8.8.8      # Ping Google DNS
+mode ethernet             # Switch to Ethernet mode
+config                    # Configure SPI pins, IRQ, MAC and SPI speed
+connect                   # Acquire IP via DHCP
+status                    # Show link & IP details
+ping 8.8.8.8              # Ping Google DNS
 ssh host user pass        # SSH on default port 22
 ssh host user pass 2222   # SSH on custom port
 nc example.com 80         # Open a TCP connection (netcat)
-nmap example.com -p 1-1024  # Quick TCP scan
-reset             # Hardware reset of the W5500
+nmap example.com -p 22,80 # Quick TCP scan
+reset                     # Hardware reset via RST of the W5500
 
 ## 🔧 Hardware
