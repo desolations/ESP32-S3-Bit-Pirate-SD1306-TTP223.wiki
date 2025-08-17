@@ -24,7 +24,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP3.
 - Uses a **W5500** over SPI with the official ESP-IDF Ethernet driver and the **lwIP** TCP/IP stack.
 - Currently **DHCP only** (static IP not exposed yet in the CLI).
 - `ping` supports either raw IPs (e.g., `8.8.8.8`) or hostnames (e.g., `example.com`).
-- `ssh`, `nc`, and `nmap` commands are routed to their dedicated services (`SshService`, `NetcatService`, `NmapService`).
+- `ssh`, `nc`, and `nmap` commands are the same as WiFi mode.
 - On **M5Stick (ESP32)** the Ethernet stack is **disabled** to avoid IRAM overflow.
 
 ---
