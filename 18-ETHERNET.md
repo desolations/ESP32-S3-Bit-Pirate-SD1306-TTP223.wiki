@@ -42,7 +42,7 @@ Configure the SPI bus pins/params and the MAC used by the Ethernet interface.
 - **RST** (W5500 Reset) — `pinRST` (optional)
 - **SPI Freq** — `spiHz` (e.g., `8000000` for 8 MHz)
 - **MAC** — default or custom MAC, e.g., `DE:AD:BE:EF:00:42`
-- W5500 Pinout
+- W5500 Pinout (Use 3.3V)
 - ![ethernet-module-pinout](https://github.com/user-attachments/assets/4e720065-8d2c-49ad-911c-27e2c8ffbd3d)
 
 ---
