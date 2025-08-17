@@ -26,8 +26,6 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 - `ping` supports either raw IPs (e.g., `8.8.8.8`) or hostnames (e.g., `example.com`).
 - `ssh`, `nc`, and `nmap` commands are the same as WiFi mode.
 - On **M5Stick (ESP32)** the Ethernet stack is **disabled** to avoid IRAM overflow.
-- W5500 Pinout
-- ![ethernet-module-pinout](https://github.com/user-attachments/assets/4e720065-8d2c-49ad-911c-27e2c8ffbd3d)
 
 
 ---
@@ -44,7 +42,8 @@ Configure the SPI bus pins/params and the MAC used by the Ethernet interface.
 - **RST** (W5500 Reset) — `pinRST` (optional)
 - **SPI Freq** — `spiHz` (e.g., `8000000` for 8 MHz)
 - **MAC** — default or custom MAC, e.g., `DE:AD:BE:EF:00:42`
-
+- W5500 Pinout
+- ![ethernet-module-pinout](https://github.com/user-attachments/assets/4e720065-8d2c-49ad-911c-27e2c8ffbd3d)
 
 ---
 
