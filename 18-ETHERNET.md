@@ -27,7 +27,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP3.
 - `ssh`, `nc`, and `nmap` commands are the same as WiFi mode.
 - On **M5Stick (ESP32)** the Ethernet stack is **disabled** to avoid IRAM overflow.
 - W5500 Pinout
-![ethernet-module-pinout](https://github.com/user-attachments/assets/4e720065-8d2c-49ad-911c-27e2c8ffbd3d)
+- ![ethernet-module-pinout](https://github.com/user-attachments/assets/4e720065-8d2c-49ad-911c-27e2c8ffbd3d)
 
 
 ---
