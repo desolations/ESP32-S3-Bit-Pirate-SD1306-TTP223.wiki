@@ -27,6 +27,9 @@ They allow you to configure and interact with the CAN bus via the MCP2515 module
  - The default CS pin is locked for the device and can't be changed.
  - `send` accepts up to 8 bytes as hexadecimal input, separated by spaces (AA BB 01...)
  - `receive` filters by a specific frame ID.
+ - MCP2515 Pinout
+ - ![MCP2515-Parts](https://github.com/user-attachments/assets/61820975-4277-495b-bf21-b4ef817a45b9)
+
 
 
 ---
