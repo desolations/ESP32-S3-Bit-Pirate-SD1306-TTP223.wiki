@@ -26,7 +26,7 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [15-JTAG](15-JTAG)
 - [16-I2S](16-I2S)
 - [17-CAN](17-CAN)
-- [18-General Commands](18-General)
+- [19-General Commands](19-General)
 
 ## Other Resources
 
