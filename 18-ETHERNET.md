@@ -1,6 +1,6 @@
 # Ethernet Mode
 
-Commands to configure and use the **Ethernet (W5500)** interface on ESP3.
+Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 
 ---
 
