@@ -8,7 +8,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 | Command                | Description                                              |
 |------------------------|----------------------------------------------------------|
-| `sniff`                | Sniff 8-bit data with start/stop bits [NYI]              |
+| `sniff`                | Sniff data with start/stop bits and commands description                   |
 | `config`               | Configure pins and detection thresholds                  |
 | `smartcard`      | Open an interactive shell for smartcard (SLE44XX) operations |
 | `[0xAB r:4]`           | Raw instruction syntax for 2WIRE bit patterns [NYI]      |
@@ -41,6 +41,7 @@ The **`smartcard`** command provides an interactive environment to explore, mana
 
 
 ### Notes
+- `sniff` acts as the passive reader that can sniff PSC (Pin code) data and other event on the line.
 - SLE44XX smartcards use the **2-Wire protocol** (not I²C, not ISO7816).  
 - Probe executes an ATR (Answer to reset) for SLE4442 cards.  
 - **PSC (Personal Security Code)** is usually 3 bytes long.  
