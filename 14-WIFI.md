@@ -73,10 +73,12 @@ webui                            # Print URL for Web UI if connected
 ```
 
 
-```
+```bash
 # Nmap
-nmap example.com                          # Default scan (100 most common TCP ports)
-nmap example.com -p 22,80                 # TCP scan ports 22 and 80
-nmap example.com -p 1-100                 # TPC scan ports 1 to 100
-nmap example.com -sU -p 53,123            # UDP scan on DNS (53) and NTP (123) ports
+nmap example.com                  # Default scan (100 most common TCP ports)
+nmap 192.168.1.1                  # Default scan using ip (100 most common TCP ports)
+nmap 192.168.1.10 -p 22           # TCP Scan on port 22
+nmap example.com -p 22,80         # TCP scan ports 22 and 80
+nmap example.com -p 1-100         # TPC scan ports 1 to 100
+nmap example.com -sU -p 53,123    # UDP scan on DNS (53) and NTP (123) ports
 ```
