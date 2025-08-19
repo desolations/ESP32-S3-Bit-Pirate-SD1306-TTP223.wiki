@@ -68,7 +68,15 @@ ssh myssh.com user password      # Connect to myssh.com via SSH
 ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
-nmap 192.168.1.12 -p 22          # Check port 22 on host
-nmap 192.168.1.12                # Check all top 100 ports on host
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
+```
+
+
+```
+# Nmap
+nmap example.com                          # Default scan (100 most common TCP ports)
+nmap example.com -p 22,80                 # TCP scan ports 22 and 80
+nmap example.com -p 1-100                 # TPC scan ports 1 to 100
+nmap example.com -sU -p 53,123            # UDP scan on DNS (53) and NTP (123) ports
+```
