@@ -13,7 +13,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 | `ping <host>`             | Ping an IP address or hostname                                    |
 | `ssh <host> <user> <pass> [port]` | Open an **SSH** session (optional `port`, default 22)      |
 | `nc <host> <port>`        | Open a **netcat** TCP session                                     |
-| `nmap <host> [-p ports]`  | Quick TCP port scan on the target host                            |
+| `nmap <host> [-p ports]`  | TCP/UDP port scan on the target host with options                            |
 | `reset`                   | Hardware reset of the Ethernet module                             |
 | `config`                  | Configure SPI pins, IRQ, SPI speed, and MAC address               |
 
