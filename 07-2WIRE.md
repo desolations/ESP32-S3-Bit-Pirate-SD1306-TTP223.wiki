@@ -8,7 +8,7 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 
 | Command                | Description                                              |
 |------------------------|----------------------------------------------------------|
-| `sniff`                | Sniff data with start/stop bits and commands description                   |
+| `sniff`                | Sniff data on IO/CLK with start/stop bits and commands description                   |
 | `config`               | Configure pins and frequency                 |
 | `smartcard`      | Open an interactive shell for smartcard (SLE44XX) operations |
 | `[0xAB r:4]`           | Raw instruction syntax for 2WIRE bit patterns [NYI]      |
