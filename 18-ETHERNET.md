@@ -64,8 +64,8 @@ reset                     # Hardware reset via RST of the W5500
 ```
 # Nmap
 nmap example.com                          # Default scan (100 most common TCP ports)
-nmap example.com -p 22,80                 # Scan ports 22 and 80
-nmap example.com -p 1-100                 # Scan ports 1 to 100
+nmap example.com -p 22,80                 # TCP scan ports 22 and 80
+nmap example.com -p 1-100                 # TPC scan ports 1 to 100
 nmap example.com -sU -p 53,123            # UDP scan on DNS (53) and NTP (123) ports
 ```
 
