@@ -41,7 +41,6 @@ The **`smartcard`** command provides an interactive environment to explore, mana
 
 
 ### Notes
-- `sniff` acts as the passive reader that can sniff PSC (Pin code) data and other event on the line.
 - SLE44XX smartcards use the **2-Wire protocol** (not I²C, not ISO7816).  
 - Probe executes an ATR (Answer to reset) for SLE4442 cards.  
 - **PSC (Personal Security Code)** is usually 3 bytes long.  
