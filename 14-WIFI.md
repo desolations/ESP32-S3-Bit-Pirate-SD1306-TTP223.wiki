@@ -22,6 +22,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `probe`                     | Scans and connect to open Wi-Fi networks to find internet access        |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
+| `ap spam`                   | Spams access points creation with random SSID                               |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
@@ -66,6 +67,7 @@ ping 8.8.8.8                     # Ping google DNS
 ping google.com                  # Ping google website
 ssh myssh.com user password      # Connect to myssh.com via SSH
 ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
+ap spam                          # Spams beacons
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
 disconnect                       # Disconnect from network
