@@ -20,7 +20,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
 | `probe`                     | Scan networks to find open ones and try if a web access is available        |
-| `discovery`                 | Discovers devices on the network and list them                  |
+| `discovery`                 | Discovers devices on the connected local network and list them                  |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ap spam`                   | Spams access points creation with random SSID                               |
