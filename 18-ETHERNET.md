@@ -11,6 +11,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 | `connect`                 | Connect via **DHCP**                                              |
 | `status`                  | Show interface status (Link, IP, Mask, GW, DNS, MAC, speed/duplex)|
 | `ping <host>`             | Ping an IP address or hostname                                    |
+| `discovery`                 | Discovers devices on the connected local network and list them                  |
 | `ssh <host> <user> <pass> [port]` | Open an **SSH** session (optional `port`, default 22)      |
 | `nc <host> <port>`        | Open a **netcat** TCP session                                     |
 | `nmap <host> [-p ports]`  | TCP/UDP port scan on the target host with options                            |
