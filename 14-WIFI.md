@@ -19,7 +19,8 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `connect`     | Scans and select a Wi-Fi Network to connect with        |
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
-| `probe`                     | Scans and connect to open Wi-Fi networks to find internet access        |
+| `probe`                     | Discovers devices on the network and list them        |
+| `discovery`                 | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ap spam`                   | Spams access points creation with random SSID                               |
@@ -41,6 +42,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **connect** stores credentials in NVS for auto-reconnect after reboot.
 - **ap** will fallback to dual mode (AP + STA) if existing credentials are saved.
 - **spoof** only works before starting Wi-Fi. Use `reset` first.
+- **discover** will send a ping request across all network local adresses to list devices
 - **scan** displays encryption type, BSSID, channel, RSSI, and flags like `[open]`, `[vulnerable]`, `[hidden]`.
 - **sniff** cycles through Wi-Fi channels (1–13) and logs packets in real time.
 - **webui** URL is shown if connected via Wi-Fi STA.
