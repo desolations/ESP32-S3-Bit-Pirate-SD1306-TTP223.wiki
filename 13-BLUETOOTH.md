@@ -15,9 +15,9 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 | `status`                | Displays the current Bluetooth mode, MAC address, and connection status     |
 | `server [name]`         | Starts a BLE HID server named `name` (default: *Bus-Pirate-Bluetooth*)      |
 | `keyboard <text>`       | Sends a text string over BLE HID keyboard (requires `server` to be started) |
-| `mouse <x> <y>`         | Sends a relative mouse movement                                              |
-| `mouse move <x> <y>`    | Alternative form to move the BLE mouse cursor                               |
-| `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval)                                          |
+| `mouse <x> <y>`         | Sends a relative mouse movement (requires `server` to be started)                                             |
+| `mouse move <x> <y>`    | Alternative form to move the BLE mouse cursor (requires `server` to be started)                            |
+| `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval, requires `server` to be started)                                       |
 | `mouse click`           | Sends a single mouse left-click over BLE HID                                |
 | `reset`                 | Stops any active Bluetooth session and resets the Bluetooth subsystem       |
 
