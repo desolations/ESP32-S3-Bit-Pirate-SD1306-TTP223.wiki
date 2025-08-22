@@ -49,6 +49,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **webui** URL is shown if connected via Wi-Fi STA.
 - **nc** debugs raw protocols, testing server responses, or communicating with custom services directly over TCP.
 - **nmap** to check the state of the given port on the specified hosts. Use `-p 22,80,223`, `-p 10-50` to specify multiples ports.
+- **http get** works with both http and https, example: `http://www.google/com` `google.com` `https://example.com` (default to https if no prefix provided)
 - **deauth** Works on most 2.4 GHz Wi-Fi devices up to WPA2, though some modern clients may resist.
 - **probe** continuously scans for open Wi-Fi networks, attempts to connect to each one, and checks internet access is available.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
@@ -73,6 +74,9 @@ ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
 ap spam                          # Spams beacons
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
+http get google.com       # HTTP get on https://google.com
+http get https//exmpl.com # HTTP get on host
+http get 8.8.8.8          # HTTP get on google DNS
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
 ```
