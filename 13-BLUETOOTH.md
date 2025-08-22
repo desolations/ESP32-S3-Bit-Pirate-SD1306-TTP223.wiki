@@ -32,7 +32,7 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 - `sniff` works even if no connection is active, and logs nearby advertisements and traffic.
 - `server` initializes BLE HID mode so the device can act as a keyboard or mouse.
 - `keyboard`, `mouse`, and `mouse click` only work in server mode (BLE HID).
-- `keyboard` sends all the keys received in the terminal to BLE HID, press any esp32 button to return.
+- `keyboard` starts a bridge mode where all the keys received in the terminal to BLE HID, press any esp32 button to return.
 - `keyboard <text>` sends the text provided once.
 - `reset` is useful to clear the Bluetooth state (e.g., before re-pairing or spoofing).
 - Keyboard and mouse actions follow standard HID protocol behavior.
@@ -50,6 +50,7 @@ spoof 12:34:56:78:9A:BC
 sniff
 server My-BLE-Device
 server
+keyboard
 keyboard Hello world
 mouse -100 -50
 mouse move 100 100
