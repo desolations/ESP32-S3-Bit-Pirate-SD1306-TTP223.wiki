@@ -17,6 +17,7 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 | `keyboard <text>`       | Sends a text string over BLE HID keyboard (requires `server` to be started) |
 | `mouse <x> <y>`         | Sends a relative mouse movement                                              |
 | `mouse move <x> <y>`    | Alternative form to move the BLE mouse cursor                               |
+| `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed. Default 1sec interval                                           |
 | `mouse click`           | Sends a single mouse left-click over BLE HID                                |
 | `reset`                 | Stops any active Bluetooth session and resets the Bluetooth subsystem       |
 
