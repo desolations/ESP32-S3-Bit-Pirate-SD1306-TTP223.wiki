@@ -28,7 +28,7 @@ Only available on **S3**. Not supported on M5Stick.
 
 - USB commands are **not supported on M5Stick**.
 - HID interfaces (keyboard, mouse, gamepad) send their data via native USB.
-- `keyboard` sends all the keys received in the terminal to USB HID, press any esp32 button to return.
+- `keyboard` starts a bridge mode where all the keys received in the terminal are sent to USB HID, press any esp32 button to return.
 - `keyboard <text>` sends the text provided once.
 - `mouse` move values are capped to -127 to 127.
 - The `stick` command exposes the SD card over USB as a storage drive (may take up to 30 seconds).
