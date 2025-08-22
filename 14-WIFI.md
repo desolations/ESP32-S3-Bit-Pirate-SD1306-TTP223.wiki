@@ -74,9 +74,9 @@ ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
 ap spam                          # Spams beacons
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
-http get google.com       # HTTP get on https://google.com
-http get https//exmpl.com # HTTP get on host
-http get 8.8.8.8          # HTTP get on google DNS
+http get google.com              # HTTPS get on https://google.com
+http get https//exmpl.com        # HTTPS get on host
+http get http://8.8.8.8          # HTTP get on google DNS
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
 ```
