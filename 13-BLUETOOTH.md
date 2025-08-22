@@ -14,7 +14,7 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 | `sniff`                 | Starts a passive sniffer that logs nearby Bluetooth traffic                 |
 | `status`                | Displays the current Bluetooth mode, MAC address, and connection status     |
 | `server [name]`         | Starts a BLE HID server named `name` (default: *Bus-Pirate-Bluetooth*)      |
-| `keyboard`              | Bridge mode, forwarding terminal keystrokes as an BLE HID keyboard (requires `server` to be started)|
+| `keyboard`              | Bridge mode, forwarding all terminal keystrokes as an BLE HID keyboard. Press a esp32 button to stop (requires `server` to be started)|
 | `keyboard <text>`       | Sends a text string over BLE HID keyboard (requires `server` to be started) |
 | `mouse <x> <y>`         | Sends a relative mouse movement (requires `server` to be started)                                             |
 | `mouse move <x> <y>`    | Alternative form to move the BLE mouse cursor (requires `server` to be started)                            |
