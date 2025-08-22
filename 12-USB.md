@@ -12,7 +12,7 @@ Only available on **S3**. Not supported on M5Stick.
 
 | Command                      | Description                                                                  |
 |------------------------------|------------------------------------------------------------------------------|
-| `keyboard`              | Bridge mode, forwarding all terminal keystrokes as an USB HID keyboard. Press an esp32 button to stop (requires `server` to be started) |
+| `keyboard`              | Bridge mode, forwarding all terminal keystrokes as an USB HID keyboard. Press an esp32 button to stop |
 | `keyboard <text>`           | Sends the provided text via USB Keyboard HID                                 |
 | `mouse <x> <y>`             | Moves the USB mouse cursor by the given X/Y values                           |
 | `mouse click`               | Sends a left-click mouse event                                               |
