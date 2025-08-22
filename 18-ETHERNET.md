@@ -15,7 +15,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 | `ssh <host> <user> <pass> [port]` | Open an **SSH** session (optional `port`, default 22)      |
 | `nc <host> <port>`        | Open a **netcat** TCP session                                     |
 | `nmap <host> [-p ports]`  | TCP/UDP port scan on the target host with options                            |
-| `http get <url>` | Performs an HTTP GET to the specified URL, returning headers and the JSON body (if response content type is json) |
+| `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
 | `reset`                   | Hardware reset of the Ethernet module                             |
 | `config`                  | Configure SPI pins, IRQ, SPI speed, and MAC address               |
 
