@@ -33,6 +33,7 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 - `server` initializes BLE HID mode so the device can act as a keyboard or mouse.
 - `keyboard`, `mouse`, and `mouse click` only work in server mode (BLE HID).
 - `keyboard` sends all the keys received in the terminal to BLE HID, press any esp32 button to return.
+- `keyboard <text>` sends the text provided once.
 - `reset` is useful to clear the Bluetooth state (e.g., before re-pairing or spoofing).
 - Keyboard and mouse actions follow standard HID protocol behavior.
 - **Bluetooth HID commands will not work unless `server` has been started** and a device is connected.
