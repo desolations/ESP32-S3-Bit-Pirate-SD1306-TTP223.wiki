@@ -15,7 +15,7 @@ Only available on **S3**. Not supported on M5Stick.
 | `keyboard <text>`           | Sends the provided text via USB Keyboard HID                                 |
 | `mouse <x> <y>`             | Moves the USB mouse cursor by the given X/Y values                           |
 | `mouse click`               | Sends a left-click mouse event                                               |
-| `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed. Default 1sec interval                                             |
+| `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval)                                          |
 | `gamepad <key>`             | Emulates a gamepad button press (e.g., `A`, `B`, `LEFT`, etc.)               |
 | `stick`                     | Starts USB Mass Storage mode (via SD card)                                   |
 | `reset`                     | Resets the USB interface                                                     |
