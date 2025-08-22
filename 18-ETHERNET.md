@@ -15,6 +15,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 | `ssh <host> <user> <pass> [port]` | Open an **SSH** session (optional `port`, default 22)      |
 | `nc <host> <port>`        | Open a **netcat** TCP session                                     |
 | `nmap <host> [-p ports]`  | TCP/UDP port scan on the target host with options                            |
+| `http get <url>` | Performs an HTTP GET to the specified URL, returning headers and the JSON body (if response content type is json) |
 | `reset`                   | Hardware reset of the Ethernet module                             |
 | `config`                  | Configure SPI pins, IRQ, SPI speed, and MAC address               |
 
@@ -26,6 +27,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 - Currently **DHCP only** (static IP not exposed yet in the CLI).
 - `ping` supports either raw IPs (e.g., `8.8.8.8`) or hostnames (e.g., `example.com`).
 - `ssh`, `nc`, and `nmap` commands are the same as WiFi mode.
+- `http get` works with both http and https.
 - On **M5Stick (ESP32)** the Ethernet stack is **disabled** to avoid IRAM overflow.
 
 
@@ -59,6 +61,9 @@ ping 8.8.8.8              # Ping Google DNS
 ssh host user pass        # SSH on default port 22
 ssh host user pass 2222   # SSH on custom port
 nc example.com 80         # Open a TCP connection (netcat)
+http get google.com       # HTTP get on https://google.com
+http get https//exmpl.com # HTTP get on host
+http get 8.8.8.8          # HTTP get on google DNS
 reset                     # Hardware reset via RST of the W5500
 ```
 
