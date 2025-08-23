@@ -89,3 +89,7 @@ nmap example.com -p 22,80         # TCP scan ports 22 and 80
 nmap example.com -p 1-100         # TPC scan ports 1 to 100
 nmap example.com -sU -p 53,123    # UDP scan on DNS (53) and NTP (123) ports
 ```
+
+## ▶️ Demo
+![demo14](https://github.com/user-attachments/assets/55322256-3736-43a6-af17-a63ab37065e0)
+
