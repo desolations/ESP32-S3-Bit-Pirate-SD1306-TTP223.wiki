@@ -3,8 +3,6 @@
 This mode provides control over Wi-Fi connectivity, scanning, spoofing, and sniffing.  
 Supports both **client** and **access point (AP)** modes.
 
-M5Stick users must use the `connect <ssid> <password>` command via the terminal to configure Wi-Fi.
-
 The credentials will be **saved automatically** to enable future use of the Web CLI mode.
 
 ⚠️ Wi-Fi Warning: Avoid using Wi-Fi commands (like disconnect, sniff, or reset) while connected via Web CLI, it will break the connection.
