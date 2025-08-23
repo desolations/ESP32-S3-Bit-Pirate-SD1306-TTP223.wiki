@@ -30,6 +30,7 @@ It supports basic scanning, reading, writing, and sniffing features.
 - The `write id` and `write sp` commands expect **8 bytes** in hex format (e.g. `write id 0x01 0x02 0x03 0x04 0x05 0x0 0x07 0x08`).
 - Without data provided, the `write id|sp` commands will prompt for 8 bytes.
 - The `ibutton` implementation follows the **official Dallas 1-Wire protocol** for ID programming, including the proper timing sequence and command structure.
+- Prefers USB Serial over WiFi web to copy ibuttons, the timing is critical and the web server could disturb the copy.
 - `sniff` is useful when passively monitoring a 1-Wire bus connected to another master device.   It attempts to **automatically detect known 1-Wire timing patterns**, including **reset pulses**, **presence responses**, and **bit-slots**, to reconstruct readable transactions.
 - `ibutton` Operations on Rom ID for classic iButtons. Works with RW1990 tag (rewrittable)
 - The instruction syntax (`[0x... r:N]`) allows precise control of low-level communication, including bit-level reads, delays, and raw hex sequences.
