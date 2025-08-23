@@ -47,10 +47,12 @@ Only available on **S3**. Not supported on M5Stick.
 
 ```bash
 mode usb
+keyboard
 keyboard Hello World
 mouse 100 -120
 mouse 10 127
 mouse click
+mouse jiggle
 gamepad A
 gamepad left
 stick
