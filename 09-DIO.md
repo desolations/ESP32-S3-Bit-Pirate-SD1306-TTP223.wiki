@@ -45,6 +45,7 @@ set 21 H          # Set GPIO 21 to HIGH
 set 21 high       # Set GPIO 21 to HIGH
 set 21 low        # Set GPIO 21 to LOW
 pullup 19         # Enable internal pull-up on GPIO 19
+pulse 1 50        # Set pin 1 to HIGH for 50 us
 sniff 22          # Monitor GPIO 22 transitions
 pwm 5 1000 75     # Output PWM at 1kHz, 75% duty on GPIO 5
 servo 1 90        # Move servo on pin 1 at 90 degres angle
