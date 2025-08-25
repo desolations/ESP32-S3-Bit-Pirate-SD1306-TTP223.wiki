@@ -15,6 +15,7 @@ It’s useful for testing, probing and debugging.
 | `pullup <pin>`                | Configure the pin as INPUT with internal pull-up resistor             |
 | `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
 | `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (duty in %)                          |
+| `servo <pin> <angle>`         | Move an RC servo connected to <pin> to the given angle (0–180°)                             |
 | `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
 | `measure <pin> [ms]`          | Count raising and falling edges to calculate frequency                 |
 | `analog <pin>`                | Read and display analog values of the given pin until ENTER is pressed                   |
@@ -25,7 +26,8 @@ It’s useful for testing, probing and debugging.
 ## 📝 Notes
 
 - All pin numbers must be valid GPIOs.
-- PWM uses `ledcWrite()` and supports 8-bit resolution (0–255).
+- `pwm` uses `ledcWrite()` and supports 8-bit resolution (0–255).
+- `servo` uses 50 Hz PWM with 1–2 ms pulses.
 - `sniff` will log every rising/falling edge of the pin.
 - `reset` also detaches any PWM channel previously attached.
 - `measure` can take the duration in ms as a paramaters (max 5000ms).
