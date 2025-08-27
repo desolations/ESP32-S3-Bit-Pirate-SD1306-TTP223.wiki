@@ -16,6 +16,9 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 | `nc <host> <port>`        | Open a **netcat** TCP session                                     |
 | `nmap <host> [-p ports]`  | TCP/UDP port scan on the target host with options                            |
 | `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
+| `http analyze <url>`                  | Performs an in-depth analysis of a given URL using public APIs (urlscan, W3C validator, etc.) |
+| `lookup mac <mac>`                    | Lookup vendor and details for a given MAC address                           |
+| `lookup ip <ip or url>`                      | Lookup geolocation and details for a given IP address or url                      |
 | `reset`                   | Hardware reset of the Ethernet module                             |
 | `config`                  | Configure SPI pins, IRQ, SPI speed, and MAC address               |
 
