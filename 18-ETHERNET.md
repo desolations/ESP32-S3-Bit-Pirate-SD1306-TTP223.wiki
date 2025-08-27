@@ -30,7 +30,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 - Currently **DHCP only** (static IP not exposed yet in the CLI).
 - `ping` supports either raw IPs (e.g., `8.8.8.8`) or hostnames (e.g., `example.com`).
 - `ssh`, `nc`, and `nmap` commands are the same as WiFi mode.
-- `http get` works with both http and https.
+- `http` works with both http and https.
 - On **M5Stick (ESP32)** the Ethernet stack is **disabled** to avoid IRAM overflow.
 
 
