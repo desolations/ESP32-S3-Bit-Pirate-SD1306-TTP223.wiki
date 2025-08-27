@@ -56,18 +56,17 @@ Configure the SPI bus pins/params and the MAC used by the Ethernet interface.
 ## 📌 Example Usage
 
 ```bash
-mode ethernet             # Switch to Ethernet mode
-config                    # Configure SPI pins, IRQ, MAC and SPI speed
-connect                   # Acquire IP via DHCP
-status                    # Show link & IP details
-ping 8.8.8.8              # Ping Google DNS
-ssh host user pass        # SSH on default port 22
-ssh host user pass 2222   # SSH on custom port
-nc example.com 80         # Open a TCP connection (netcat)
-http get google.com       # HTTP get on https://google.com
-http get https//exmpl.com # HTTP get on host
-http get 8.8.8.8          # HTTP get on google DNS
-reset                     # Hardware reset via RST of the W5500
+mode ethernet                  # Switch to Ethernet mode
+config                         # Configure SPI pins, IRQ, MAC and SPI speed
+connect                        # Acquire IP via DHCP
+status                         # Show link & IP details
+ping 8.8.8.8                   # Ping Google DNS
+ssh host user pass             # SSH on default port 22
+ssh host user pass 2222        # SSH on custom port
+nc example.com 80              # Open a TCP connection (netcat)
+lookup ip 8.8.8.8              # Get loc and infos about ip
+lookup mac 44:38:39:ff:ef:57   # Get infos about mac addr
+reset                          # Hardware reset via RST of the W5500
 ```
 
 ```bash
@@ -79,6 +78,16 @@ nmap example.com -p 22,80         # TCP scan ports 22 and 80
 nmap example.com -p 1-100         # TPC scan ports 1 to 100
 nmap example.com -sU -p 53,123    # UDP scan on DNS (53) and NTP (123) ports
 ```
+
+```bash
+# HTTP
+http get google.com              # HTTPS get on https://google.com
+http get https//exmpl.com        # HTTPS get on host
+http get http://8.8.8.8          # HTTP get on google DNS
+http analyze google.com          # HTTPS analyze on https://google.com
+http analyze https//exmpl.com    # HTTPS analyze on url
+```
+
 
 ## 🔧 Hardware
 ![w5500-ethernet-netzwerk-internet-modul-192960](https://github.com/user-attachments/assets/48cec3b8-b936-4770-b871-51feb6d98cb5)
