@@ -27,6 +27,9 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
 | `nmap <host> [-p ports]` | Check ports on <host> and tell if it’s open, closed, or filtered. Check common 100 ports if no port specified |
 | `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
+| `http analyze <url>`                  | Performs an in-depth analysis of a given URL using public APIs (urlscan, W3C validator, etc.) |
+| `lookup mac <mac>`                    | Lookup vendor and details for a given MAC address                           |
+| `lookup ip <ip>`                      | Lookup geolocation and details for a given IP address or url                      |
 | `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   | 
 | `spoof sta <mac>`           | Changes MAC address of station interface                                    |
 | `spoof ap <mac>`            | Changes MAC address of access point interface                               |                      
@@ -47,7 +50,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **webui** URL is shown if connected via Wi-Fi STA.
 - **nc** debugs raw protocols, testing server responses, or communicating with custom services directly over TCP.
 - **nmap** to check the state of the given port on the specified hosts. Use `-p 22,80,223`, `-p 10-50` to specify multiples ports.
-- **http get** works with both http and https, example: `http://www.google/com` `google.com` `https://example.com` (default to https if no prefix provided)
+- **http** works with both http and https, example: `http://www.google/com` `google.com` `https://example.com` (default to https if no prefix provided)
 - **deauth** Works on most 2.4 GHz Wi-Fi devices up to WPA2, though some modern clients may resist.
 - **probe** continuously scans for open Wi-Fi networks, attempts to connect to each one, and checks internet access is available.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
@@ -75,6 +78,11 @@ nc 192.168.1.12 80               # Start Netcat to given host and port
 http get google.com              # HTTPS get on https://google.com
 http get https//exmpl.com        # HTTPS get on host
 http get http://8.8.8.8          # HTTP get on google DNS
+http analyze google.com          # HTTPS analyze on https://google.com
+http analyze https//exmpl.com    # HTTPS analyze on url
+lookup ip 8.8.8.8                # Get infos about ip address
+lookup ip github.com             # Get infos about url
+lookup mac 44:38:39:ff:ef:57     # Get infos about mac address
 disconnect                       # Disconnect from network
 webui                            # Print URL for Web UI if connected
 ```
