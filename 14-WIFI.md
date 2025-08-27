@@ -51,6 +51,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **nc** debugs raw protocols, testing server responses, or communicating with custom services directly over TCP.
 - **nmap** to check the state of the given port on the specified hosts. Use `-p 22,80,223`, `-p 10-50` to specify multiples ports.
 - **http** works with both http and https, example: `http://www.google/com` `google.com` `https://example.com` (default to https if no prefix provided)
+- **lookup** uses a online database, if the given url was never scanned before, it will return no results
 - **deauth** Works on most 2.4 GHz Wi-Fi devices up to WPA2, though some modern clients may resist.
 - **probe** continuously scans for open Wi-Fi networks, attempts to connect to each one, and checks internet access is available.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
