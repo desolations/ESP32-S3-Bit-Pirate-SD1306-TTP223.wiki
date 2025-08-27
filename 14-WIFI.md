@@ -76,11 +76,6 @@ ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
 ap spam                          # Spams beacons
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
-http get google.com              # HTTPS get on https://google.com
-http get https//exmpl.com        # HTTPS get on host
-http get http://8.8.8.8          # HTTP get on google DNS
-http analyze google.com          # HTTPS analyze on https://google.com
-http analyze https//exmpl.com    # HTTPS analyze on url
 lookup ip 8.8.8.8                # Get infos about ip address
 lookup ip github.com             # Get infos about url
 lookup mac 44:38:39:ff:ef:57     # Get infos about mac address
@@ -98,6 +93,17 @@ nmap example.com -p 22,80         # TCP scan ports 22 and 80
 nmap example.com -p 1-100         # TPC scan ports 1 to 100
 nmap example.com -sU -p 53,123    # UDP scan on DNS (53) and NTP (123) ports
 ```
+
+
+```bash
+# HTTP
+http get google.com              # HTTPS get on https://google.com
+http get https//exmpl.com        # HTTPS get on host
+http get http://8.8.8.8          # HTTP get on google DNS
+http analyze google.com          # HTTPS analyze on https://google.com
+http analyze https//exmpl.com    # HTTPS analyze on url
+```
+
 
 ## ▶️ Demo
 ![demo14](https://github.com/user-attachments/assets/55322256-3736-43a6-af17-a63ab37065e0)
