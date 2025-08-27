@@ -28,8 +28,8 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `nmap <host> [-p ports]` | Check ports on <host> and tell if it’s open, closed, or filtered. Check common 100 ports if no port specified |
 | `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
 | `http analyze <url>`                  | Performs an in-depth analysis of a given URL using public APIs (urlscan, W3C validator, etc.) |
-| `lookup mac <mac>`                    | Lookup vendor and details for a given MAC address                           |
-| `lookup ip <ip or url>`                      | Lookup geolocation and details for a given IP address or url                      |
+| `lookup mac <mac addr>`                    | Lookup vendor and details for a given MAC address                           |
+| `lookup ip <ip addr>`                      | Lookup geolocation and details for a given IP address or url                      |
 | `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   | 
 | `spoof sta <mac>`           | Changes MAC address of station interface                                    |
 | `spoof ap <mac>`            | Changes MAC address of access point interface                               |                      
