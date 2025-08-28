@@ -24,6 +24,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `ap spam`                   | Spams access points creation with random SSID                               |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
+| `telnet <host> [port]`|Start an interactive Telnet session with the given host, using optional port (default: 23) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
 | `nmap <host> [-p ports]` | Check ports on <host> and tell if it’s open, closed, or filtered. Check common 100 ports if no port specified |
 | `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
