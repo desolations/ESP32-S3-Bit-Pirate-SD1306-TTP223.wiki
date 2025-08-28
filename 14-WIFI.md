@@ -74,6 +74,8 @@ ping 8.8.8.8                     # Ping google DNS
 ping google.com                  # Ping google website
 ssh myssh.com user password      # Connect to myssh.com via SSH
 ssh myssh.com user pass 2022     # Connect to myssh.com via SSH with port 2022
+telnet telehack.com              # Telnet on url default port 23
+telnet 64.13.139.230 23          # Telnet on ip with port 23 
 ap spam                          # Spams beacons
 ap MyHotspot 12345678            # Start AP with optional STA fallback
 nc 192.168.1.12 80               # Start Netcat to given host and port
