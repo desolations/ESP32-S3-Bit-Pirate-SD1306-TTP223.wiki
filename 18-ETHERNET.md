@@ -16,6 +16,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 | `telnet <host> [port]`|Start an interactive Telnet session with the given host, using optional port (default: 23) |
 | `nc <host> <port>`        | Open a **netcat** TCP session                                     |
 | `nmap <host> [-p ports]`  | TCP/UDP port scan on the target host with options                            |
+| `modbus <host> [port]` | Opens an interactive Modbus session with the given host, using optional port (default: 522) |
 | `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
 | `http analyze <url>`                  | Performs an in-depth analysis of a given URL using public APIs (urlscan, W3C validator, etc.) |
 | `lookup mac <mac addr>`                    | Lookup vendor and details for a given MAC address                           |
@@ -66,6 +67,7 @@ ssh host user pass             # SSH on default port 22
 ssh host user pass 2222        # SSH on custom port
 telnet telehack.com            # Telnet on url default port 23
 telnet 64.13.139.230 23        # Telnet on ip with port 23 
+modbus 45.8.248.56             # Modbus session with default port 522
 nc example.com 80              # Open a TCP connection (netcat)
 lookup ip 8.8.8.8              # Get loc and infos about ip
 lookup mac 44:38:39:ff:ef:57   # Get infos about mac addr
