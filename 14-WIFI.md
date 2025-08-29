@@ -49,6 +49,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 - **discover** will send a ping request across all network local adresses to list devices
 - **scan** displays encryption type, BSSID, channel, RSSI, and flags like `[open]`, `[vulnerable]`, `[hidden]`.
 - **sniff** cycles through Wi-Fi channels (1–13) and logs packets in real time.
+- **modbus** opens an interactive shell with read, write monitor operations on holding, coils and inputs.
 - **webui** URL is shown if connected via Wi-Fi STA.
 - **nc** debugs raw protocols, testing server responses, or communicating with custom services directly over TCP.
 - **nmap** to check the state of the given port on the specified hosts. Use `-p 22,80,223`, `-p 10-50` to specify multiples ports.
