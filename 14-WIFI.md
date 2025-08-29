@@ -27,6 +27,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `telnet <host> [port]`|Start an interactive Telnet session with the given host, using optional port (default: 23) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
 | `nmap <host> [-p ports]` | Check ports on <host> and tell if it’s open, closed, or filtered. Check common 100 ports if no port specified |
+| `modbus <host> [port]` | Opens an interactive Modbus session with the given host, using optional port (default: 522) |
 | `http get <url>` | Performs an HTTP(s) GET to the specified URL, returning headers and the JSON body (if response content type is json) |
 | `http analyze <url>`                  | Performs an in-depth analysis of a given URL using public APIs (urlscan, W3C validator, etc.) |
 | `lookup mac <mac addr>`                    | Lookup vendor and details for a given MAC address                           |
