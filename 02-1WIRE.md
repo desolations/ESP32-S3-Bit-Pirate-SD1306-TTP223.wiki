@@ -24,6 +24,36 @@ It supports basic scanning, reading, writing, and sniffing features.
 
 ---
 
+## ⚙️ 1-Wire EEPROM Shell
+The **`eeprom`** command provides an interactive environment to explore, manage, and erase 1-Wire EEPROM chips.
+
+### Actions
+
+- 🔍 **Probe EEPROM** – Detects the connected 1-Wire EEPROM and identifies its model and size.
+- 📊 **Analyze EEPROM** – Scans the contents for known file signatures, secrets, etc.
+- 📖 **Read bytes** – Reads a sequence of bytes starting at a given memory address.
+- ✏️ **Write bytes** – Writes one or more bytes to a specific address, with automatic page handling.
+- 🗃️ **Dump EEPROM** – Outputs the entire EEPROM contents in hex dump format.
+- 💣 **Erase EEPROM** – Wipes the chip by writing 0x00 across all pages.
+- 🚪 **Exit Shell** – Leaves the 1-Wire EEPROM shell and returns to the previous menu.
+
+### Supported Models
+
+| Model      | Capacity | Page Size | Family Code | CRC16 | Notes                              |
+|------------|----------|-----------|-------------|--------|-------------------------------------|
+| DS2431     | 128 B    | 8 B       | `0x2D`      | ✅     | 1 Kbit – 4 pages of 8 bytes         |
+| DS2433     | 512 B    | 32 B      | `0x23`      | ✅     | 4 Kbit – 16 pages of 32 bytes       |
+| DS28EC20   | 2560 B   | 32 B      | `0x43`      | ✅     | 20 Kbit – 80 pages of 32 bytes      |
+
+- Compatible with **Maxim Integrated** 1-Wire EEPROMs with CRC16 page protection.  
+- All supported models implement **CRC16 verification** during read/write.  
+- Only one device should be present on the 1-Wire bus during operations.  
+- Pull-up resistor (4.7kΩ) is recommended on the **DQ** line.
+
+- Typical 1-Wire `eeprom` pinout:
+
+---
+
 ## 📝 Notes
 
 - You can use `scan` to discover devices like DS18B20 or iButtons.
