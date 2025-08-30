@@ -51,6 +51,7 @@ write sp
 write sp 0xDE 0xCD 0xAA 0x4 0x5 0x6 0x7 0x8
 temp
 ibutton   # open interactive shell
+eeprom    # open interactive shell
 [0x33 r:8] # Send read cmd and read 8 bytes
 ```
 
