@@ -30,10 +30,11 @@ The **M5Stack Cardputer** includes a built-in keyboard, so:
 
 ---
 
-## Getting Started with M5StampS3, AtomS3, S3 DevKit
+## Getting Started with M5StampS3, AtomS3, S3 DevKit, Xiao S3
 ![stamps3](https://github.com/user-attachments/assets/7a074dca-e483-4460-9281-fe381a7e42a3)
 ![atom](https://github.com/user-attachments/assets/569fd6ca-93be-4140-b962-4c0f230ccfdc)
 ![s3-devkit](https://github.com/user-attachments/assets/809a5f81-f376-44ac-89db-601ec4a137c2)
+![xiaos3](https://github.com/user-attachments/assets/b63e425f-a237-48a9-a8d8-db616e73adbd)
 
 
 These devices have no built-in screen or keyboard, so initial setup must be done **via Serial**.
