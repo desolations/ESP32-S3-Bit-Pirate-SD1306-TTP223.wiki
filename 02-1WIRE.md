@@ -95,3 +95,4 @@ eeprom    # open interactive shell
 ![ibutton-key-tag-ds1990a-f5](https://github.com/user-attachments/assets/3a71a85b-906a-4a33-8947-03e9e2c5f70c)
 
 ![fezfzeezf](https://github.com/user-attachments/assets/383583b9-0c60-4729-8fb4-ea0cb9f36b08)
+![erger](https://github.com/user-attachments/assets/29cedcf3-6dd3-43ba-ad8e-340474ac8484)
