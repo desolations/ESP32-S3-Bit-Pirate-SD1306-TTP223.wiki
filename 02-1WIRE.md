@@ -30,7 +30,7 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 ### Actions
 
 - 🔍 **Probe EEPROM** – Detects the connected 1-Wire EEPROM and identifies its model and size.
-- 📊 **Analyze EEPROM** – Scans the contents for known file signatures, secrets, etc.
+- 📊 **Analyze EEPROM** – Scans the contents for data summary.
 - 📖 **Read bytes** – Reads a sequence of bytes starting at a given memory address.
 - ✏️ **Write bytes** – Writes one or more bytes to a specific address, with automatic page handling.
 - 🗃️ **Dump EEPROM** – Outputs the entire EEPROM contents in hex dump format.
@@ -45,12 +45,8 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 | DS2433     | 512 B    | 32 B      | `0x23`      | ✅     | 4 Kbit – 16 pages of 32 bytes       |
 | DS28EC20   | 2560 B   | 32 B      | `0x43`      | ✅     | 20 Kbit – 80 pages of 32 bytes      |
 
-- Compatible with **Maxim Integrated** 1-Wire EEPROMs.  
-- All supported models implement **CRC16 verification** during read/write.  
 - Only one device should be present on the 1-Wire bus during operations.  
 - Pull-up resistor is required on the **DQ** line.
-
-- Typical 1-Wire `eeprom` pinout:
 
 ---
 
