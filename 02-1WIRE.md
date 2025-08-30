@@ -16,6 +16,7 @@ It supports basic scanning, reading, writing, and sniffing features.
 | `write id [8 bytes]`    | Programs a new ROM ID to a supported device, prompt for 8 bytes if not given                      |
 | `write sp [8 bytes]`    | Writes 8 bytes to the scratchpad memory (via 0x0F command), , prompt for 8 bytes if not given                           |
 | `ibutton`          | Open an interactive shell to copy, read and write iButtons (RW1990) |
+| `eeprom`          | Open an interactive shell to dump, read write, analyze and erase 1WIRE EEPROM (DS24/28) |
 | `temp`                  | Reads and decodes the temperature from a connected DS18B20 sensor                      |
 | `config`                | Lets you change the data pin used for 1-Wire communication                           |
 | `[0xAA r:8]` ...        | Allows sending manual 1-Wire instructions with precise control over command flow     |
