@@ -45,10 +45,10 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 | DS2433     | 512 B    | 32 B      | `0x23`      | ✅     | 4 Kbit – 16 pages of 32 bytes       |
 | DS28EC20   | 2560 B   | 32 B      | `0x43`      | ✅     | 20 Kbit – 80 pages of 32 bytes      |
 
-- Compatible with **Maxim Integrated** 1-Wire EEPROMs with CRC16 page protection.  
+- Compatible with **Maxim Integrated** 1-Wire EEPROMs.  
 - All supported models implement **CRC16 verification** during read/write.  
 - Only one device should be present on the 1-Wire bus during operations.  
-- Pull-up resistor (4.7kΩ) is recommended on the **DQ** line.
+- Pull-up resistor is required on the **DQ** line.
 
 - Typical 1-Wire `eeprom` pinout:
 
