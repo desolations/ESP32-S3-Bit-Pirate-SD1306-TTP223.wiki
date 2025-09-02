@@ -17,7 +17,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 
 ## 📝 Notes
 
-- **TI CC1101** (ASK/OOK by default, data 4.8, 135khz), using the **ELECHOUSE_CC1101** driver.
+- **TI CC1101** module is available everywhere for very cheap (1-2$).
 
 ---
 
