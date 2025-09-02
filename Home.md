@@ -28,7 +28,6 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [17-CAN](17-CAN)
 - [18-ETHERNET](18-ETHERNET)
 - [19-SUBGHZ](19-SUBGHZ)
-- [19-General Commands](19-General)
 - [20-General Commands](20-General)
 
 ## Other Resources
