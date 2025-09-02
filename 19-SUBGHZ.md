@@ -19,7 +19,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 
 - **TI CC1101** (ASK/OOK by default, data 4.8, 135khz), using the **ELECHOUSE_CC1101** driver.
 - `sniff` uses **ESP32 RMT** on the **GDO0** pin.
-- `scan` uses a permissive packet profile primarily to read **RSSI** quickly; it doesn’t decode protocols.
+- `scan` switches between bands to find active frequencies.
 
 ---
 
