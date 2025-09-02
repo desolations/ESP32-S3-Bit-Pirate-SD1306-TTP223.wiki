@@ -23,9 +23,8 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 
 ## ⚙️ `config`
 
-Configure the SPI bus pins/params and the CC1101.
 
-**Supported parameters:**
+**Configure the CC1101 pins/params:**
 
 - **CS** (CSN, Chip Select)
 - **SCK / MISO / MOSI**
