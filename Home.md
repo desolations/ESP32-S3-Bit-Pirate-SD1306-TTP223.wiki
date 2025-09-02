@@ -28,7 +28,9 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [17-CAN](17-CAN)
 - [18-ETHERNET](18-ETHERNET)
 - [19-SUBGHZ](19-SUBGHZ)
+- [20-RFID](20-RFID)
 - [20-General Commands](20-General)
+- [21-General Commands](21-General)
 
 ## Other Resources
 
