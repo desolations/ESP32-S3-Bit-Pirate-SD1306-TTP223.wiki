@@ -18,8 +18,6 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 ## 📝 Notes
 
 - **TI CC1101** (ASK/OOK by default, data 4.8, 135khz), using the **ELECHOUSE_CC1101** driver.
-- `sniff` uses **ESP32 RMT** on the **GDO0** pin.
-- `scan` switches between bands to find active frequencies.
 
 ---
 
@@ -29,7 +27,7 @@ Configure the SPI bus pins/params and the CC1101.
 
 **Supported parameters:**
 
-- **CSN** (Chip Select)
+- **CS** (CSN, Chip Select)
 - **SCK / MISO / MOSI**
 - **GDO0**
 - CC1101 Pinout
