@@ -19,7 +19,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 
 - **TI CC1101** module is available everywhere for very cheap (1-2$).
 - **scan** prompts for an RSSI threshold (in dBm) and only reports peaks that meet or exceed that value.
-- Make sure you pick the operating frequency carefully, **a few hertz of offset** can noticeably degrade reception.
+- Make sure you pick the operating frequency carefully, **a few hertz of offset** can noticeably degrade the signal.
 
 ---
 
