@@ -8,7 +8,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 
 | Command        | Description                                                                |
 |----------------|----------------------------------------------------------------------------|
-| `scan`         | Sweep supported frequencies and report **RSSI peaks** to find active frequencies                     |
+| `scan`         | Sweep supported bands and report **RSSI peaks** to find active frequencies                     |
 | `sniff`        | Raw frame sniffer at the current selected frequency |
 | `setfrequency` | Set the operating **frequency** (choose a band list or enter a **Custom** MHz value) |
 | `config`       | Interactive setup of **SPI pins** and **GDO0**, initializes CC1101 |
