@@ -25,6 +25,7 @@ RFID mode targets **13.56 MHz NFC/RFID** tags using the **PN532** reader (I²C
   - **FeliCa** (ISO18092): basic polling and block read/write paths exist but are limited in this tooling.
 - **Write UID** and **Clone** require a **“magic” Classic card** (block‑0 rewritable using the special backdoor). Normal Classic cards **cannot** change UID.
 - **Erase** on Classic performs per‑block authentication. If keys are not default, you’ll get **authentication failed** and the erase will stop. NTAG/Ultralight erase resets NDEF header and clears user pages (skips manufacturer/lock pages).
+- Original code from Rennan Cockles (https://github.com/rennancockles), adapted for the ESP32 Bus Pirate.
 
 ---
 
