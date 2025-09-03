@@ -8,7 +8,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 
 | Command        | Description                                                                |
 |----------------|----------------------------------------------------------------------------|
-| `scan`         | Sweep supported bands and report **RSSI peaks** to find active frequencies                     |
+| `scan`         | Sweep supported bands and report **RSSI peaks** to find the most active frequencies                     |
 | `sniff`        | Raw frame sniffer at the current selected frequency |
 | `replay`       | Record up to **64 raw frames** and **play them back**            |
 | `jam`          | Transmit **random bursts** across a selected band, prompt for hold ms per freq and gap us between burst            |
