@@ -45,6 +45,8 @@ config             # Configure SPI pins and GDO0, initialize CC1101
 setfrequency       # Choose a band or enter a custom MHz value
 scan               # Sweep band and print RSSI peaks (press ENTER to stop)
 sniff              # Raw pulse capture at current freq (press ENTER to stop)
+replay             # Record frames and pres ENTER to replay it
+jam                # Choose a band and start jamming
 ```
 
 ---
