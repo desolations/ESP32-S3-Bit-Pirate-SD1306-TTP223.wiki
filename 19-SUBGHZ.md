@@ -55,7 +55,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 ```bash
 config               # Configure SPI pins and GDO0, initialize CC1101
 setfrequency         # Choose a band or enter a custom MHz value
-scan                 # Fast sweep band and print RSSI peaks (press ENTER to stop)
+scan                 # Scan band and print RSSI peaks (press ENTER to stop)
 sweep                # Slow sweep with activity/confidence per frequency
 sniff                # Raw pulse capture at current freq (press ENTER to stop)
 trace                # Live logic trace of GDO0 on device screen
