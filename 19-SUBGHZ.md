@@ -8,7 +8,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 
 | Command        | Description |
 |----------------|-------------|
-| `scan`         | Scan supported bands and report **RSSI peaks** to find and pick the most active frequencies |
+| `scan`         | Scan supported bands and report **RSSI peaks** to find and pick the most active frequency |
 | `sweep`        | Sweep over a band; estimates **activity** + **confidence** per frequency |
 | `sniff`        | Raw frame sniffer at the current selected frequency (GDO0 async data) |
 | `trace`        | On‑device real‑time logic trace of GDO0 (oscilloscope‑style view on the screen) |
