@@ -1,39 +1,52 @@
 # SubGHz Mode
 
-Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz, 433 MHz, 868 MHz (EU) and 902–928 MHz (US). This mode works with the **CC1101** sub‑GHz radio module.
+Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 MHz**, **433 MHz**, **868 MHz (EU)** and **902–928 MHz (US)**. This mode works with the **CC1101** sub‑GHz radio module.
 
 ---
 
 ## 🧩 Commands
 
-| Command        | Description                                                                |
-|----------------|----------------------------------------------------------------------------|
-| `scan`         | Sweep supported bands and report **RSSI peaks** to find the most active frequencies                     |
-| `sniff`        | Raw frame sniffer at the current selected frequency |
-| `replay`       | Record up to **64 raw frames** and **play them back**            |
-| `jam`          | Transmit **random bursts** across a selected band, prompt for hold ms per freq and gap us between burst            |
+| Command        | Description |
+|----------------|-------------|
+| `scan`         | Sweep supported bands and report **RSSI peaks** to find the most active frequencies |
+| `sweep`        | Slow, high‑resolution sweep over a band; estimates **activity** + **confidence** per frequency |
+| `sniff`        | Raw frame sniffer at the current selected frequency (GDO0 async data) |
+| `trace`        | On‑device real‑time logic trace of GDO0 (oscilloscope‑style view on the screen) |
+| `decode`       | Analyze a captured frame and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
+| `replay`       | Record up to **64 raw frames** and **play them back** |
+| `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols |
+| `jam`          | Transmit **random bursts** at  band; prompts for hold time and burst gap |
 | `setfrequency` | Set the operating **frequency** (choose a band list or enter a **Custom** MHz value) |
-| `config`       | Interactive setup of **SPI pins** and **GDO0**, initializes CC1101 |
+| `config`       | Interactive setup of **SPI pins** and **GDO0**, then initializes CC1101 |
+
+---
+
+## ⚠️ Important Warning (Jamming / Transmission)
+
+- Emitting RF energy may be **regulated or illegal** in your jurisdiction without a license or outside ISM limits.  
+- **Jamming** can interfere with legitimate devices (alarms, remotes, sensors). Use **only in controlled lab environments** and ensure compliance with local laws.  
+- Keep output power and duty cycle minimal when testing. You are responsible for how you use these features.
 
 ---
 
 ## 📝 Notes
 
-- **TI CC1101** module is available everywhere for very cheap (1-2$).
-- **scan** prompts for an RSSI threshold (in dBm) and only reports peaks that meet or exceed that value.
-- Make sure you pick the operating frequency carefully, **a few kilo hertz of offset** can noticeably degrade reception.
-- Use `scan` to discover a device’s frequency, for example, start the scan, press the remote repeatedly for few seconds, then hit ENTER to stop and pick the best frequency (the one showing the highest RSSI).
+- **TI CC1101** modules are inexpensive and widely available.  
+- `scan` and `sweep` help discover active carriers; `sweep` gives a more nuanced **confidence** estimation by combining peak level and activity ratio.  
+- A few **kHz offset** can degrade reception; fine‑tune around the discovered peak.  
+- To discover a remote’s frequency: run `scan`/`sweep`, repeatedly press the remote for a few seconds, then stop and pick the highest‑confidence frequency.  
+- For better reliability, prefer **USB Serial** logging over Wi‑Fi (lower latency).
+
 ---
 
 ## ⚙️ `config`
 
-
 **Configure the CC1101 pins/params:**
-
 - **CS** (CSN, Chip Select)
 - **SCK / MISO / MOSI**
-- **GDO0**
-- CC1101 Pinout
+- **GDO0** (data pin)
+- Initializes the radio and applies a default profile
+- **CC1101 Pinout**
 - ![e9lninwf098d1](https://github.com/user-attachments/assets/67be792e-1611-4f78-85d0-c82503045292)
 
 ---
@@ -41,12 +54,16 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including 315 MHz
 ## 📌 Example Usage
 
 ```bash
-config             # Configure SPI pins and GDO0, initialize CC1101
-setfrequency       # Choose a band or enter a custom MHz value
-scan               # Sweep band and print RSSI peaks (press ENTER to stop)
-sniff              # Raw pulse capture at current freq (press ENTER to stop)
-replay             # Record frames and pres ENTER to replay it
-jam                # Choose a band and start jamming
+config               # Configure SPI pins and GDO0, initialize CC1101
+setfrequency         # Choose a band or enter a custom MHz value
+scan                 # Fast sweep band and print RSSI peaks (press ENTER to stop)
+sweep                # Slow sweep with activity/confidence per frequency
+sniff                # Raw pulse capture at current freq (press ENTER to stop)
+trace                # Live logic trace of GDO0 on device screen
+decode               # Guess encoding/bitrate/protocol from a captured frame
+replay               # Record frames then replay them
+bruteforce           # Try fixed-code space for selected protocol (lab only)
+jam                  # Choose a frequency/band and start jamming (lab only)
 ```
 
 ---
