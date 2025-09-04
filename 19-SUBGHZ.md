@@ -35,6 +35,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 - `scan` and `sweep` help discover active carriers; `sweep` gives a more nuanced **confidence** estimation by combining peak level and activity ratio.  
 - A few **kHz offset** can degrade reception; fine‑tune around the discovered peak.  
 - To discover a device’s frequency: run `scan`, repeatedly press the remote or listen the signal for a few seconds, then stop and pick the highest peak frequency.  
+- `bruteforce` is an adapted version from the Bruce firmware (https://github.com/pr3y/Bruce).
 - For better reliability, prefer **USB Serial** logging over Wi‑Fi (lower latency).
 
 ---
