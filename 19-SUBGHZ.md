@@ -15,7 +15,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 | `decode`       | Analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
 | `replay`       | Record up to **64 raw frames** and **play them back** |
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** |
-| `jam`          | Transmit **random bursts** at  band; prompts for hold time and burst gap |
+| `jam`          | Transmit **random bursts** at  band or specific frequency, prompts for frequence hold time and burst gap |
 | `setfrequency` | Set the operating **frequency** (choose a band list or enter a **Custom** MHz value) |
 | `config`       | Interactive setup of **SPI pins** and **GDO0**, then initializes CC1101 |
 
