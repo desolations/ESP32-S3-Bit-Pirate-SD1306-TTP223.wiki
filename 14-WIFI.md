@@ -71,6 +71,7 @@ connect                          # Scan networks, ask to select, ask the passwor
 status                           # Show connection and IP info
 sniff                            # Passive monitor of Wi-Fi packets
 probe                            # Start probing open networks
+deauth                           # Select SSID and send deauth frames
 spoof sta AA:BB:CC:DD:EE:FF      # Spoof STA MAC address
 ping 8.8.8.8                     # Ping google DNS
 ping google.com                  # Ping google website
