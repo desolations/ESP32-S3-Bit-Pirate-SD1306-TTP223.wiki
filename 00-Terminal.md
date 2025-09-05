@@ -14,7 +14,7 @@ Both modes offer the same commands and features, but their setup differs dependi
 
 Since the **M5Stick** has no built-in keyboard, you must:
 
-1. Connect to the device via **Serial** using USB.  
+1. Connect to the device via **Serial** using USB (see [Serial](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Serial)).  
 2. Select WiFi mode and use the `connect` command to join your Wi-Fi.
 3. Restart the device and select **WiFi Web** mode to use the browser-based CLI.
 
