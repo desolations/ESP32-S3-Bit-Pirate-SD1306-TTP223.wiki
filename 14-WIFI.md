@@ -23,6 +23,7 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `ap spam`                   | Spams access points creation with random SSID                               |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
+| `deauth [ssid]`     | Sends a deauthentication frames targeting the specified SSID, scan networks and select ssid if not provided   | 
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
 | `telnet <host> [port]`|Start an interactive Telnet session with the given host, using optional port (default: 23) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
@@ -32,7 +33,6 @@ The credentials will be **saved automatically** to enable future use of the Web 
 | `http analyze <url>`                  | Performs an in-depth analysis of a given URL using public APIs (urlscan, W3C validator, etc.) |
 | `lookup mac <mac addr>`                    | Lookup vendor and details for a given MAC address                           |
 | `lookup ip <ip addr>`                      | Lookup geolocation and details for a given IP address or url                      |
-| `deauth <ssid>`     | Sends a deauthentication frames targeting the specified SSID, forcing connected clients to disconnect   | 
 | `spoof sta <mac>`           | Changes MAC address of station interface                                    |
 | `spoof ap <mac>`            | Changes MAC address of access point interface                               |                      
 | `webui`                     | Displays the current Web UI URL if connected                                |
