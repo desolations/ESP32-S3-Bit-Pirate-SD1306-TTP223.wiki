@@ -4,7 +4,7 @@ This wiki provides a detailed explanation of **all available commands**, organiz
 Each section describes the purpose, syntax, and examples for using the commands effectively.
 
 ## Introduction
-
+- [00-Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
 - [00-Terminal Selection](00-Terminal)
 
 ## Available Modes
@@ -37,7 +37,6 @@ Each section describes the purpose, syntax, and examples for using the commands 
 - [99-Instructions Syntax](99-Instructions)
 - [99-Using Python with Bus Pirate](99-Python)
 - [99-Devices Pinout](99-Pinout)
-- [99-Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
 
 ## Contribute
 
