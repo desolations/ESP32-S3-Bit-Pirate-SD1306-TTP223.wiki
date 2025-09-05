@@ -68,7 +68,7 @@ On each boot if the board button is pressed within 3 seconds, the device enters 
 
 If the Wi-Fi connection fails (invalid credentials or no network), you can always:
 
-- Connect via **Serial** and use `connect` to select and connect to you WiFi.
+- Connect via **Serial**, go to the **Wi-Fi mode** and use `connect` to select and connect to you WiFi.
 
 ## Instant WiFi Setup with the T-Embeds
 ![tembedcc1101](https://github.com/user-attachments/assets/bac4ae2e-25c0-46b8-9481-f9db42f2e787)
@@ -78,6 +78,11 @@ If the Wi-Fi connection fails (invalid credentials or no network), you can alway
 2. Select your WiFi and type your password with the encoder.
 3. If the connection is successful, the WEB UI IP will show on the screen.
 
+### Fallback to Serial
+
+If the Wi-Fi connection fails (invalid credentials or no network), you can always:
+
+- Connect via **Serial**, go to the **Wi-Fi mode** and use `connect` to select and connect to you WiFi.
 
 ---
 
