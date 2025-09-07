@@ -24,8 +24,6 @@ This repository provides a collection of ready-to-use Python scripts to **intera
 
 ## Create your scripts
 
-## 🔧 BusPirate Class Overview
-
 The `BusPirate` class abstracts serial communication and provides methods like:
 
 ```python
