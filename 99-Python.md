@@ -31,8 +31,8 @@ The `BusPirate` class abstracts serial communication and provides methods like:
 ```python
 from bus_pirate.bus_pirate import BusPirate
 
-bp = BusPirate.auto_connect()  # Auto-detect port
-bp.start()                     # Init connection + clear banner
+bp = BusPirate.auto_connect()  # Auto-detect the ESP32 Bus Pirate
+bp.start()                     # Init connection + clear 
 bp.change_mode("dio")          # Switch to I2C, UART, WiFi, etc.
 bp.send("set 1 LOW")           # Send a command (string)
 bp.wait()                      # Wait for response (default 300ms)
