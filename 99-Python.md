@@ -24,7 +24,7 @@ This repository provides a collection of ready-to-use Python scripts to **intera
 
 ## Create Your Script
 
-On the [ESP32 Bus Pirate Repo](
+On the [ESP32 Bus Pirate Scripts Repo](
 https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts). The `BusPirate` class abstracts serial communication and provides methods like:
 
 ```python
