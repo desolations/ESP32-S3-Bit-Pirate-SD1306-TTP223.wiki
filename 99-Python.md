@@ -22,9 +22,10 @@ This repository provides a collection of ready-to-use Python scripts to **intera
 | `dio_wait_and_pulse.py`  | Wait for a defined pin to go LOW to send a pulse |
 
 
-## Create your scripts
+## Create Your Script
 
-The `BusPirate` class abstracts serial communication and provides methods like:
+On the [ESP32 Bus Pirate Repo](
+https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts). The `BusPirate` class abstracts serial communication and provides methods like:
 
 ```python
 from bus_pirate.bus_pirate import BusPirate
@@ -41,5 +42,4 @@ bp.stop()                      # Close connection
 
 Additional `Helper` class to parse and manipulate response from the ESP32 Bus Pirate.
 
----
 
