@@ -21,3 +21,27 @@ This repository provides a collection of ready-to-use Python scripts to **intera
 | `infrared_devicebgone_loop.py` | Sends 'Device-B-Gone' IR commands in loop |
 | `dio_wait_and_pulse.py`  | Wait for a defined pin to go LOW to send a pulse |
 
+
+## Create your scripts
+
+## 🔧 BusPirate Class Overview
+
+The `BusPirate` class abstracts serial communication and provides helpers like:
+
+```python
+from bus_pirate.bus_pirate import BusPirate
+
+bp = BusPirate.auto_connect()  # Auto-detect port
+bp.start()                     # Init connection + clear banner
+bp.change_mode("dio")          # Switch to I2C, UART, WiFi, etc.
+bp.send("set 1 LOW")           # Send a command (string)
+bp.wait()                      # Wait for response (default 300ms)
+lines = bp.receive()           # Read lines from the device
+lines = bp.receive_all(2)      # Read lines from the device until a given silent time
+bp.stop()                      # Close connection
+```
+
+Additional `Helper` class to parse and manipulate response from the ESP32 Bus Pirate.
+
+---
+
