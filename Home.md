@@ -1,11 +1,6 @@
 # 📖 ESP32 Bus Pirate Wiki
 <img width="772" height="154" alt="bus_pirate_wiki" src="https://github.com/user-attachments/assets/32fd3383-ea59-4081-b28b-7d34fda3bd18" />
 
-
-
-This wiki provides a detailed explanation of **all available commands**, organized by mode.  
-Each section describes the purpose, syntax, and examples for using the commands effectively.
-
 ## Introduction
 - [00-Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
 - [00-Terminal Selection](00-Terminal)
