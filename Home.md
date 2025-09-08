@@ -28,7 +28,6 @@
 - [19-SUBGHZ](19-SUBGHZ)
 - [20-RFID](20-RFID)
 - [21-RF24](21-RF24)
-- [21-General Commands](21-General)
 - [22-General Commands](22-General)
 
 ## Other Resources
