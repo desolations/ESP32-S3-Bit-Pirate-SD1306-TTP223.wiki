@@ -9,7 +9,7 @@ It supports sniffing, sd operations, and accessing SPI flash and eeprom chips.
 
 | Command               | Description                                |
 |------------------------|--------------------------------------------|
-| `sniff`               | Monitor SPI bus traffic [NYI]              |
+| `sniff`               | Monitor SPI bus traffic           |
 | `slave`               | Acts as a slave device logging master input              |
 | `sdcard`               | Open an interactive shell to monitor SD card operations          |
 | `eeprom`         | Open an interactive shell for SPI EEPROM operations (25X series)  |
