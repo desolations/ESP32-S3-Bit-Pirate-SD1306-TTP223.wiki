@@ -111,6 +111,7 @@ Common series include **W25Qxx**, **MX25Lxx**, **GD25Qxx**, **IS25LPxx**, and si
 
 - Slave mode is not available on M5Stick.
 - Slave mode uses the following library: https://github.com/hideakitai/ESP32SPISlave
+- See github.com/geo-tp/ESP32-Bus-Pirate-Scripts to dump the content of EEPROM and Flash.
 
 
 
