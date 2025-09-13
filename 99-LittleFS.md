@@ -16,7 +16,6 @@ The firmware provides a **web interface** accessible from your browser:
 ## Limitations
 
 - ⚠️ Maximum space available: about **1.5 MB**
-- 🚫 No support for subfolders: only the root (`/`) is available
 
 
 ---
