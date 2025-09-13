@@ -9,7 +9,7 @@ LittleFS is a lightweight filesystem available on the ESP32 Bus Pirate, useful f
 #### <img width="180" height="64" alt="image" src="https://github.com/user-attachments/assets/fd85f2e9-cce2-49f4-bd92-cc390dc05842" />
 
 The firmware provides a **web interface** accessible from your browser: 
-- Press `file` button just next to `send` 
+- Press `Files` button just next to `Send` 
 - See all stored files with their sizes
 - Upload files directly into the panel
 - Download files
