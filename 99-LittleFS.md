@@ -1,6 +1,6 @@
 # LittleFS (Filesystem)
 
-LittleFS is a lightweight filesystem available on the ESP32 Bus Pirate, useful for storing small files directly in the flash memory.
+LittleFS is a lightweight filesystem available on the ESP32 Bus Pirate, useful for uploading/downloading small files directly in the flash memory.
 
 <img width="558" height="572" alt="image" src="https://github.com/user-attachments/assets/f3cb8d83-b50d-45d0-98f0-c78c4a535547" />
 
