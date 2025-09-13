@@ -15,6 +15,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
 | `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
 | `remote`                        | Launch an interactive shell to universal remote control features        |
+| `load`                          | Load and select remote '.ir' files from the LittleFS storage
 | `replay [count]`                | Records up to 64 frames and replay them with original delays in between        |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
@@ -29,6 +30,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 - `replay` asks you to record frames, once it's done, press ENTER to replay them. Optional replay count.
 - `setprotocol` displays a list of all available protocols and lets you choose one, it will be used with `send`.
 - `config` allows you to set which GPIOs are used for IR transmit (TX) and receive (RX).
+- `load` works with `.ir` files from https://github.com/Lucaslhm/Flipper-IRDB
 - See https://github.com/probonopd/irdb for a massive database of IR remotes (`device` `subdevice` `function`) to use with the `send` command
 
 ---
@@ -43,6 +45,7 @@ send 0 0 64                # Send command (device=0, sub=0, command=64)
 receive                    # Wait for and decode IR signals
 remote                     # Open an universal remote shell
 replay                     # Records up to 64 IR signals and replay until ENTER is pressed
+load                       # Load .ir remote files from the NVS and select the one you want
 replay 10                  # Records up to 64 IR signals and replay 10 times or until ENTER is pressed
 devicebgone                # Try turning off all nearby devices
 ```
