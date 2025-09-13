@@ -22,4 +22,4 @@ The firmware provides a **web interface** accessible from your browser:
 
 ---
 
-With LittleFS, you can treat your ESP32 like a tiny USB stick accessible over Wi-Fi.
+With LittleFS, your can import/export data from the ESP32 Bus Pirate.
