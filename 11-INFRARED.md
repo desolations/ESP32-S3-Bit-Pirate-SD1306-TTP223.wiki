@@ -15,7 +15,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
 | `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
 | `remote`                        | Launch an interactive shell to universal remote control features        |
-| `load`                          | Load and select remote `.ir` files from the LittleFS storage
+| `load`                          | Load and select remote `.ir` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)
 | `replay [count]`                | Records up to 64 frames and replay them with original delays in between        |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
