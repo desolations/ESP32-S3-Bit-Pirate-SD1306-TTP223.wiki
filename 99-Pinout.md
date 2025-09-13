@@ -14,6 +14,19 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 ---
 
+---
+
+## Cardputer ADV
+
+| Function       | GPIO   | Notes            |
+|----------------|--------|------------------|
+| Grove Port     | GPIO1 / GPIO2 | Common I/O        |
+| Header        | GPIO3 / GPIO4 / GPIO5 / GPI6 / GPIO8 / GPIO9 / GPIO40 / GPI15 / GPI14 / GP13 | SPI/I2C/Common |
+<img width="700" height="499" alt="Cardputer-Adv_06" src="https://github.com/user-attachments/assets/190ac1e1-38d9-4700-8611-9840b1363f89" />
+
+
+---
+
 ## M5Stick C Plus 2
 
 | Function       | GPIO   | Notes            |
