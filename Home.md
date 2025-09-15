@@ -1,5 +1,5 @@
 # 📖 ESP32 Bus Pirate Wiki
-<img width="772" height="154" alt="bus_pirate_wiki" src="https://github.com/user-attachments/assets/32fd3383-ea59-4081-b28b-7d34fda3bd18" />
+<img width="772" alt="bus_pirate_wiki" src="https://github.com/user-attachments/assets/32fd3383-ea59-4081-b28b-7d34fda3bd18" />
 
 ## Introduction
 - [00-Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
