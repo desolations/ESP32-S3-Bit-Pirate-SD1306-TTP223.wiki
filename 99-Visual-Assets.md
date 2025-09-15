@@ -6,8 +6,11 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 ## Logo
 <img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/7d2690c4-9ec9-47a6-bda7-0b1b5bcda6b2" />
+<img width="900" alt="logo_square" src="https://github.com/user-attachments/assets/b12c46df-5427-41ea-9a5d-1f6bc9eaffd3" />
 
 <img width="900" alt="logo_banner_transparent" src="https://github.com/user-attachments/assets/045ee2c3-881f-4b89-a500-02868790bbb7" />
+<img width="900" alt="logo_banner" src="https://github.com/user-attachments/assets/44c52664-80d3-4801-9150-3d409acf3539" />
+
 <img width="900" alt="logo_protocols_square" src="https://github.com/user-attachments/assets/64cbd65a-58fe-407c-a8fc-3efcb0238ee3" />
 
 <img width="900" alt="logo_protocols_banner_small" src="https://github.com/user-attachments/assets/948e9e35-ee9f-4903-986e-44fecb5f9346" />
