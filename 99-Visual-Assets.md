@@ -1,6 +1,5 @@
 # Visuals Assets
 
-[Images, logo, presentations, illustrations](https://github.com/geo-tp/ESP32-Bus-Pirate/tree/main/images/assets)
 
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
