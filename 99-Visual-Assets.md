@@ -4,7 +4,7 @@
 
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
-## Bus Pirate
+## Logo
 <img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/7d2690c4-9ec9-47a6-bda7-0b1b5bcda6b2" />
 
 <img width="900" alt="logo_banner_transparent" src="https://github.com/user-attachments/assets/045ee2c3-881f-4b89-a500-02868790bbb7" />
@@ -16,12 +16,13 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900"  alt="logo_speaks_all_protocols_square" src="https://github.com/user-attachments/assets/115f4811-5d06-4347-9233-3d3db1833c86" />
 <img width="1200" alt="logo_speaks_all_protocols_banner" src="https://github.com/user-attachments/assets/3e0dd85e-a603-4e99-99f7-831f788cfbe0" />
 
+## Presentations
 
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
 <img width="900" alt="presentation_features" src="https://github.com/user-attachments/assets/fcbd3d33-0bb0-4c88-a4c1-e990d34146e5" />
-<img width="900" height="1225" alt="presentation_cli" src="https://github.com/user-attachments/assets/3338f433-4e3c-48a5-9f14-27c4ebe40bd9" />
+<img width="900" alt="presentation_cli" src="https://github.com/user-attachments/assets/3338f433-4e3c-48a5-9f14-27c4ebe40bd9" />
 
-<img width="900" height="956" alt="presentation_serial_wifi_cli_transparent" src="https://github.com/user-attachments/assets/b6ae05dd-0577-4ef2-a246-9a97d1056c44" />
+<img width="900" alt="presentation_serial_wifi_cli_transparent" src="https://github.com/user-attachments/assets/b6ae05dd-0577-4ef2-a246-9a97d1056c44" />
 <img width="900" alt="presentation_all_transparent" src="https://github.com/user-attachments/assets/887a2dcc-30ba-44b1-883c-2a30ff26cbdc" />
 
 ## Photos
@@ -32,7 +33,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 ![photo5](https://github.com/user-attachments/assets/58a51fb4-023f-464c-9fec-5ea7bbe180f4)
 ![photo6](https://github.com/user-attachments/assets/8d633499-4024-40ad-be2a-38de90e62ea7)
 
-## Capture
+## Captures
 
 <img width="1000" alt="capture_web_cli" src="https://github.com/user-attachments/assets/005f0014-c737-4aae-8c61-3d24cf2e3587" />
 <img width="895" alt="capture_serial_cli" src="https://github.com/user-attachments/assets/efca273a-5859-46b6-895e-d8cdb0d53849" />
