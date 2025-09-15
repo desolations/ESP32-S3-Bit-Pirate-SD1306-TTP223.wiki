@@ -4,11 +4,35 @@
 
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
-## Examples
+## Bus Pirate
+<img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/7d2690c4-9ec9-47a6-bda7-0b1b5bcda6b2" />
+
+<img width="900" alt="logo_banner_transparent" src="https://github.com/user-attachments/assets/045ee2c3-881f-4b89-a500-02868790bbb7" />
 
 <img width="800" height="800" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
 <img width="1000" height="268" alt="logo_protocols_banner_small" src="https://github.com/user-attachments/assets/948e9e35-ee9f-4903-986e-44fecb5f9346" />
-<img width="800" height="759" alt="logo_speaks_all_protocols_square" src="https://github.com/user-attachments/assets/115f4811-5d06-4347-9233-3d3db1833c86" />
+<img width="900" height="403" alt="logo_speaks_all_protocols" src="https://github.com/user-attachments/assets/66ca1159-8da8-4057-b9d0-057b4ecf6c0e" />
 
+<img width="800" height="759" alt="logo_speaks_all_protocols_square" src="https://github.com/user-attachments/assets/115f4811-5d06-4347-9233-3d3db1833c86" />
+<img width="900" height="900" alt="presentation_features" src="https://github.com/user-attachments/assets/fcbd3d33-0bb0-4c88-a4c1-e990d34146e5" />
+<img width="900" height="1225" alt="presentation_cli" src="https://github.com/user-attachments/assets/3338f433-4e3c-48a5-9f14-27c4ebe40bd9" />
+
+<img width="900" height="956" alt="presentation_serial_wifi_cli_transparent" src="https://github.com/user-attachments/assets/b6ae05dd-0577-4ef2-a246-9a97d1056c44" />
+<img width="1200" height="618" alt="presentation_all_transparent" src="https://github.com/user-attachments/assets/887a2dcc-30ba-44b1-883c-2a30ff26cbdc" />
+
+## Photos
+
+![photo2](https://github.com/user-attachments/assets/0aa17867-1cba-4767-9240-2052be8ccb09)
+![photo3](https://github.com/user-attachments/assets/74b18e0e-dd85-4dd1-a1d7-e4f6ceaae247)
+![photo4](https://github.com/user-attachments/assets/8d109b23-7538-437d-a507-796ef618fb12)
+![photo5](https://github.com/user-attachments/assets/58a51fb4-023f-464c-9fec-5ea7bbe180f4)
+
+## Capture
+
+<img width="1144" height="860" alt="capture_web_cli" src="https://github.com/user-attachments/assets/005f0014-c737-4aae-8c61-3d24cf2e3587" />
+<img width="895" height="646" alt="capture_serial_cli" src="https://github.com/user-attachments/assets/efca273a-5859-46b6-895e-d8cdb0d53849" />
+
+<img width="610" height="1129" alt="capture_mobile1" src="https://github.com/user-attachments/assets/685a6dd3-5f38-492a-8bcb-9fd464ea2429" />
+<img width="750" height="694" alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 
 [See here for more](https://github.com/geo-tp/ESP32-Bus-Pirate/tree/main/images/assets)
