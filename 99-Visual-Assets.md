@@ -41,4 +41,6 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="610" alt="capture_mobile1" src="https://github.com/user-attachments/assets/685a6dd3-5f38-492a-8bcb-9fd464ea2429" />
 <img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 
+## Mores and big resolutions
+
 [See here for more](https://github.com/geo-tp/ESP32-Bus-Pirate/tree/main/images/assets)
