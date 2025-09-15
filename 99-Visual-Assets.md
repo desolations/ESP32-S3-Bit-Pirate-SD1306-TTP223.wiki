@@ -42,16 +42,16 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 
 ## Illustrations
-<img width="1536" height="1024" alt="illustrations3" src="https://github.com/user-attachments/assets/f6ab88fa-298a-439c-804e-1ade4cbd7a35" />
-<img width="1536" height="1024" alt="illustrations2" src="https://github.com/user-attachments/assets/5daa9a44-a268-4d0c-b0b6-1c6a021d4e2e" />
-<img width="1024" height="1024" alt="illustration1" src="https://github.com/user-attachments/assets/630cdc48-8edf-41c9-9d77-4cf306f1d9db" />
+<img width="1536" alt="illustrations3" src="https://github.com/user-attachments/assets/f6ab88fa-298a-439c-804e-1ade4cbd7a35" />
+<img width="1536" alt="illustrations2" src="https://github.com/user-attachments/assets/5daa9a44-a268-4d0c-b0b6-1c6a021d4e2e" />
+<img width="1024" alt="illustration1" src="https://github.com/user-attachments/assets/630cdc48-8edf-41c9-9d77-4cf306f1d9db" />
 
-<img width="1024" height="1536" alt="illustration4" src="https://github.com/user-attachments/assets/b71e74b8-84ab-4711-b7de-965dcc756667" />
+<img width="1024" alt="illustration4" src="https://github.com/user-attachments/assets/b71e74b8-84ab-4711-b7de-965dcc756667" />
 
-<img width="1536" height="1024" alt="illustrations6" src="https://github.com/user-attachments/assets/7d6f3ada-d332-4da9-a04e-0036cea0f5de" />
-<img width="1536" height="1024" alt="illustrations7" src="https://github.com/user-attachments/assets/fafe79e0-9e2f-4246-9912-318ed5873880" />
-<img width="1024" height="1536" alt="illustrations5" src="https://github.com/user-attachments/assets/9875253d-72d5-4e51-a056-f39870219373" />
-<img width="1536" height="1024" alt="illustration10" src="https://github.com/user-attachments/assets/320fe4b5-3dca-48f9-a369-d3a303a5a6b9" />
+<img width="1536" alt="illustrations6" src="https://github.com/user-attachments/assets/7d6f3ada-d332-4da9-a04e-0036cea0f5de" />
+<img width="1536" alt="illustrations7" src="https://github.com/user-attachments/assets/fafe79e0-9e2f-4246-9912-318ed5873880" />
+<img width="1024" alt="illustrations5" src="https://github.com/user-attachments/assets/9875253d-72d5-4e51-a056-f39870219373" />
+<img width="1536" alt="illustration10" src="https://github.com/user-attachments/assets/320fe4b5-3dca-48f9-a369-d3a303a5a6b9" />
 
 ## More assets and big resolutions
 
