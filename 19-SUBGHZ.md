@@ -30,16 +30,6 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 
 ---
 
-## 📝 Notes
-
-- **TI CC1101** modules are inexpensive and widely available.  
-- `scan` and `sweep` help discover active carriers; `sweep` gives a more nuanced **confidence** estimation by combining peak level and activity ratio.  
-- A few **kHz offset** can degrade reception; fine‑tune around the discovered peak.  
-- To discover a device’s frequency: run `scan`, repeatedly press the remote or listen the signal for a few seconds, then stop and pick the highest peak frequency.  
-- `bruteforce` is an adapted version from the Bruce firmware (https://github.com/pr3y/Bruce).
-- For better reliability, prefer **USB Serial** logging over Wi‑Fi (lower latency).
-
----
 
 ## ⚙️ `config`
 
@@ -49,6 +39,39 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 - **GDO0** (data pin)
 - **CC1101 Pinout**
 - ![e9lninwf098d1](https://github.com/user-attachments/assets/67be792e-1611-4f78-85d0-c82503045292)
+
+---
+
+## 📂 Load (.sub files)
+
+Play back Sub-GHz captures from the [**Flipper Sub-GHz DB**](https://github.com/Zero-Sploit/FlipperZero-Subghz-DB).
+
+### How it works (quick start)
+1. **Upload the file(s)**  
+   In the Web UI, open **Files → LittleFS** and drop your `.sub` files.  
+
+2. **Load from the device**  
+   In SubGHz mode, run:
+   ```bash
+   load
+   ```
+   - Pick a `.sub` from the list.
+   - You can send frames by selecting the index.
+
+3. **Transmit**  
+   Auto-configure the CC1101 from the file’s metadata (frequency, preset, protocol).  
+   If multiple frames are present, you can iterate and replay as needed.
+
+---
+
+## 📝 Notes
+
+- **TI CC1101** modules are inexpensive and widely available.  
+- `scan` and `sweep` help discover active carriers; `sweep` gives a more nuanced **confidence** estimation by combining peak level and activity ratio.  
+- A few **kHz offset** can degrade reception; fine‑tune around the discovered peak.  
+- To discover a device’s frequency: run `scan`, repeatedly press the remote or listen the signal for a few seconds, then stop and pick the highest peak frequency.  
+- `bruteforce` is an adapted version from the Bruce firmware (https://github.com/pr3y/Bruce).
+- For better reliability, prefer **USB Serial** logging over Wi‑Fi (lower latency).
 
 ---
 
