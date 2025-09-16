@@ -16,7 +16,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 | `replay`       | Record up to **64 raw frames** and **play them back** |
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** ⚠️ |
 | `jam`          | Transmit **random bursts** at  band or specific frequency, prompts for frequence hold time and burst gap ⚠️ |
-| `load`                          | Load and select `.sub` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)
+| `load`                          | Load and select `.sub` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)  ⚠️
 | `setfrequency` | Set the operating **frequency** (choose a band list or enter a **Custom** MHz value) |
 | `config`       | Interactive setup of **SPI pins** and **GDO0**, then initializes CC1101 |
 
