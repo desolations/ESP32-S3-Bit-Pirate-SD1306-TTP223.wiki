@@ -88,6 +88,7 @@ decode               # Guess encoding/bitrate/protocol from a captured frame
 replay               # Record frames then replay them
 bruteforce           # Try fixed-code space for selected protocol (lab only)
 jam                  # Choose a frequency/band and start jamming (lab only)
+load                 # Load .sub files from LittleFS
 ```
 
 ---
