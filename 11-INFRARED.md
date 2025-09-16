@@ -22,7 +22,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 ---
 
 
-## 📂 Load (.irf files)
+## 📂 Load (`.ir` files)
 
 Play back Sub-GHz captures from the [**Flipper IRD DB**](https://github.com/Lucaslhm/Flipper-IRDB).
 
