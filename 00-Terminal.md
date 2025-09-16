@@ -5,6 +5,9 @@ The ESP32 Bus Pirate firmware supports **two main modes of interaction**:
 - 🖥️ **Serial CLI** – Connect over USB to send commands via a terminal.
 - 🌐 **Web CLI** – Connect via Wi-Fi and access a browser-based interface (no USB required).
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6ae8adca-9db5-4e14-9ded-c9d34dc5cf05" />
+
+
 Both modes offer the same commands and features, but their setup differs depending on your device.
 
 ---
