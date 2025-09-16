@@ -24,7 +24,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 
 ## 📂 Load (`.ir` files)
 
-The `load` command can use infrared remote files from the [**Flipper IRD DB**](https://github.com/Lucaslhm/Flipper-IRDB).
+The `load` command uses infrared remote files from the [**Flipper IRD DB**](https://github.com/Lucaslhm/Flipper-IRDB).
 
 ### How it works (quick start)
 1. **Upload the file(s)**  
