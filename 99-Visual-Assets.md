@@ -29,8 +29,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="presentation_serial_wifi_cli" src="https://github.com/user-attachments/assets/05f2578f-e2e7-442e-81ea-132a530e9653" />
 <img width="900" alt="presentation_serial_wifi_cli_transparent" src="https://github.com/user-attachments/assets/b6ae05dd-0577-4ef2-a246-9a97d1056c44" />
 <img width="900" alt="presentation_all_transparent" src="https://github.com/user-attachments/assets/887a2dcc-30ba-44b1-883c-2a30ff26cbdc" />
-<img width="900" alt="presentation_mobile_transparent" src="https://github.com/user-attachments/assets/b41b98d0-cd86-47ae-a32d-53983143a6b1" />
-<img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/158125bf-d12b-45eb-8ba2-8446c6cf44c1" />
+<img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/94caffa6-3a44-4e1f-9ee1-ebd488b729e2" />
+<img width="900" alt="presentation_mobile_transparent" src="https://github.com/user-attachments/assets/a5def069-ab02-42ff-8b13-a279f0c2b7cc" />
+
 
 
 ## Photos
