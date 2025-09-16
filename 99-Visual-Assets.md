@@ -40,7 +40,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 <img width="1000" alt="capture_web_cli" src="https://github.com/user-attachments/assets/005f0014-c737-4aae-8c61-3d24cf2e3587" />
 <img width="895" alt="capture_serial_cli" src="https://github.com/user-attachments/assets/efca273a-5859-46b6-895e-d8cdb0d53849" />
-
+<img width="610"" alt="image" src="https://github.com/user-attachments/assets/831b7bbd-6e12-4cf9-a0c1-2191a53d2556" />
 <img width="610" alt="capture_mobile1" src="https://github.com/user-attachments/assets/685a6dd3-5f38-492a-8bcb-9fd464ea2429" />
 <img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 
