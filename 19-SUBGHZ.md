@@ -44,7 +44,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 
 ## 📂 Load (`.sub` files)
 
-Play back Sub-GHz captures from the [**Flipper Sub-GHz DB**](https://github.com/Zero-Sploit/FlipperZero-Subghz-DB).
+The `load` command can play back Sub-GHz captures from the [**Flipper Sub-GHz DB**](https://github.com/Zero-Sploit/FlipperZero-Subghz-DB).
 
 ### How it works (quick start)
 1. **Upload the file(s)**  
