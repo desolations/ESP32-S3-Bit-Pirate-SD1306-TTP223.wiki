@@ -40,7 +40,7 @@ Play back Sub-GHz captures from the [**Flipper IRD DB**](https://github.com/Luca
 
 3. **Send**  
    Use the file’s metadata (frequency, preset, protocol) to send the command.  
-   If multiple frames are present, you can iterate and replay as needed.
+   If multiple commands are present, you can iterate and replay as needed.
 
 ---
 
