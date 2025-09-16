@@ -11,6 +11,8 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="logo_banner" src="https://github.com/user-attachments/assets/44c52664-80d3-4801-9150-3d409acf3539" />
 
 <img width="900" alt="logo_protocols_square" src="https://github.com/user-attachments/assets/64cbd65a-58fe-407c-a8fc-3efcb0238ee3" />
+<img width="900" height="700" alt="Logo_bus" src="https://github.com/user-attachments/assets/fdaa5007-6075-4467-ba6b-1ebc771d68b1" />
+
 
 <img width="900" alt="logo_protocols_banner_small" src="https://github.com/user-attachments/assets/948e9e35-ee9f-4903-986e-44fecb5f9346" />
 <img width="900" alt="logo_speaks_all_protocols" src="https://github.com/user-attachments/assets/66ca1159-8da8-4057-b9d0-057b4ecf6c0e" />
