@@ -28,7 +28,7 @@ Play back Sub-GHz captures from the [**Flipper IRD DB**](https://github.com/Luca
 
 ### How it works (quick start)
 1. **Upload the file(s)**  
-   In the Web UI, open **Files → LittleFS** and drop your `.sub` files.  
+   In the Web UI, open [**Files → LittleFS**](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS) and drop your `.sub` files.  
 
 2. **Load from the device**  
    In INFRARED mode, run:
