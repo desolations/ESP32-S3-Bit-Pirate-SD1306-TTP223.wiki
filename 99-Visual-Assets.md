@@ -4,11 +4,12 @@
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
 ## Logo
-<img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/7d2690c4-9ec9-47a6-bda7-0b1b5bcda6b2" />
 <img width="900" alt="logo_square" src="https://github.com/user-attachments/assets/b12c46df-5427-41ea-9a5d-1f6bc9eaffd3" />
+<img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/db483327-699b-48d7-ad5d-ff611d8576b9" />
 
-<img width="900" alt="logo_banner_transparent" src="https://github.com/user-attachments/assets/045ee2c3-881f-4b89-a500-02868790bbb7" />
 <img width="900" alt="logo_banner" src="https://github.com/user-attachments/assets/44c52664-80d3-4801-9150-3d409acf3539" />
+<img width="900" alt="logo_banner_transparent" src="https://github.com/user-attachments/assets/780ed82f-a5bd-4604-a946-aa6f2093095f" />
+
 
 <img width="900" alt="logo_protocols_square" src="https://github.com/user-attachments/assets/64cbd65a-58fe-407c-a8fc-3efcb0238ee3" />
 <img width="900" alt="Logo_bus" src="https://github.com/user-attachments/assets/fdaa5007-6075-4467-ba6b-1ebc771d68b1" />
