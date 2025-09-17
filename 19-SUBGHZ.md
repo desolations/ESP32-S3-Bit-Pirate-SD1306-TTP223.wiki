@@ -93,6 +93,10 @@ load                 # Load .sub files from LittleFS
 
 ---
 
+## ▶️ Demo
+![subghz](https://github.com/user-attachments/assets/bd448839-4c3a-4fa1-bd67-5fb769d27513)
+
+
 ## 🔧 Hardware
 
 
