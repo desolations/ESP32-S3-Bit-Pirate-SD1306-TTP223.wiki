@@ -21,7 +21,7 @@ The firmware provides a **web interface** accessible from your browser:
 - ⚠️ Maximum space available: about **1.5 MB**
 
 
-## ▶️ Demo
+## Demo
 ![littlefs](https://github.com/user-attachments/assets/878689a7-eec7-494c-8216-684cc64ab096)
 
 
