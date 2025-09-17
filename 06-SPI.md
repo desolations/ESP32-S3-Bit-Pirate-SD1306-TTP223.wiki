@@ -132,7 +132,8 @@ eeprom        # Enter SPI EEPRIM operations modes (25x series)
 ```
 
 ## ▶️ Demo
-![demo3](https://github.com/user-attachments/assets/4d5c2e86-07ee-4056-a632-b6422e375ff4)
+![spiflash](https://github.com/user-attachments/assets/779654b9-01ef-41e6-9853-6291a731668e)
+
 
 ## 🔧 Hardware
 
