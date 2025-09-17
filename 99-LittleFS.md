@@ -15,11 +15,15 @@ The firmware provides a **web interface** accessible from your browser:
 - Download files
 - Delete files
 
+
 ## Limitations
 
 - ⚠️ Maximum space available: about **1.5 MB**
 
 
----
+## ▶️ Demo
+![littlefs](https://github.com/user-attachments/assets/878689a7-eec7-494c-8216-684cc64ab096)
+
+
 
 With LittleFS, your can import/export data from the ESP32 Bus Pirate.
