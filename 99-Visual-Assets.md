@@ -36,7 +36,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 
 ## Photos
-
+![IMG_2365](https://github.com/user-attachments/assets/d145cee4-6231-475c-b43d-3e6759986d29)
 ![photo2](https://github.com/user-attachments/assets/0aa17867-1cba-4767-9240-2052be8ccb09)
 ![photo3](https://github.com/user-attachments/assets/74b18e0e-dd85-4dd1-a1d7-e4f6ceaae247)
 ![photo4](https://github.com/user-attachments/assets/8d109b23-7538-437d-a507-796ef618fb12)
