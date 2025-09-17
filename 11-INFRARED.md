@@ -74,7 +74,8 @@ devicebgone                # Try turning off all nearby devices
 ```
 
 ## ▶️ Demo
-![demo6](https://github.com/user-attachments/assets/92f36161-f969-445a-bcab-3cdb85ee31c6)
+![infrared](https://github.com/user-attachments/assets/7072cfa5-1495-4369-bcd2-a41027d0177e)
+
 
 
 ## 🔧 Hardware
