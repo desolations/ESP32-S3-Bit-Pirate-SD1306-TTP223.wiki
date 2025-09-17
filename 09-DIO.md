@@ -57,4 +57,5 @@ reset 5           # Reset pin 5 to neutral state
 ```
 
 ## ▶️ Demo
-![demo7](https://github.com/user-attachments/assets/12d493a4-9dcb-491f-aa8f-ec386809edfa)
+![dio](https://github.com/user-attachments/assets/036305a7-d6aa-4668-a3ed-e395f94c2479)
+
