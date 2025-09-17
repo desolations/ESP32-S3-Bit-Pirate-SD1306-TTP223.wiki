@@ -52,6 +52,18 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 <img width="610"" alt="image" src="https://github.com/user-attachments/assets/831b7bbd-6e12-4cf9-a0c1-2191a53d2556" />
 
+## Video
+
+https://github.com/user-attachments/assets/77d26e21-7426-460d-b234-6cc1618edd29
+
+https://github.com/user-attachments/assets/c409cd13-c84e-4e86-a601-90b789085724
+
+https://github.com/user-attachments/assets/ee3947df-29b4-4c38-bc78-2bde0b78bfd5
+
+https://github.com/user-attachments/assets/3e7e1f4e-6a79-41fd-9d05-160d59ecce50
+
+https://github.com/user-attachments/assets/77e80d57-dc11-4e25-ba04-c982a4f40aba
+
 ## Illustrations
 <img width="1536" alt="illustrations3" src="https://github.com/user-attachments/assets/f6ab88fa-298a-439c-804e-1ade4cbd7a35" />
 <img width="1536" alt="illustrations2" src="https://github.com/user-attachments/assets/5daa9a44-a268-4d0c-b0b6-1c6a021d4e2e" />
@@ -63,6 +75,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="1536" alt="illustrations7" src="https://github.com/user-attachments/assets/fafe79e0-9e2f-4246-9912-318ed5873880" />
 <img width="1024" alt="illustrations5" src="https://github.com/user-attachments/assets/9875253d-72d5-4e51-a056-f39870219373" />
 <img width="1536" alt="illustration10" src="https://github.com/user-attachments/assets/320fe4b5-3dca-48f9-a369-d3a303a5a6b9" />
+
 
 ## More assets and big resolutions
 
