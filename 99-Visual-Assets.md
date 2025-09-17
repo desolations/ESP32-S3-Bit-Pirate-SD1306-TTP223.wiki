@@ -52,7 +52,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 <img width="610"" alt="image" src="https://github.com/user-attachments/assets/831b7bbd-6e12-4cf9-a0c1-2191a53d2556" />
 
-## Video
+## Video (MP4)
 
 https://github.com/user-attachments/assets/77d26e21-7426-460d-b234-6cc1618edd29
 
@@ -65,6 +65,15 @@ https://github.com/user-attachments/assets/3e7e1f4e-6a79-41fd-9d05-160d59ecce50
 https://github.com/user-attachments/assets/77e80d57-dc11-4e25-ba04-c982a4f40aba
 
 https://github.com/user-attachments/assets/7292cdf9-e372-45ab-b4f7-605f96c473ef
+
+## Video (GIF)
+![help](https://github.com/user-attachments/assets/4d553167-99b4-4f1e-a950-698bafc06c7a)
+![littlefs](https://github.com/user-attachments/assets/c31d3979-6c21-490b-a5ea-a2fc3620a95b)
+![infrared](https://github.com/user-attachments/assets/7e5ba2a6-2eff-4d0a-aa89-a6590d193e94)
+![i2c](https://github.com/user-attachments/assets/4fd7e4a3-138a-45ed-99df-576368642d42)
+![dio](https://github.com/user-attachments/assets/ea60b219-96a5-4268-90fc-31cac78219ac)
+![spiflash](https://github.com/user-attachments/assets/2572cd12-d0b3-4236-941f-c33bcb3270d6)
+![rf24](https://github.com/user-attachments/assets/679732f9-1aed-4a0c-a83e-5f376f6c2abd)
 
 
 ## Illustrations
