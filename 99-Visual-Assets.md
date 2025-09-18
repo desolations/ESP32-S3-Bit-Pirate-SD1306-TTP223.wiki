@@ -42,8 +42,10 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 ![IMG_2366](https://github.com/user-attachments/assets/a21f046e-ab14-4b04-9951-4e4e335252f0)
 ![photo4](https://github.com/user-attachments/assets/8d109b23-7538-437d-a507-796ef618fb12)
 ![photo5](https://github.com/user-attachments/assets/58a51fb4-023f-464c-9fec-5ea7bbe180f4)
+![IMG_2367](https://github.com/user-attachments/assets/02367162-87df-4004-9c21-521b7db03e35)
 ![photo6](https://github.com/user-attachments/assets/8d633499-4024-40ad-be2a-38de90e62ea7)
 ![IMG_2290 Copy Copysmal](https://github.com/user-attachments/assets/139631dd-9d3f-42ce-8c89-f9fc8a6f54aa)
+
 
 
 
