@@ -53,6 +53,9 @@ erase              # Erase user data (auth required on Classic)
 
 ---
 
+## ▶️ Demo
+<img width="800" height="625" alt="image" src="https://github.com/user-attachments/assets/2ce9ff99-edcf-4086-b0ab-447e9e5c8ce3" />
+
 ## 🔧 Hardware
 ![08240_3](https://github.com/user-attachments/assets/c6e77f70-fa5b-4735-97e3-5d52884202db)
 
