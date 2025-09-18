@@ -54,7 +54,8 @@ erase              # Erase user data (auth required on Classic)
 ---
 
 ## ▶️ Demo
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/2ce9ff99-edcf-4086-b0ab-447e9e5c8ce3" />
+![rfid](https://github.com/user-attachments/assets/b91e17d4-7cf4-42d2-9c93-d062dabf8be6)
+
 
 ## 🔧 Hardware
 ![08240_3](https://github.com/user-attachments/assets/c6e77f70-fa5b-4735-97e3-5d52884202db)
