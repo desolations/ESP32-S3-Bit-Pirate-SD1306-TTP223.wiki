@@ -62,7 +62,8 @@ config
 [0x5A r:1]
 ```
 ## ▶️ Demo
-![demo9](https://github.com/user-attachments/assets/e569d43b-e60f-4ede-8784-943f750f2863)
+![2wiresmartcard](https://github.com/user-attachments/assets/f18ad5bb-c89b-4287-86b1-488d65c3f532)
+
 
 
 ## 🔧 Hardware
