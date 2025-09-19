@@ -56,3 +56,8 @@ mouse -100 -50
 mouse move 100 100
 mouse click
 reset
+```
+
+## ▶️ Demo
+![bt](https://github.com/user-attachments/assets/98713b4d-6635-4cca-aacb-b7c01591ff54)
+
