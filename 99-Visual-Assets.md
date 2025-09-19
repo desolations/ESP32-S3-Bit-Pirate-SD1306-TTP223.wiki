@@ -22,6 +22,11 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900"  alt="logo_speaks_all_protocols_square" src="https://github.com/user-attachments/assets/115f4811-5d06-4347-9233-3d3db1833c86" />
 <img width="1200" alt="logo_speaks_all_protocols_banner" src="https://github.com/user-attachments/assets/3e0dd85e-a603-4e99-99f7-831f788cfbe0" />
 
+<img width="900" alt="logo_square_transparent_gs" src="https://github.com/user-attachments/assets/aee84fec-b08c-44f9-8e97-ce765838f347" />
+
+<img width="900" alt="logo_banner_transparent_gs" src="https://github.com/user-attachments/assets/5f326ae4-767b-4142-9d6c-74d2f2d4658a" />
+<img width="900" alt="logo_speaks_all_protocols_gs" src="https://github.com/user-attachments/assets/c1e90389-d1f9-4bc3-af77-4298cc874274" />
+
 ## Presentations
 
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
