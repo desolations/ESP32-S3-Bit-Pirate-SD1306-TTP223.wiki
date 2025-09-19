@@ -65,3 +65,8 @@ m spi       # direct switch to SPI
 logic 1     # Logic start on pin 1
 P           # enable pull-up
 p           # disable pull-up
+```
+
+## ▶️ Demo
+
+![system](https://github.com/user-attachments/assets/c43dfcbd-241e-48b2-af25-2a694fbc122e)
