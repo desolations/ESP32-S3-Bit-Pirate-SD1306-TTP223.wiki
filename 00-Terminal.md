@@ -31,6 +31,7 @@ The **M5Stack Cardputer** includes a built-in keyboard and a screen, so:
 
 - Choose **Standalone** mode to use on its own, no connection or serial needed.
 - You can **type your Wi-Fi credentials directly** on the device to connect to the Web CLI.
+- You can also use it with the normal serial connection.
 
 
 ---
