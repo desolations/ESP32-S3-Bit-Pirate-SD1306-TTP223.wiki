@@ -27,10 +27,10 @@ Since the **M5Stick** has no built-in keyboard, you must:
 ## Instant Setup with Cardputer
 ![cardputer](https://github.com/user-attachments/assets/021fa815-8016-47d3-a5be-d76246964cef)
 
-The **M5Stack Cardputer** includes a built-in keyboard, so:
+The **M5Stack Cardputer** includes a built-in keyboard and a screen, so:
 
-- On first boot, you can **type your Wi-Fi credentials directly** on the device.
-- Once connected, it will launch the **Web CLI** immediately — no need for Serial.
+- Choose **Standalone** mode to use on its own, no connection or serial needed.
+- You can **type your Wi-Fi credentials directly** on the device to connect to the Web CLI.
 
 
 ---
