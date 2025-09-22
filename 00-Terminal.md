@@ -1,14 +1,16 @@
 # Terminal Selection
 
-The ESP32 Bus Pirate firmware supports **two main modes of interaction**:
+The ESP32 Bus Pirate firmware supports **three main modes of interaction**:
 
 - 🖥️ **Serial CLI** – Connect over USB to send commands via a terminal.
 - 🌐 **Web CLI** – Connect via Wi-Fi and access a browser-based interface (no USB required).
+- 📟 ** Standalone** - On device screen and keyboard, only for the Cardputer.
 
-Both modes offer the same commands and features, but their setup differs depending on your device.
+All modes offer the same commands and features, but their setup differs depending on your device.
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/6ae8adca-9db5-4e14-9ded-c9d34dc5cf05" />
 
+<img width="600" alt="standalonemode_s" src="https://github.com/user-attachments/assets/fe74b9b2-63d3-413e-9b89-8065416887ec" />
 
 ---
 
