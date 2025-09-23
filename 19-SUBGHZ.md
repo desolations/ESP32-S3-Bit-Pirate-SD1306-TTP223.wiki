@@ -37,6 +37,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 - **CS** (CSN, Chip Select)
 - **SCK / MISO / MOSI**
 - **GDO0** (data pin)
+- **VCC** 3.3v
 - **CC1101 Pinout**
 ### ![e9lninwf098d1](https://github.com/user-attachments/assets/67be792e-1611-4f78-85d0-c82503045292)
 
