@@ -30,7 +30,7 @@ Since the **M5Stick** has no built-in keyboard, you must:
 The **M5Stack Cardputer** includes a built-in keyboard and a screen, so:
 
 - Choose **Standalone** mode to use on its own, no connection or serial needed.
-- For the **Standalone** mode, use ``arrows to scroll and `esc` to scroll down line by line.
+- For the **Standalone** mode, use `arrows up/down` to scroll and `esc` to scroll down line by line.
 - You can **type your Wi-Fi credentials directly** on the device to connect to the Web CLI.
 - You can also use it with the normal serial connection.
 
