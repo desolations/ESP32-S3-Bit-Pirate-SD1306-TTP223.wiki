@@ -41,6 +41,7 @@
 
 ## Contribute
 
+- [99-Build the Project](99-Build)
 - [99-How To Contribute](99-Contribute)
 
 ## Media
