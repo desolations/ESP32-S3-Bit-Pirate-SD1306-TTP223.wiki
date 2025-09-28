@@ -13,6 +13,7 @@ It’s useful for testing, probing and debugging.
 | `read <pin>`                  | Read the current digital state of a pin (returns 0 or 1)              |
 | `set <pin> <H/L/I/O>`         | Set the pin mode or level: `H`=HIGH, `L`=LOW, `I`=INPUT, `O`=OUTPUT   |
 | `pullup <pin>`                | Configure the pin as INPUT with internal pull-up resistor             |
+| `pulldown <pin>`              | Configure the pin as INPUT with internal pull-down resistor             |
 | `pulse <pin> <us>`            | Pulse given pin for us duration                       |
 | `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
 | `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (duty in %)                          |
