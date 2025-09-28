@@ -28,7 +28,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="logo_speaks_all_protocols_gs" src="https://github.com/user-attachments/assets/c1e90389-d1f9-4bc3-af77-4298cc874274" />
 
 ## Presentations
-
+<img width="900" alt="suppoted_device" src="https://github.com/user-attachments/assets/309ddbdf-b8fc-4b10-83d6-fa852d64d4e2" />
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
 <img width="900" alt="presentation_features" src="https://github.com/user-attachments/assets/fcbd3d33-0bb0-4c88-a4c1-e990d34146e5" />
 <img width="900" alt="presentation_cli" src="https://github.com/user-attachments/assets/3338f433-4e3c-48a5-9f14-27c4ebe40bd9" />
