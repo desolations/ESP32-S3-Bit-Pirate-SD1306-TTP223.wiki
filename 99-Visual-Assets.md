@@ -27,6 +27,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="logo_banner_transparent_gs" src="https://github.com/user-attachments/assets/5f326ae4-767b-4142-9d6c-74d2f2d4658a" />
 <img width="900" alt="logo_speaks_all_protocols_gs" src="https://github.com/user-attachments/assets/c1e90389-d1f9-4bc3-af77-4298cc874274" />
 
+<img width="900" alt="bus_pirate_dock" src="https://github.com/user-attachments/assets/58432f07-8822-4eb6-aa55-3b1a14cd19cf" />
+
+
 ## Presentations
 <img width="900" alt="suppoted_device" src="https://github.com/user-attachments/assets/309ddbdf-b8fc-4b10-83d6-fa852d64d4e2" />
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
