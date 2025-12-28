@@ -8,7 +8,7 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 | Function       | GPIO   | Notes            |
 |----------------|--------|------------------|
-| Grove Port     | GPIO1 / GPIO2 | Common I/O        |
+| Grove Port     | GPIO1 / GPIO2 | General I/O        |
 | SD Card        | GPIO40 / GPIO39 / GPIO14 / GPIO12 | SPI interface |
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/1a4c822c-c3ce-478f-892f-699555199a65" />
 
@@ -20,8 +20,8 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 | Function       | GPIO   | Notes            |
 |----------------|--------|------------------|
-| Grove Port     | GPIO1 / GPIO2 | Common I/O        |
-| Header        | GPIO3 / GPIO4 / GPIO5 / GPI6 / GPIO8 / GPIO9 / GPIO40 / GPI15 / GPI14 / GP13 | SPI/I2C/Common |
+| Grove Port     | GPIO1 / GPIO2 | General I/O        |
+| Header        | GPIO3 / GPIO4 / GPIO5 / GPI6 / GPIO8 / GPIO9 / GPIO40 / GPI15 / GPI14 / GP13 | SPI/I2C/General |
 <img width="700" height="499" alt="Cardputer-Adv_06" src="https://github.com/user-attachments/assets/190ac1e1-38d9-4700-8611-9840b1363f89" />
 
 
@@ -41,7 +41,7 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 | Function       | GPIOs  | Notes            |
 |----------------|--------|------------------|
-| Exposed Pins   | GPIO1 / GPIO3 / GPIO5 / GPIO7 / GPIO9 / GPIO13 / GPIO15 / GPIO43 / GPIO44 | Common I/O |
+| Exposed Pins   | GPIO1 / GPIO3 / GPIO5 / GPIO7 / GPIO9 / GPIO13 / GPIO15 / GPIO43 / GPIO44 | General I/O |
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/46c73ef0-43b3-4e5f-82a2-9112a600ce81" />
 
 ---
