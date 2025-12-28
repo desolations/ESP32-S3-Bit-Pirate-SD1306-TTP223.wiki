@@ -18,7 +18,7 @@ The firmware provides a **web interface** accessible from your browser:
 
 ## Limitations
 
-- ⚠️ Maximum space available: about **1.5 MB**
+- ⚠️ Maximum space available: about **4.5 MB** with a 8MB flash board.
 
 
 ## Demo
