@@ -20,7 +20,6 @@ It’s useful for testing, probing and debugging.
 | `servo <pin> <angle>`         | Move an RC servo connected to pin to the given angle (0–180°)                             |
 | `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
 | `measure <pin> [ms]`          | Count raising and falling edges to calculate frequency                 |
-| `analog <pin>`                | Read and display analog values of the given pin until ENTER is pressed                   |
 | `reset <pin>`                 | Reset the pin: detach PWM, set to INPUT with no pull-up               |
 
 ---
@@ -53,7 +52,6 @@ servo 1 90        # Move servo on pin 1 at 90 degres angle
 toggle 1 100      # Toggle pin 1 every 100ms
 measure 5         # Calculate falling/raising edges for 1sec
 measure 5 2000    # Calculate edges for 2 sec
-analog 1          # Read pin 1 analog value 
 reset 5           # Reset pin 5 to neutral state
 ```
 
