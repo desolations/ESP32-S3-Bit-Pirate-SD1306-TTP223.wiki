@@ -15,6 +15,7 @@ You can still use global commands like:
 | `mode <name>`   | Switch to another mode             |
 | `system`           | Opens an interactive shell for system commands       |
 | `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
+| `analogic <pin>`  | Read and display analog values of the given pin on the ESP32 screen                 |
 | `help`          | Display available commands         |
 | `P`, `p`        | Pull-up management (has no effect) |
 
@@ -34,6 +35,7 @@ You can still use global commands like:
 ```bash
 mode         # open mode selector
 logic 1
+analogic 1
 help
 system
 P
