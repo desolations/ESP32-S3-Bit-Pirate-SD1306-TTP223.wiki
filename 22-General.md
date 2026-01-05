@@ -13,6 +13,7 @@ They are used to manage the firmware, control settings, or switch modes.
 | `system`           | Opens an interactive shell for system commands       |
 | `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
 | `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
+| `analogic <pin>`                | Read and display analog values of the given pin on the ESP32 display                   |
 | `P`                | Enable internal pull-up resistors         |
 | `p`                | Disable internal pull-up resistors        |
 
@@ -63,6 +64,7 @@ m           # select mode
 mode        # select mode
 m spi       # direct switch to SPI
 logic 1     # Logic start on pin 1
+analogic 1  # analogic start on pin 1
 P           # enable pull-up
 p           # disable pull-up
 ```
