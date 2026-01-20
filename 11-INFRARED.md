@@ -55,6 +55,7 @@ The `load` command uses infrared remote files from the [**Flipper IRD DB**](http
 - `setprotocol` displays a list of all available protocols and lets you choose one, it will be used with `send`.
 - `config` allows you to set which GPIOs are used for IR transmit (TX) and receive (RX).
 - `load` works with `.ir` files from https://github.com/Lucaslhm/Flipper-IRDB
+- `jam` prompts for mode, carrier frequency (khz), and transmission density before running.
 - See https://github.com/probonopd/irdb for a massive database of IR remotes (`device` `subdevice` `function`) to use with the `send` command
 
 ---
