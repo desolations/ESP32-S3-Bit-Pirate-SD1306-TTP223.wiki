@@ -17,7 +17,7 @@ It supports sending specific codes, learning signals from remotes, broadcasting 
 | `remote`                        | Launch an interactive shell to universal remote control features        |
 | `load`                          | Load and select remote `.ir` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)
 | `replay [count]`                | Records up to 64 frames and replay them with original delays in between        |
-| `jam`                           | Transmits controlled IR bursts to evaluate how well an infrared receiver handles noise        |
+| `jam`                           | Transmits infrared bursts to evaluate how well an infrared receiver handles noise        |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
 ---
