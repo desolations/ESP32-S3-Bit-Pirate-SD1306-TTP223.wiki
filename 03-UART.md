@@ -18,6 +18,7 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 | `at`              | AT commands with guided input and automatic insertion into the template   |
 | `glitch`              | Placeholder for future glitch-based timing attacks (not yet implemented)    |
 | `xmodem <recv/send> <path>` | Transfer file using XMODEM protocol (send or receive from SD)               |
+| `swap`                    | Swap the RX/TX pins                       |
 | `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
 | `['Hello' r:64] ...`  | Sends custom instruction sequences using bytecode-like syntax               |
 
