@@ -57,7 +57,7 @@ read                   # View device output
 bridge                 # Real-time serial passthrough
 spam Hello 1000        # Write Hello every second
 spam \n 5              # Send ENTER every 5ms
-swap                   # SDA and SCL swap
+swap                   # RX and TX swap
 xmodem send /file.txt  # Send a file via XMODEM from SD
 xmodem recv /file.txt  # Receive a file via XMODEM to SD
 ['AT' r:64]            # Send 'AT' and read 64 bytes
