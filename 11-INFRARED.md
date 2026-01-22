@@ -51,7 +51,7 @@ The `load` command uses infrared remote files from the [**Flipper IR DB**](https
 - `send` uses the current protocol defined in `setprotocol` and repeats the command 3 times.
 - `receive` continuously listens for IR signals and displays the protocol + data when valid.
 - `devicebgone` loops through a list of known "off" commands from 83 common IR protocols.
-- `remote` opens an interactive menu to blast common keys (VOL, MUTE, POWER...) across many protocols (200 commands per action).
+- `remote` opens an interactive menu to blast common keys (VOL, MUTE, POWER...) across many protocols (200 commands per action). Use `Enter` to stop early.
 - `replay` asks you to record frames, once it's done, press ENTER to replay them. Optional replay count.
 - `setprotocol` displays a list of all available protocols and lets you choose one, it will be used with `send`.
 - `config` allows you to set which GPIOs are used for IR transmit (TX) and receive (RX).
