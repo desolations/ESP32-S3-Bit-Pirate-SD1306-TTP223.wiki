@@ -2,7 +2,7 @@
 # Infrared Mode
 
 This mode allows communication using infrared signals to send and receive remote control commands.  
-It supports sending specific codes, learning signals from remotes, broadcasting Device-B-Gone codes, protocol selection, and configuration of TX/RX pins.
+It supports sending specific codes, learning signals from remotes, broadcasting Device-B-Gone codes, wide protocol selection, and universal remote builtin.
 
 ---
 
