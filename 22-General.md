@@ -10,6 +10,7 @@ They are used to manage the firmware, control settings, or switch modes.
 | Command            | Description                              |
 |--------------------|------------------------------------------|
 | `help`             | Show the list of available commands       |
+| `man`              | Opens a firmware guide (quick start, examples, etc)
 | `system`           | Opens an interactive shell for system commands       |
 | `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
 | `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
