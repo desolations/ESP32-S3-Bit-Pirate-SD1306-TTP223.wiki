@@ -2,7 +2,7 @@
 # USB Mode
 
 This mode allows you to emulate USB HID devices or expose a USB mass storage interface.  
-Only available on **S3**. Not supported on M5Stick.
+Only available on **S3**. Not supported on M5Stick CPlus2.
 
 ⚠️ USB Warning: Using USB commands while connected over Serial terminal may interrupt the session.
 
