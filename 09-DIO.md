@@ -20,7 +20,7 @@ It’s useful for testing, probing and debugging.
 | `servo <pin> <angle>`         | Move an RC servo connected to pin to the given angle (0–180°)                             |
 | `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
 | `measure <pin> [ms]`          | Count raising and falling edges to calculate frequency                 |
-| `jam <pin> [min_us] [max_us]`       | Randomly switch pin state with random us delay                 |
+| `jam <pin> [min_us] [max_us]`       | Randomly switch pin state with randomized us delay                 |
 | `reset <pin>`                 | Reset the pin: detach PWM, set to INPUT with no pull-up               |
 
 ---
