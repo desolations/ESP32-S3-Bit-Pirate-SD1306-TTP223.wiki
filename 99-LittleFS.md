@@ -19,7 +19,7 @@ The firmware provides a **web interface** accessible from your browser:
 ## Limitations
 
 - ⚠️ Maximum space available: about **4.5 MB** on a board with 8MB of flash.
-- ⚠️ LittleFS contents may be overwritten when flashing other firmware images. Download important files via Web UI.
+- ⚠️ Contents may be overwritten when flashing other firmware images. Download important files via the Web UI.
 
 ## Demo
 ![littlefs](https://github.com/user-attachments/assets/878689a7-eec7-494c-8216-684cc64ab096)
