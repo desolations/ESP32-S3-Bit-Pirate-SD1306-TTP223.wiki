@@ -16,7 +16,8 @@ All modes offer the same commands and features, but their setup differs dependin
 
 ## Getting Started with Stick
 ![m5stick](https://github.com/user-attachments/assets/a0e50c47-dc77-4a6c-820b-b2069971872e)
-![m5sticks3_s](https://github.com/user-attachments/assets/6d404609-c3ee-4fa0-949a-2eb0e70144fb)
+<img width="600" alt="image" src=https://github.com/user-attachments/assets/f499afc9-8e34-447b-9d07-fd29ca97c30d>
+
 
 
 Since the **M5Stick** has no built-in keyboard, you must:
