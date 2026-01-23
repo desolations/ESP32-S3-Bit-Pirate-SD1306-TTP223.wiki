@@ -53,6 +53,7 @@ servo 1 90        # Move servo on pin 1 at 90 degres angle
 toggle 1 100      # Toggle pin 1 every 100ms
 measure 5         # Calculate falling/raising edges for 1sec
 measure 5 2000    # Calculate edges for 2 sec
+jam 1             # Randomly switch pin state with 5-100us random delay
 reset 5           # Reset pin 5 to neutral state
 ```
 
