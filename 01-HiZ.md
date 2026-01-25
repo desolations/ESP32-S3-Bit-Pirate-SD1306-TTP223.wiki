@@ -18,7 +18,7 @@ You can still use global commands like:
 | `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
 | `analogic <pin>`  | Read and display analog values of the given pin on the ESP32 screen                 |
 | `help`          | Display available commands         |
-| `P`, `p`        | Pull-up management (has no effect) |
+| `P`, `p`        | Pull-up management (has no effect in HiZ mode) |
 
 ---
 
