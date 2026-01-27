@@ -52,7 +52,7 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 | Function       | GPIOs  | Notes            |
 |----------------|--------|------------------|
-| Exposed Pins   | GPIO1 / GPIO3 / GPIO5 / GPIO7 / GPIO9 / GPIO13 / GPIO15 / GPIO43 / GPIO44 | General I/O |
+| Exposed Pins   | GPIO1 / GPIO3 / GPIO5 / GPIO6 / GPIO7 / GPIO9 / GPIO13 / GPIO15 / GPIO43 / GPIO44 | General I/O |
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/46c73ef0-43b3-4e5f-82a2-9112a600ce81" />
 
 ---
