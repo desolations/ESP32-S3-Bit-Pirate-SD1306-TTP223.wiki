@@ -42,7 +42,7 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 | Function       | GPIO   | Notes            |
 |----------------|--------|------------------|
-| Header Pins    | GPIO1 / GPIO2 / GPIO3 / GPIO4 / GPIO5 / GPIO7 / GPI08 / GPI010 / GPO43 / GPIO44 | 
+| Header Pins    | GPIO1 / GPIO2 / GPIO3 / GPIO4 / GPIO5 / GPIO6 / GPIO7 / GPI08 / GPI010 / GPO43 / GPIO44 | 
 | Grove Port     | GPIO9 / GPI010 |       
 
 ![1769171516_M5Stack-StickS3-kit-miniature-ESP32-S3-pour-IoT-avec-audio](https://github.com/user-attachments/assets/d73e4e8d-e766-4967-b5da-0ff5d710b386)
@@ -52,7 +52,7 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 | Function       | GPIOs  | Notes            |
 |----------------|--------|------------------|
-| Exposed Pins   | GPIO1 / GPIO3 / GPIO5 / GPIO6 / GPIO7 / GPIO9 / GPIO13 / GPIO15 / GPIO43 / GPIO44 | General I/O |
+| Exposed Pins   | GPIO1 / GPIO3 / GPIO5 / GPIO7 / GPIO9 / GPIO13 / GPIO15 / GPIO43 / GPIO44 | General I/O |
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/46c73ef0-43b3-4e5f-82a2-9112a600ce81" />
 
 ---
