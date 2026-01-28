@@ -16,7 +16,7 @@ It’s useful for testing, probing and debugging.
 | `pulldown <pin>`              | Configure the pin as INPUT with internal pull-down resistor             |
 | `pulse <pin> <us>`            | Pulse given pin for us duration                       |
 | `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
-| `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (duty in %)                          |
+| `pwm <pin> <freq> <duty>`     | Generate a PWM signal on the pin (freq hz, duty in %)                          |
 | `servo <pin> <angle>`         | Move an RC servo connected to pin to the given angle (0–180°)                             |
 | `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
 | `measure <pin> [ms]`          | Count raising and falling edges to calculate frequency                 |
