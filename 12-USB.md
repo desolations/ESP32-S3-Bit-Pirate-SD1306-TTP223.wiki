@@ -9,6 +9,8 @@ Only available on **S3**. Not supported on M5Stick CPlus2.
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
+
 
 | Command                      | Description                                                                  |
 |------------------------------|------------------------------------------------------------------------------|
