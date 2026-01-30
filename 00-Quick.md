@@ -10,7 +10,7 @@ ESP32 Bus Pirate is a **multi-protocol exploration and debugging tool** for hard
 It allows you to:
 
 * Explore electronic buses (I2C, SPI, UART, 1-Wire, JTAG, SWD, CAN, etc.)
-* Explore radio protocols (RFID, RF, Bluetooth, WiFi sniffing)
+* Explore radio protocols (RFID, RF, Bluetooth, WiFi)
 * Reverse engineer unknown devices
 * Send raw transactions
 * Read / write memories (EEPROM, Flash, Smartcards)
