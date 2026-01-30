@@ -4,6 +4,7 @@
 ## Introduction
 - [00-Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
 - [00-Terminal Selection](00-Terminal)
+- [00-Quick Start](00-Quick)
 
 ## Available Modes
 
