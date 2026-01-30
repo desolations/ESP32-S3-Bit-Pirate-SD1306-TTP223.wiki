@@ -5,8 +5,8 @@ This mode allows communication using infrared signals to send and receive remote
 It supports sending specific codes, learning signals from remotes, broadcasting Device-B-Gone codes, wide protocol selection, and universal remote builtin.
 
 ---
-
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command                         | Description                                                                 |
 |----------------------------------|-----------------------------------------------------------------------------|
