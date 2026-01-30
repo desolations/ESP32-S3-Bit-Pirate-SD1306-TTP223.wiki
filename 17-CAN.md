@@ -7,6 +7,7 @@ They allow you to configure and interact with the CAN bus via the MCP2515 module
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command              | Description                                       |
 |----------------------|---------------------------------------------------|
