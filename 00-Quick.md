@@ -78,14 +78,12 @@ m dio     (direct mode access)
 ![466254812-6c6752c8-dc4e-47a8-b10c-7e178987f9b1](https://github.com/user-attachments/assets/e3c2dc1e-886f-41a8-8fd3-e51864dd302c)
 
 
-## Instructions & Bytecode Mode
+## Bytecode Instructions
 
 ESP32 Bus Pirate also supports **instruction-based execution**
 (similar to bytecode).
 
-See [Instruction Syntax](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Instructions)
-
-This allows building complex bus sequences in one line.
+See [Instruction Syntax](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Instructions). This allows building complex bus sequences in one line.
 
 ---
 
