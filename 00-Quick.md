@@ -16,7 +16,7 @@ It allows you to:
 * Read / write memories (EEPROM, Flash, Smartcards)
 * Automate tests and scripts
 
-Think of it as a **modern, scriptable toolbox** running on ESP32, with extra wireless and storage capabilities.
+Think of it as a **modern, scriptable toolbox** running on ESP32, with a large range of supported protocols.
 
 ---
 
