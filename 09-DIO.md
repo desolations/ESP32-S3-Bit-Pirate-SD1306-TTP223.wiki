@@ -7,7 +7,7 @@ It’s useful for testing, probing and debugging.
 ---
 
 ## 🧩 Commands
-
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | Command                        | Description                                                           |
 |-------------------------------|-----------------------------------------------------------------------|
 | `read <pin>`                  | Read the current digital state of a pin (returns 0 or 1)              |
