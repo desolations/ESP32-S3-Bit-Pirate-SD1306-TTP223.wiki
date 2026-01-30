@@ -38,8 +38,9 @@ sniff
 ping google.com
 ```
 
-* Commands are case-insensitive
 * Arguments are space-separated
+* Arguments in `< >` are required
+* Arguments in `[ ]` are optionnal
 * Numbers can be decimal or hex:
 
 ```
