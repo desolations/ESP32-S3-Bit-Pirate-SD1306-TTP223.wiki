@@ -6,6 +6,7 @@ This mode is useful for probing unknown serial devices, sending and receiving da
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command                | Description                                                                 |
 |------------------------|-----------------------------------------------------------------------------|
