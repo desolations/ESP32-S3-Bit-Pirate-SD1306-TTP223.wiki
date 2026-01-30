@@ -77,6 +77,7 @@ m dio     (direct mode access)
 
 ![466254812-6c6752c8-dc4e-47a8-b10c-7e178987f9b1](https://github.com/user-attachments/assets/e3c2dc1e-886f-41a8-8fd3-e51864dd302c)
 
+---
 
 ## Bytecode Instructions
 
