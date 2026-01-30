@@ -9,6 +9,8 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
+
 
 | Command                          | Description                                                              |
 |----------------------------------|--------------------------------------------------------------------------|
