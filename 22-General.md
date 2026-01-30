@@ -6,6 +6,8 @@ They are used to manage the firmware, control settings, or switch modes.
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
+
 
 | Command            | Description                              |
 |--------------------|------------------------------------------|
