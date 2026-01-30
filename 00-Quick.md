@@ -68,25 +68,12 @@ m dio     (direct mode access)
 
 ## Example 1 – Some I2C operations
 
-```
-mode i2c
-scan
-ping 0x13
-monitor 0x13
-health 0x13
-glitch 0x13
-eeprom 0x50
-```
+![490790516-229dc03c-cb8a-40f2-935c-096d59462378](https://github.com/user-attachments/assets/740447cc-65c2-4281-a9b7-8634a6d7b853)
 
 ## Example 2 – Some UART operations
-```
-mode uart
-autobaud
-read
-write hello
-spam hello 10
-bridge
-```
+
+![466254812-6c6752c8-dc4e-47a8-b10c-7e178987f9b1](https://github.com/user-attachments/assets/e3c2dc1e-886f-41a8-8fd3-e51864dd302c)
+
 
 ## Instructions & Bytecode Mode
 
