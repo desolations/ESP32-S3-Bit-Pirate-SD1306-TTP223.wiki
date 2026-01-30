@@ -5,6 +5,7 @@ Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command                    | Description                                                       |
 |---------------------------|-------------------------------------------------------------------|
