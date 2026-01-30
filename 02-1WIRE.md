@@ -6,6 +6,7 @@ It supports basic scanning, reading, writing, and sniffing features.
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command                  | Description                                                                          |
 |--------------------------|--------------------------------------------------------------------------------------|
