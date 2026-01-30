@@ -108,7 +108,6 @@ See [Python Automation](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Pytho
 This enables:
 
 * Automation
-* Brute force
 * Dump
 * Data logging
 
