@@ -5,6 +5,8 @@ This mode enables various Bluetooth operations such as device scanning, pairing,
 ---
 
 ## 🧩 Commands
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
+
 
 | Command                  | Description                                                                 |
 |--------------------------|-----------------------------------------------------------------------------|
