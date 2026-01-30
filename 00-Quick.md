@@ -33,9 +33,10 @@ Examples:
 scan
 monitor 0x13
 wizard 1
-set 1
 sniff
-ping google.com
+logic 1
+jam
+read 0x13 6
 ```
 
 * Arguments are space-separated
@@ -57,10 +58,10 @@ You usually start by selecting a protocol:
 Type `m`, `mode` or `m uart`, `m i2c`.
 
 ```
-m (Prompt for mode)
-mode (Prompt for mode)
-mode uart (Direct mode access)
-m dio (Direct mode access)
+m         (prompt for mode)
+mode      (prompt for mode)
+mode uart (direct mode access)
+m dio     (direct mode access)
 ```
 
 ---
@@ -68,6 +69,7 @@ m dio (Direct mode access)
 ## Example 1 – Some I2C operations
 
 ```
+mode i2c
 scan
 ping 0x13
 monitor 0x13
@@ -78,6 +80,7 @@ eeprom 0x50
 
 ## Example 2 – Some UART operations
 ```
+mode uart
 autobaud
 read
 write hello
