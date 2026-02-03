@@ -85,4 +85,5 @@ devicebgone                # Try turning off all nearby devices
 
 ## 🔧 Hardware
 ![S7d82489ac25345fa9146425cfb5a0cb4o jpg_960x960](https://github.com/user-attachments/assets/ed817ad4-7b13-4d09-9172-f9d53d093aeb)
+![51MHwDtnELL _AC_UF350,350_QL80_](https://github.com/user-attachments/assets/d558c2ab-b62f-46bd-9c17-50d591f062b4)
 
