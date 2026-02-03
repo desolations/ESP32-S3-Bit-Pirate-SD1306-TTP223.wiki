@@ -10,7 +10,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command                         | Description                                                                 |
 |----------------------------------|-----------------------------------------------------------------------------|
-| `send <dev> <sub> <cmd>`        | Send an IR command with current protocol, device, sub-device and command using the ([IR database](https://github.com/probonopd/irdb) for the values |
+| `send <dev> <sub> <cmd>`        | Send an IR command with current protocol, device, sub-device and command using the [IR database](https://github.com/probonopd/irdb) for the values |
 | `receive`                       | Listen for incoming IR signal and decode it                                 |
 | `setprotocol`                   | Choose from 83 supported IR protocols (NEC, Sony, RC5, etc.)                |
 | `devicebgone`                   | Send a sequence of IR commands to power off TVs, projectors, boxes...      |
