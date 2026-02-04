@@ -1,6 +1,6 @@
 # Quick Start
 
-<img width="900" height="403" alt="ESP32 Bus Pirate Logo and Supported Protocols" src="https://github.com/user-attachments/assets/08328b5e-a526-46b0-8579-016e55dc7295" />
+<img width="900" alt="ESP32 Bus Pirate Logo and Supported Protocols" src="https://github.com/user-attachments/assets/08328b5e-a526-46b0-8579-016e55dc7295" />
 
 
 ## What is ESP32 Bus Pirate?
