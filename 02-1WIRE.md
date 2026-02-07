@@ -49,7 +49,7 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 | DS28EC20   | 2560 B   | 32 B      | `0x43`      | ✅     | 20 Kbit – 80 pages of 32 bytes      |
 
 - Only one device should be present on the 1-Wire bus during operations.  
-- Pull-up resistor is required on the **DQ** line.
+- Pull-up resistor is required on the **DQ** (IO) line.
 - <img width="381" height="383" alt="Pin-Configuration-of-DALLAS-DS2431" src="https://github.com/user-attachments/assets/36fc1787-11ee-4acb-8595-9795368b8739" />
 
 ---
