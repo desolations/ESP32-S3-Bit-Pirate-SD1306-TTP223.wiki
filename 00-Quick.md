@@ -31,7 +31,7 @@ Some commands do accept arguments, but they follow straightforward and **intuiti
 General form:
 
 ```
-command [arg1] [arg2] [arg3] ...
+command [arg1] [arg2] ...
 ```
 
 Examples:
