@@ -25,7 +25,7 @@ Think of it as a **modern, scriptable toolbox** running on ESP32, with a large r
 Everything is done using commands.
 Don’t worry though, **most commands are intentionally kept very simple**. 
 
-In many cases, **you only need to type a single word** with no arguments or flags at all, such as `read`, `receive`, `probe`, or `scan`.
+In many cases, **you only need to type a single word** with no arguments or flags at all, such as `read`, `receive`, or `scan`.
 Some commands do accept arguments, but they follow straightforward and **intuitive formats**.
 
 General form:
