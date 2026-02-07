@@ -38,6 +38,8 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 - 💣 **Erase EEPROM** – Wipes the chip by writing 0x00 across all pages.
 - 🚪 **Exit Shell** – Leaves the 1-Wire EEPROM shell and returns to the previous menu.
 
+
+
 ### Supported Models
 
 | Model      | Capacity | Page Size | Family Code | CRC16 | Notes                              |
@@ -48,6 +50,7 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 
 - Only one device should be present on the 1-Wire bus during operations.  
 - Pull-up resistor is required on the **DQ** line.
+- <img width="381" height="383" alt="Pin-Configuration-of-DALLAS-DS2431" src="https://github.com/user-attachments/assets/36fc1787-11ee-4acb-8595-9795368b8739" />
 
 ---
 
