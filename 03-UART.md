@@ -27,7 +27,8 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 ## 📝 Notes
 
-- `scan` uses entropy and ASCII analysis to guess baudrate automatically.
+- `scan` analyzes a group of pin to detect uart activity.
+- `autobaud` detects the baudrate on RX by counting edge timings
 - `ping` sends predefined probes and analyzes responses to detect UART activity.
 - `spam` can send special chars like \n.
 - `bridge` connects the terminal input/output to the device in real-time. Press any ESP32 button to stop.
