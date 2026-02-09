@@ -97,15 +97,10 @@ See [Instruction Syntax](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Inst
 
 ## Python Scripting
 
-You can control ESP32 Bus Pirate from Python over Serial.
+You can control ESP32 Bus Pirate from Python over Serial. See [Python Automation](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Python)
 
-See [Python Automation](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Python)
+![ezgif-4508b9f0394d2712](https://github.com/user-attachments/assets/654d90df-23f2-4788-b5e8-0c6f8bf34732)
 
-This enables:
-
-* Automation
-* Dump
-* Data logging
 
 ---
 
