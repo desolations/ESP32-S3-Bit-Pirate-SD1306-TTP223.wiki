@@ -85,9 +85,11 @@ https://github.com/user-attachments/assets/77e80d57-dc11-4e25-ba04-c982a4f40aba
 https://github.com/user-attachments/assets/7292cdf9-e372-45ab-b4f7-605f96c473ef
 
 https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
+
 </details>
 
 <details> <summary><strong>Video (GIF)</strong></summary> <br>
+
 ![help](https://github.com/user-attachments/assets/4d553167-99b4-4f1e-a950-698bafc06c7a)
 ![littlefs](https://github.com/user-attachments/assets/c31d3979-6c21-490b-a5ea-a2fc3620a95b)
 ![infrared](https://github.com/user-attachments/assets/7e5ba2a6-2eff-4d0a-aa89-a6590d193e94)
@@ -96,6 +98,7 @@ https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
 ![spiflash](https://github.com/user-attachments/assets/2572cd12-d0b3-4236-941f-c33bcb3270d6)
 ![rf24](https://github.com/user-attachments/assets/679732f9-1aed-4a0c-a83e-5f376f6c2abd)
 ![subghz](https://github.com/user-attachments/assets/445343e3-765c-4356-b382-e728894f0dd7)
+
 </details>
 
 <details> <summary><strong>Illustrations</strong></summary> <br>
