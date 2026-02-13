@@ -35,6 +35,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - `keyboard <text>` sends the text provided once.
 - `mouse` move values are capped to -127 to 127.
 - The `stick` command exposes the SD card over USB as a storage drive (may take up to 30 seconds).
+- `host` requires 5V power on the USB port, that means, for example, for the S3devkit, you must bridge "USB-OTG" pad to use this features.
 - The `config` command lets you define the SPI pins used for the SD card:
   - CS (Chip Select)
   - CLK (Clock)
