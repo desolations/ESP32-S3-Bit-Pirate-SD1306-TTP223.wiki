@@ -3,7 +3,7 @@
 
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
-## Logo
+<details> <summary><strong>Logos</strong></summary> <br>
 <img width="900" alt="logo_square" src="https://github.com/user-attachments/assets/b12c46df-5427-41ea-9a5d-1f6bc9eaffd3" />
 <img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/db483327-699b-48d7-ad5d-ff611d8576b9" />
 
@@ -28,9 +28,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="logo_speaks_all_protocols_gs" src="https://github.com/user-attachments/assets/c1e90389-d1f9-4bc3-af77-4298cc874274" />
 
 <img width="900" alt="bus_pirate_dock" src="https://github.com/user-attachments/assets/58432f07-8822-4eb6-aa55-3b1a14cd19cf" />
+</details>
 
-
-## Presentations
+<details> <summary><strong>Presentations</strong></summary> <br>
 <img width="900" alt="suppoted_device" src="https://github.com/user-attachments/assets/309ddbdf-b8fc-4b10-83d6-fa852d64d4e2" />
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
 <img width="900" alt="presentation_features" src="https://github.com/user-attachments/assets/fcbd3d33-0bb0-4c88-a4c1-e990d34146e5" />
@@ -43,10 +43,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/94caffa6-3a44-4e1f-9ee1-ebd488b729e2" />
 <img width="900" alt="presentation_mobile_transparent" src="https://github.com/user-attachments/assets/a5def069-ab02-42ff-8b13-a279f0c2b7cc" />
 
+</details>
 
-
-
-## Photos
+<details> <summary><strong>Photos</strong></summary> <br>
 ![IMG_2365](https://github.com/user-attachments/assets/d145cee4-6231-475c-b43d-3e6759986d29)
 ![photo2](https://github.com/user-attachments/assets/0aa17867-1cba-4767-9240-2052be8ccb09)
 ![photo3](https://github.com/user-attachments/assets/74b18e0e-dd85-4dd1-a1d7-e4f6ceaae247)
@@ -59,18 +58,19 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 ![photo6](https://github.com/user-attachments/assets/8d633499-4024-40ad-be2a-38de90e62ea7)
 ![IMG_2290 Copy Copysmal](https://github.com/user-attachments/assets/139631dd-9d3f-42ce-8c89-f9fc8a6f54aa)
 
+</details>
 
 
-
-## Captures
+<details> <summary><strong>Captures</strong></summary> <br>
 
 <img width="1000" alt="capture_web_cli" src="https://github.com/user-attachments/assets/005f0014-c737-4aae-8c61-3d24cf2e3587" />
 <img width="895" alt="capture_serial_cli" src="https://github.com/user-attachments/assets/efca273a-5859-46b6-895e-d8cdb0d53849" />
 <img width="610" alt="capture_mobile1" src="https://github.com/user-attachments/assets/685a6dd3-5f38-492a-8bcb-9fd464ea2429" />
 <img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
 <img width="610"" alt="image" src="https://github.com/user-attachments/assets/831b7bbd-6e12-4cf9-a0c1-2191a53d2556" />
+</details>
 
-## Video (MP4)
+<details> <summary><strong>Video (MP4)</strong></summary> <br>
 
 https://github.com/user-attachments/assets/77d26e21-7426-460d-b234-6cc1618edd29
 
@@ -85,9 +85,9 @@ https://github.com/user-attachments/assets/77e80d57-dc11-4e25-ba04-c982a4f40aba
 https://github.com/user-attachments/assets/7292cdf9-e372-45ab-b4f7-605f96c473ef
 
 https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
+</details>
 
-
-## Video (GIF)
+<details> <summary><strong>Video (GIF)</strong></summary> <br>
 ![help](https://github.com/user-attachments/assets/4d553167-99b4-4f1e-a950-698bafc06c7a)
 ![littlefs](https://github.com/user-attachments/assets/c31d3979-6c21-490b-a5ea-a2fc3620a95b)
 ![infrared](https://github.com/user-attachments/assets/7e5ba2a6-2eff-4d0a-aa89-a6590d193e94)
@@ -96,9 +96,9 @@ https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
 ![spiflash](https://github.com/user-attachments/assets/2572cd12-d0b3-4236-941f-c33bcb3270d6)
 ![rf24](https://github.com/user-attachments/assets/679732f9-1aed-4a0c-a83e-5f376f6c2abd)
 ![subghz](https://github.com/user-attachments/assets/445343e3-765c-4356-b382-e728894f0dd7)
+</details>
 
-
-## Illustrations
+<details> <summary><strong>Illustrations</strong></summary> <br>
 <img width="1536" alt="illustrations3" src="https://github.com/user-attachments/assets/f6ab88fa-298a-439c-804e-1ade4cbd7a35" />
 <img width="1536" alt="illustrations2" src="https://github.com/user-attachments/assets/5daa9a44-a268-4d0c-b0b6-1c6a021d4e2e" />
 <img width="1024" alt="illustration1" src="https://github.com/user-attachments/assets/630cdc48-8edf-41c9-9d77-4cf306f1d9db" />
@@ -110,6 +110,7 @@ https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
 <img width="1024" alt="illustrations5" src="https://github.com/user-attachments/assets/9875253d-72d5-4e51-a056-f39870219373" />
 <img width="1536" alt="illustration10" src="https://github.com/user-attachments/assets/320fe4b5-3dca-48f9-a369-d3a303a5a6b9" />
 
+</details>
 
 ## More assets and big resolutions
 
