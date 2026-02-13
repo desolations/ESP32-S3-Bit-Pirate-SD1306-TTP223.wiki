@@ -15,6 +15,7 @@ You can still use global commands like:
 | `mode <name>`   | Switch to another mode             |
 | `system`        | Opens an interactive shell for system commands       |
 | `man`           | Opens a firmware guide (quick start, examples, etc) |
+| `profile`           | Opens a shell to load and save pins configuration |
 | `wizard <pin>`           | Monitor a pin and detect signal type |
 | `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
 | `analogic <pin>`  | Read and display analog values of the given pin on the ESP32 screen                 |
