@@ -38,6 +38,7 @@ You can still use global commands like:
 mode         # open mode selector
 logic 1
 analogic 1
+wizard 1
 help
 system
 P
