@@ -15,6 +15,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `man`              | Opens a firmware guide (quick start, examples, etc)
 | `system`           | Opens an interactive shell for system commands       |
 | `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
+| `profile`           | Opens a shell to load and save pins configuration |
 | `wizard <pin>`           | Monitor a pin and detect signal type |
 | `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
 | `analogic <pin>`                | Read and display analog values of the given pin on the ESP32 display                   |
