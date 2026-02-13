@@ -21,6 +21,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval)                                          |
 | `gamepad <key>`             | Emulates a gamepad button press (e.g., `A`, `B`, `LEFT`, etc.)               |
 | `stick`                     | Starts USB Mass Storage mode (via SD card)                                   |
+| `host`                     | Enable USB host mode to connect and get informations of external USB devices                                 |
 | `reset`                     | Resets the USB interface                                                     |
 | `config`                    | Sets the SPI pins used for the USB storage interface                         |
 
