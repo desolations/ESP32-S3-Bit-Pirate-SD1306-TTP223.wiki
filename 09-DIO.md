@@ -29,7 +29,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 ## 📝 Notes
 
 - All pin numbers must be valid GPIOs.
-- `pwm` uses `ledcWrite()` and supports 8-bit resolution (0–255).
+- `pwm` uses a lower resolution for very high frequency.
 - `servo` uses 50 Hz PWM with 1–2 ms pulses.
 - `sniff` will log every rising/falling edge of the pin.
 - `reset` also detaches any PWM channel previously attached.
