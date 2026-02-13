@@ -4,6 +4,7 @@
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
 <details> <summary><strong>Logos</strong></summary> <br>
+
 <img width="900" alt="logo_square" src="https://github.com/user-attachments/assets/b12c46df-5427-41ea-9a5d-1f6bc9eaffd3" />
 <img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/db483327-699b-48d7-ad5d-ff611d8576b9" />
 
@@ -28,9 +29,11 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="logo_speaks_all_protocols_gs" src="https://github.com/user-attachments/assets/c1e90389-d1f9-4bc3-af77-4298cc874274" />
 
 <img width="900" alt="bus_pirate_dock" src="https://github.com/user-attachments/assets/58432f07-8822-4eb6-aa55-3b1a14cd19cf" />
+
 </details>
 
 <details> <summary><strong>Presentations</strong></summary> <br>
+
 <img width="900" alt="suppoted_device" src="https://github.com/user-attachments/assets/309ddbdf-b8fc-4b10-83d6-fa852d64d4e2" />
 <img width="900" alt="presentation_mobile" src="https://github.com/user-attachments/assets/06645a43-7f7b-410a-b4e6-cc15f7a93e67" />
 <img width="900" alt="presentation_features" src="https://github.com/user-attachments/assets/fcbd3d33-0bb0-4c88-a4c1-e990d34146e5" />
@@ -46,6 +49,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 </details>
 
 <details> <summary><strong>Photos</strong></summary> <br>
+
 ![IMG_2365](https://github.com/user-attachments/assets/d145cee4-6231-475c-b43d-3e6759986d29)
 ![photo2](https://github.com/user-attachments/assets/0aa17867-1cba-4767-9240-2052be8ccb09)
 ![photo3](https://github.com/user-attachments/assets/74b18e0e-dd85-4dd1-a1d7-e4f6ceaae247)
