@@ -22,6 +22,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `discovery`                 | Discovers devices on the connected local network and list them                  |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
+| `repeater`          | Forward and relay Wi-Fi traffic, allowing the ESP32 to operate as a lightweight repeater                    |
 | `ap spam`                   | Spams access points creation with random SSID                               |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `deauth [ssid]`     | Sends a deauthentication frames targeting the specified SSID, scan networks and select ssid if not provided   | 
