@@ -20,7 +20,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `at`              | AT commands with guided input and automatic insertion into the template   |
 | `emulator`              | Emulate a UART peripheral device to test communication with external hardware  |
 | `trigger [pattern]`              | Automatically send a predefined response when a specific byte pattern is detected   |
-| `glitch`              | Placeholder for future glitch-based timing attacks (not yet implemented)    |
 | `xmodem <recv/send> <path>` | Transfer file using XMODEM protocol (send or receive from SD)               |
 | `swap`                    | Swap the RX/TX pins                       |
 | `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
