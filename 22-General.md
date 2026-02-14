@@ -76,4 +76,6 @@ p           # disable pull-up
 
 ## ▶️ Demo
 
-![system](https://github.com/user-attachments/assets/c43dfcbd-241e-48b2-af25-2a694fbc122e)
+
+![ezgif-5150930da7efa5d6](https://github.com/user-attachments/assets/00659430-00b8-41ea-b8e6-28a118ce22c6)
+
