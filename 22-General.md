@@ -70,6 +70,7 @@ mode        # select mode
 m spi       # direct switch to SPI
 logic 1     # Logic start on pin 1
 analogic 1  # analogic start on pin 1
+wizard 1    # Analyze pin activity
 P           # enable pull-up
 p           # disable pull-up
 ```
