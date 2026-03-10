@@ -26,8 +26,7 @@ It allows you to query modem status, manage the SIM card, send SMS messages, pla
 ---
 
 ## 📝 Notes
-
-- The modem communicates using **AT commands** over a serial interface.
+- All SIMCom 2G, 3G, and 4G modem modules supporting the standard AT command interface should be compatible with this mode.
 - Cellular modules require a **valid SIM card** and **network coverage**.
 - Some commands may require the **SIM to be unlocked first**.
 - SMS, calls, and USSD operations may incur **charges depending on your mobile operator**.
@@ -40,20 +39,6 @@ It allows you to query modem status, manage the SIM card, send SMS messages, pla
 
 ---
 
-
-
-## 📝 Notes
-
-
-
-- The modem communicates using **AT commands** over a serial interface.
-- `network` can be used to check **signal strength and registration state**.
-- `operator` scans nearby carriers and lists the ones available.
-- `ussd` commands allow interaction with operator services (balance, activation codes, etc.).
-- `setmode` may switch between modes such as **GSM / LTE / automatic** depending on modem capabilities.
-
-
-
----
-
-
+## 🔧 Hardware
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e778138b-b882-4857-aefc-ccf893e99be1" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/8ce14655-79ba-4a07-a471-81fdefe65707" />
