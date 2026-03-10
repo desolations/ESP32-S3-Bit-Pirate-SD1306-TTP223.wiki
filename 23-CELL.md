@@ -6,7 +6,7 @@ It allows you to query modem status, dump the SIM card informations, send SMS me
 ---
 
 ## 🧩 Commands
-
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 
 | Command        | Description |
