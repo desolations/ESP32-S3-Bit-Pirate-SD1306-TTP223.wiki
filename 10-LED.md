@@ -14,7 +14,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 | Command                          | Description                                                              |
 |----------------------------------|--------------------------------------------------------------------------|
-| `scan`                           | Auto-detect LED protocol by testing multiple known chipsets              |
 | `fill <color>`                  | Fill all LEDs with the specified color                                   |
 | `set <index> <color>`          | Set a specific LED at index to the color (index starts at 0)                                 |
 | `reset [index]`               | Turn off a specified LED or all LEDs (sets all pixels to black)                             |
