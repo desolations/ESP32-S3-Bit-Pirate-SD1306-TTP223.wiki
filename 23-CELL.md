@@ -1,7 +1,7 @@
 # CELL Mode
 
 The **CELL mode** interfaces with a **cellular modem module** to interact with GSM/LTE networks.  
-It allows you to query modem status, manage the SIM card, send SMS messages, place calls, and execute USSD commands.
+It allows you to query modem status, dump the SIM card informations, send SMS messages, place calls, and execute USSD commands.
 
 ---
 
