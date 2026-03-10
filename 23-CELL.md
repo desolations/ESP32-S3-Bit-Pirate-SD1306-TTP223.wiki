@@ -17,7 +17,7 @@ It allows you to query modem status, dump the SIM card informations, send SMS me
 | `sim`          | Show SIM card status and identifiers |
 | `unlock`       | Unlock the SIM card using the PIN code |
 | `phonebook`    | Display contacts stored on the SIM |
-| `sms`          | Perform SMS operations (send, read, delete) |
+| `sms`          | Perform SMS operations (list, send, read, delete) |
 | `call`         | Perform call operations |
 | `ussd [code]`  | Send a USSD command (balance, services, etc.) |
 | `setmode`      | Change modem operating mode |
