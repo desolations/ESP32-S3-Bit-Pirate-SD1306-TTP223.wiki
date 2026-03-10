@@ -26,7 +26,7 @@ It allows you to query modem status, manage the SIM card, send SMS messages, pla
 ---
 
 ## 📝 Notes
-- All SIMCom 2G, 3G, and 4G modem modules supporting the standard AT command interface should be compatible with this mode.
+- All SIMCom 2G, 3G, and 4G modem modules supporting the standard AT interface should be compatible.
 - Cellular modules require a **valid SIM card** and **network coverage**.
 - Some commands may require the **SIM to be unlocked first**.
 - SMS, calls, and USSD operations may incur **charges depending on your mobile operator**.
