@@ -89,6 +89,16 @@ If the Wi-Fi connection fails (invalid credentials or no network), you can alway
 2. Select your WiFi and type your password with the encoder.
 3. If the connection is successful, the WEB UI IP will show on the screen.
 
+
+## Instant WiFi Setup with the T-Dispay
+
+![t_displays3](https://github.com/user-attachments/assets/1b08ae2d-0bcd-4338-b4d1-c079916f1ae0)
+
+
+1. Power the device and choose WiFi Web terminal mode.  
+2. Select your WiFi and type your password with the buttons.
+3. If the connection is successful, the WEB UI IP will show on the screen.
+
 ### Fallback to Serial
 
 If the Wi-Fi connection fails (invalid credentials or no network), you can always:
