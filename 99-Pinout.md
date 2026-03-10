@@ -85,7 +85,7 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 
 ## LILYGO T-Dispay
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/78f24b5d-41c6-44c8-a41b-34796b53f4ea" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/962b20b0-6a0f-45d4-ac0c-34e65bc284b5" />
 
 
 ## Seeed Studio Xiao ESP32-S3
