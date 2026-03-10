@@ -33,7 +33,6 @@
 - [23-CELL](23-CELL)
 - [24-EXPANDER](24-EXPANDER)
 - [25-General Commands](25-General)
-- [22-General Commands](22-General)
 
 ## Other Resources
 
