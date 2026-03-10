@@ -80,6 +80,10 @@ This document summarizes the GPIO pin mappings available for the firmware.
 
 ---
 
+## LILYGO T-Embed CC1101 Plus
+<img width="600" height="2500" alt="image" src="https://github.com/user-attachments/assets/73e4bf2d-6ee9-4020-8d41-be62f1b76156" />
+
+
 ## Seeed Studio Xiao ESP32-S3
 ![2](https://github.com/user-attachments/assets/d730458e-1bfb-4054-b7d3-98d0e45af102)
 
