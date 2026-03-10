@@ -1,6 +1,7 @@
 # EXPANDER
 <img width="800" alt="logo" src="https://github.com/user-attachments/assets/53a75d70-eaf4-4fa5-a544-3daa050f01b5" />
 
+https://github.com/geo-tp/ESP32-Bus-Expander
 
 
 The **EXPANDER mode** allows the Bus Pirate to communicate with an external **ESP32 Bus Expander** device.
@@ -11,13 +12,7 @@ The expander acts as a **radio coprocessor**, extending the capabilities of the 
 
 ---
 
-
-## 📦 Project
-
+## ⚡ Flash it
 
 
-The firmware for the expander is developed in a separate repository.
-
-
-
-https://github.com/geo-tp/ESP32-Bus-Expander
+Use the [ESP32 Bus Pirate WebFlasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/) and select **C5 Expander**.
