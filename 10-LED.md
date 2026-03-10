@@ -36,7 +36,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
   - Decimal RGB: `255 0 255`
 - `set` could also be used with `on` or `off`.
 - `set` starts counting from 0, which means the first LED on the strip has index 0.
-- `scan` tries known chipsets/protocols and run animation to find a working match. If you see the correct color and the correct mentionned pattern, you most likely found the right protocol.
 - `setprotocol` shows the massive list of supported LED protocols, type the index of the protocol to chose it
 - If unsure about your LED model, use `scan` or try `setprotocol`.
 
