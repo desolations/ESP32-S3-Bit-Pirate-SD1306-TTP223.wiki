@@ -9,18 +9,20 @@ They are used to manage the firmware, control settings, or switch modes.
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 
-| Command            | Description                              |
-|--------------------|------------------------------------------|
-| `help`             | Show the list of available commands       |
-| `man`              | Opens a firmware guide (quick start, examples, etc)
-| `system`           | Opens an interactive shell for system commands       |
-| `mode <name>`      | Change the active mode (`uart`, `i2c`, etc.) |
+| Command         | Description                        |
+|-----------------|------------------------------------|
+| `mode <name>`   | Switch to another mode             |
+| `system`        | Opens an interactive shell for system commands       |
+| `man`           | Opens a firmware guide (quick start, examples, etc) |
 | `profile`           | Opens a shell to load and save pins configuration |
+| `alias`         | Create shortcuts for a command or multiple commands
+| `repeat <count> <cmd>`         | Repeat a command or multiple commands
 | `wizard <pin>`           | Monitor a pin and detect signal type |
-| `logic <pin>`      | Enable logic analyzer on the ESP32 display        |
-| `analogic <pin>`                | Read and display analog values of the given pin on the ESP32 display                   |
-| `P`                | Enable internal pull-up resistors         |
-| `p`                | Disable internal pull-up resistors        |
+| `listen <pin>`           | Pin activity to audio, using I2S configured output |
+| `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
+| `analogic <pin>`  | Read and display analog values of the given pin on the ESP32 screen                 |
+| `help`          | Display available commands         |
+| `P`, `p`        | Pull-up management (has no effect in HiZ mode) |
 
 ---
 
@@ -63,16 +65,20 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 ```bash
 help
-system      # open system shell
-mode uart   # direct switch to UART
-m           # select mode
-mode        # select mode
-m spi       # direct switch to SPI
-logic 1     # Logic start on pin 1
-analogic 1  # analogic start on pin 1
-wizard 1    # Analyze pin activity
-P           # enable pull-up
-p           # disable pull-up
+man
+profile
+mode         # open mode selector
+logic 1
+analogic 1
+wizard 1
+repeat 5 scan
+repeat 10 set 1 L || delayms 10 || set 1 H || delayms 100
+listen 1
+alias
+help
+system
+P
+p
 ```
 
 ## ▶️ Demo
