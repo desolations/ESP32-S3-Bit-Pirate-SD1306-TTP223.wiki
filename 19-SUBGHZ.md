@@ -20,7 +20,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** ⚠️ |
 | `jam`          | Transmit **random bursts** at  band or specific frequency, prompts for frequence hold time and burst gap ⚠️ |
 | `load`                          | Load and select `.sub` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)  ⚠️
-| `listen`       | Convert real-time RSSI variations from the SubGHz radio into audible tones (choose frequency and threshold)
+| `ear`       | Convert real-time RSSI variations from the SubGHz radio into audible tones (choose frequency and threshold)
 | `setfrequency` | Set the operating **frequency** (choose a band list or enter a **Custom** MHz value) |
 | `config`       | Interactive setup of **SPI pins** and **GDO0**, then initializes CC1101 |
 
