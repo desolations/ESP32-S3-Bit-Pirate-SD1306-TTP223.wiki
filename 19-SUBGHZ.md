@@ -12,6 +12,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 | `sweep`        | Sweep over a band; estimates **activity** + **confidence** per frequency |
 | `sniff`        | Raw frame sniffer at the current selected frequency (GDO0 async data) |
 | `trace`        | On‑device real‑time logic trace of GDO0 (oscilloscope‑style view on the screen) |
+| `waterfall`        | Show real‑time frequency peaks on a specified range on the ESP32 screen |
 | `decode`       | Analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
 | `replay`       | Record up to **64 raw frames** and **play them back** |
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** ⚠️ |
