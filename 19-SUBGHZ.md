@@ -16,7 +16,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 | `send <payload> [te]`         | Send a specific payload (int/hex up to 64bits) with Princeton protocol and adjustable time base (te) 
 | `receive`       | Analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
 | `replay`       | Capture up to 1024 symbols and **play them back** |
-| `replay`       | Record up to 1024 symbols and **save to a file on the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS) |
+| `record`       | Record up to 1024 symbols and save them to a file on the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS) |
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** ⚠️ |
 | `jam`          | Transmit **random bursts** at  band or specific frequency, prompts for frequence hold time and burst gap ⚠️ |
 | `load`                          | Load and select `.sub` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)  ⚠️
