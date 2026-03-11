@@ -31,7 +31,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - Some commands may require the **SIM to be unlocked first**.
 - SMS, calls, and USSD operations may incur **charges depending on your mobile operator**.
 - Always ensure the **antenna is connected** before powering the modem.
-- **Connect UART TX/RX/GND** to the ESP32 Bus Pirate and power the module:
+- **Connect UART TX/RX** to the ESP32 Bus Pirate and power the module:
 
 <img width="267" alt="image" src="https://github.com/user-attachments/assets/f4158da9-6091-4522-ad60-91add3eb600b" />
 
