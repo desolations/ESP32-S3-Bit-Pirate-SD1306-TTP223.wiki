@@ -25,6 +25,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `repeater`          | Forward and relay Wi-Fi traffic, allowing the ESP32 to operate as a lightweight repeater                    |
 | `spam`                   | Spams access points creation with random SSID                               |
 | `flood [channel]`                   | Flood access points creation on a channel                               |
+| `waterfall`                   | Show WiFi channel acitivity on the ESP32 screen                              |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `deauth [ssid]`     | Sends a deauthentication frames targeting the specified SSID, scan networks and select ssid if not provided   | 
 | `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
