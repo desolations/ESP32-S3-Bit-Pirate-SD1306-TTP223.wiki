@@ -16,7 +16,10 @@ You can still use global commands like:
 | `system`        | Opens an interactive shell for system commands       |
 | `man`           | Opens a firmware guide (quick start, examples, etc) |
 | `profile`           | Opens a shell to load and save pins configuration |
+| `alias`         | Create shortcuts for a command or multiple commands
+| `repeat <count> <cmd>`         | Repeat a command or multiple commands
 | `wizard <pin>`           | Monitor a pin and detect signal type |
+| `listen <pin>`           | Pin activity to audio, using I2S configured output |
 | `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
 | `analogic <pin>`  | Read and display analog values of the given pin on the ESP32 screen                 |
 | `help`          | Display available commands         |
@@ -40,6 +43,10 @@ mode         # open mode selector
 logic 1
 analogic 1
 wizard 1
+repeat 5 scan
+repeat 10 set 1 L || delayms 10 || set 1 H || delayms 100
+listen 1
+alias
 help
 system
 P
