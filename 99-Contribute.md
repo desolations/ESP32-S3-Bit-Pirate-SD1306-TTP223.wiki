@@ -1,7 +1,13 @@
 
 # How to Contribute
 
-Contributing to this firmware is **simple**. As a contributor, you only need to focus on the **Controller** and **Service** related to the protocol where you want to **add a new command**, no need to worry about the rest of the system. If you are not familiar with platformio, [here are instructions for building the project.](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Build)
+Contributing to this firmware is **simple**. Below we describe a **straightforward method to add a new command** to the project.
+
+As a contributor, you usually only need to work on the **Controller** and **Service** related to the protocol where you want to add your command.
+
+If you are not familiar with PlatformIO, you can follow the build instructions here:  
+https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Build
+
 
 ---
 
