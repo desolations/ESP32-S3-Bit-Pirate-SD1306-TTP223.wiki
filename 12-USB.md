@@ -21,7 +21,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `mouse click`               | Sends a left-click mouse event                                               |
 | `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval)                                          |
 | `gamepad [key]`             | Emulates a gamepad button press (e.g., `A`, `B`, `LEFT`, etc.)               |
-| `sysctrl [action]`             | Emulates hardwaore control button press               |
+| `sysctrl [action]`             | Emulates hardware controll button press               |
 | `stick`                     | Starts USB Mass Storage mode (via SD card)                                   |
 | `host`                     | Enable USB host mode to connect USB devices to the ESP32 and dump descriptors                                 |
 | `reset`                     | Resets the USB interface                                                     |
