@@ -5,7 +5,7 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 ---
 
 ## 🧩 Commands
-
+Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | Command        | Description |
 |----------------|-------------|
 | `scan`         | Scan supported bands and report **RSSI peaks** to find and pick the most active frequency |
