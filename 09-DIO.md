@@ -11,7 +11,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | Command                        | Description                                                           |
 |-------------------------------|-----------------------------------------------------------------------|
 | `scan`                  | Monitor a group of pins to detect signal transitions and identify active lines          |
-| `pins`                  | Show pins state for all available GPIos          |
+| `pins`                  | Show pins state for all available GPIOs          |
 | `read <pin>`                  | Read the current digital state of a pin (returns 0 or 1)              |
 | `set <pin> <H/L/I/O>`         | Set the pin mode or level: `H`=HIGH, `L`=LOW, `I`=INPUT, `O`=OUTPUT   |
 | `pullup <pin>`                | Configure the pin as INPUT with internal pull-up resistor             |
