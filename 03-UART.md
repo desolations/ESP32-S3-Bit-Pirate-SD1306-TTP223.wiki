@@ -15,9 +15,9 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `ping`                | Sends probes and collects replies to test if a UART device is responsive    |
 | `read`                | Continuously reads ASCII from UART until [ENTER] is pressed                       |
 | `raw`                | Continuously reads HEX from UART until [ENTER] is pressed                       |
-| `write <text>`        | Sends the specified text to the connected device over UART                  |
+| `write [text]`        | Sends the specified text to the connected device over UART                  |
 | `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)
-| `spam <text> <ms>`              |Continuously write text every given ms until ENTER is pressed               |
+| `spam [text] [ms]`              |Continuously write text every given ms until ENTER is pressed               |
 | `at`              | AT commands with guided input and automatic insertion into the template   |
 | `emulator`              | Emulate a UART peripheral device to test communication with external hardware  |
 | `trigger [pattern]`              | Automatically send a predefined response when a specific byte pattern is detected   |
@@ -57,6 +57,7 @@ config                 # Configure pins and settings
 scan                   # Try to find the right baud rate
 ping                   # Send probes for a response
 write AT               # Send AT text
+write                  # Enter write prompt mode
 write Hello\n          # Send Hello with a line return
 read                   # View device output
 bridge                 # Real-time serial passthrough
