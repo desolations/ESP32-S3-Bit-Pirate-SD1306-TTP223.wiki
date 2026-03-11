@@ -13,7 +13,8 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `scan`                | Monitor a group of pins to detect UART activity      |
 | `autobaud`                | Automatically detect the baud rate on the RX line by analyzing signal timing      |
 | `ping`                | Sends probes and collects replies to test if a UART device is responsive    |
-| `read`                | Continuously reads from UART until [ENTER] is pressed                       |
+| `read`                | Continuously reads ASCII from UART until [ENTER] is pressed                       |
+| `raw`                | Continuously reads HEX from UART until [ENTER] is pressed                       |
 | `write <text>`        | Sends the specified text to the connected device over UART                  |
 | `bridge`              | Starts a real-time full-duplex UART bridge (ESP32 to device)
 | `spam <text> <ms>`              |Continuously write text every given ms until ENTER is pressed               |
