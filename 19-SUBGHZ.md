@@ -13,8 +13,10 @@ Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 M
 | `sniff`        | Raw frame sniffer at the current selected frequency (GDO0 async data) |
 | `trace`        | On‑device real‑time logic trace of GDO0 (oscilloscope‑style view on the screen) |
 | `waterfall`        | Show real‑time frequency peaks on a specified range on the ESP32 screen |
-| `decode`       | Analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
-| `replay`       | Record up to **64 raw frames** and **play them back** |
+| `send <payload> [te]`         | Send a specific payload (int/hex up to 64bits) with Princeton protocol and adjustable time base (te) 
+| `receive`       | Analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
+| `replay`       | Capture up to 1024 symbols and **play them back** |
+| `replay`       | Record up to 1024 symbols and **save to a file on the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS) |
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** ⚠️ |
 | `jam`          | Transmit **random bursts** at  band or specific frequency, prompts for frequence hold time and burst gap ⚠️ |
 | `load`                          | Load and select `.sub` files from the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS)  ⚠️
@@ -88,8 +90,11 @@ scan                 # Scan band and print RSSI peaks (press ENTER to stop)
 sweep                # Slow sweep with activity/confidence per frequency
 sniff                # Raw pulse capture at current freq (press ENTER to stop)
 trace                # Live logic trace of GDO0 on device screen
-decode               # Guess encoding/bitrate/protocol from a captured frame
-replay               # Record frames then replay them
+waterfall            # Live frequency peaks on a specified range
+send 0x123456 150    # Send the payload with TE 150ms as base time
+receive              # Raw or guess encoding/bitrate/protocol from a captured frame
+replay               # Capture frame then replay it
+record               # Capture frame and save it to the LittleFS
 bruteforce           # Try fixed-code space for selected protocol (lab only)
 jam                  # Choose a frequency/band and start jamming (lab only)
 load                 # Load .sub files from LittleFS
