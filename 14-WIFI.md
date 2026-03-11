@@ -28,7 +28,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `waterfall`                   | Show WiFi channel acitivity on the ESP32 screen                              |
 | `ap <ssid> <pass>`          | Starts a Wi-Fi Access Point with optional STA fallback                      |
 | `deauth [ssid]`     | Sends a deauthentication frames targeting the specified SSID, scan networks and select ssid if not provided   | 
-| `ssh <host> <user> <pass> [port]`|Start an interactive SSH session with the given host, using optional port (default: 22) |
+| `ssh`|Start an interactive SSH session with the given host, using optional port (default: 22) |
 | `telnet <host> [port]`|Start an interactive Telnet session with the given host, using optional port (default: 23) |
 | `nc <host> <port>` | Start a raw TCP connection to the given host and port using Netcat |
 | `nmap <host> [-p ports]` | Check ports on <host> and tell if it’s open, closed, or filtered. Check common 100 ports if no port specified |
