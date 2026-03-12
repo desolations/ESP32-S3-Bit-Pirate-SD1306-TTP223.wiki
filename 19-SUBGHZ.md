@@ -10,7 +10,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 |----------------|-------------|
 | `scan`         | Scan supported bands and report **RSSI peaks** to find and pick the most active frequency |
 | `sweep`        | Sweep over a band; estimates **activity** + **confidence** per frequency |
-| `sniff`        | Raw frame sniffer at the current selected frequency (GDO0 async data) |
 | `trace`        | On‑device real‑time logic trace of GDO0 (oscilloscope‑style view on the screen) |
 | `waterfall`        | Show real‑time frequency peaks on a specified range on the ESP32 screen |
 | `send <payload> [te]`         | Send a specific payload (int/hex up to 64bits) with Princeton protocol and adjustable time base (te) 
