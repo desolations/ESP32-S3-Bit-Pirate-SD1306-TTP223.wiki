@@ -13,7 +13,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `trace`        | On‑device real‑time logic trace of GDO0 (oscilloscope‑style view on the screen) |
 | `waterfall`        | Show real‑time frequency peaks on a specified range on the ESP32 screen |
 | `send <payload> [te]`         | Send a specific payload (int/hex up to 64bits) with Princeton protocol and adjustable time base (te) 
-| `receive`       | Analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible protocol |
+| `receive`       | Receive raw or analyze captured frames and **guess encoding** (pulse‑length / Manchester / PWM), bitrate, and possible payload |
 | `replay`       | Capture up to 1024 symbols and **play them back** |
 | `record`       | Record up to 1024 symbols and save them to a file on the [LittleFS storage](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-LittleFS) |
 | `bruteforce`   | Transmit bruteforce sequences for 12 bit keys protocols **(Nice/Came/Ansonic/Holtek/Linear/Chamberlain)** ⚠️ |
