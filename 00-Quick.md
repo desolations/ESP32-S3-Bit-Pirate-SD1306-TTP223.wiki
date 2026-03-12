@@ -55,10 +55,14 @@ read 0x13 6
 255
 0xFF
 ```
+You can **chain multiple commands**, **repeat commands**, and **insert delays** between actions.  
+This makes it possible to build simple scripts directly from the command line interface.
 
-You can also chain multiple commands like this:
+Exemples:
 ```
 m dio || read 1 || set 1 LOW || delayms 1 || set 1 HIGH
+repeat 5 scan
+repeat 10 set 1 LOW || delayus 100 || set 1 HIGH || delayus 100
 ```
 
 ---
