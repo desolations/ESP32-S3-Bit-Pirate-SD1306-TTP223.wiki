@@ -56,6 +56,11 @@ read 0x13 6
 0xFF
 ```
 
+You can also chain multiple commands like this:
+```
+m dio || read 1 || set 1 LOW || delayms 1 || set 1 HIGH
+```
+
 ---
 
 ## Switching Protocol Modes
