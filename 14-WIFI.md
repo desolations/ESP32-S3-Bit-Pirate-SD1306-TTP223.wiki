@@ -19,7 +19,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `disconnect`                | Disconnects from the current Wi-Fi network                                  |
 | `status`                    | Shows current Wi-Fi connection status, IP, and MAC addresses                |
 | `probe`                     | Scan networks to find open ones and try if a web access is available        |
-| `discovery`                 | Discovers devices on the connected local network and list them                  |
+| `discovery [timeout_ms]`    | Discovers devices on the connected local network and list them (optional timeout for request)                 |
 | `ping <host>`               | Sends a ping to a given host (e.g., 8.8.8.8 or google.com)                  |
 | `sniff`                     | Starts a passive Wi-Fi sniffer across all channels                          |
 | `repeater`          | Forward and relay Wi-Fi traffic, allowing the ESP32 to operate as a lightweight repeater                    |
