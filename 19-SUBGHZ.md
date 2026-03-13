@@ -97,7 +97,7 @@ record               # Capture frame and save it to the LittleFS
 bruteforce           # Try fixed-code space for selected protocol (lab only)
 jam                  # Choose a frequency/band and start jamming (lab only)
 load                 # Load .sub files from LittleFS
-listen               # RSSI variation to audio tone
+ear               # RSSI variation to audio tone
 ```
 
 ---
