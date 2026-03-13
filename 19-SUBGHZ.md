@@ -75,7 +75,7 @@ The `load` command can play back Sub-GHz files from the [**Flipper Sub-GHz DB**]
 - A few **kHz offset** can degrade reception; fine‑tune around the discovered peak.  
 - To discover a device’s frequency: run `scan`, repeatedly press the remote or listen the signal for a few seconds, then stop and pick the highest peak frequency.  
 - `bruteforce` is an adapted version from the Bruce firmware (https://github.com/pr3y/Bruce).
-- `listen` uses the I2S pins for audio output, which are configured by default if a speaker is present on the device.
+- `ear` uses the I2S pins for audio output, which are configured by default if a speaker is present on the device.
 - For better reliability, prefer **USB Serial** logging over Wi‑Fi (lower latency).
 
 ---
