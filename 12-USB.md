@@ -1,8 +1,7 @@
 
 # USB Mode
 
-This mode allows you to emulate USB HID devices or expose a USB mass storage interface.  
-Only available on **S3**. Not supported on M5Stick CPlus2.
+This mode allows you to emulate USB HID devices or expose a USB mass storage interface.
 
 ⚠️ USB Warning: Using USB commands while connected over Serial terminal may interrupt the session.
 
@@ -31,7 +30,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 ## 📝 Notes
 
-- USB commands are **not supported on M5Stick**.
 - HID interfaces (keyboard, mouse, gamepad) send their data via native USB.
 - `keyboard` starts a bridge mode where all the keys received in the terminal are sent to USB HID, press any esp32 button to return.
 - `keyboard <text>` sends the text provided once.
