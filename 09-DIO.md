@@ -12,24 +12,24 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 |-------------------------------|-----------------------------------------------------------------------|
 | `scan`                  | Monitor a group of pins to detect signal transitions and identify active lines          |
 | `pins`                  | Show pin state for all available GPIOs          |
-| `read <pin>`                  | Read the current digital state of a pin (returns 0 or 1)              |
-| `set <pin> <H/L/I/O>`         | Set the pin mode or level: `H`=HIGH, `L`=LOW, `I`=INPUT, `O`=OUTPUT   |
-| `pullup <pin>`                | Configure the pin as INPUT with internal pull-up resistor             |
-| `pulldown <pin>`              | Configure the pin as INPUT with internal pull-down resistor             |
-| `pulse <pin> <us>`            | Pulse given pin for us duration                       |
-| `sniff <pin>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
-| `pwm <pin> [freq] [duty]`     | Generate a PWM signal on the pin (freq hz, duty in %)                          |
-| `servo <pin> <angle>`         | Move an RC servo connected to pin to the given angle (0–180°)                             |
-| `toggle <pin> <ms>`           | Toggle the pin state every ms until ENTER is pressed                   |
-| `measure <pin> [ms]`          | Count raising and falling edges to calculate frequency                 |
-| `jam <pin> [min_us] [max_us]`       | Randomly switch pin state with randomized us delay                 |
-| `reset <pin>`                 | Reset the pin: detach PWM, set to INPUT with no pull-up               |
+| `read <gpio>`                  | Read the current digital state of a gpio (returns 0 or 1)              |
+| `set <gpio> <H/L/I/O>`         | Set the gpio mode or level: `H`=HIGH, `L`=LOW, `I`=INPUT, `O`=OUTPUT   |
+| `pullup <gpio>`                | Configure the gpio as INPUT with internal pull-up resistor             |
+| `pulldown <gpio>`              | Configure the gpio as INPUT with internal pull-down resistor             |
+| `pulse <gpio> <us>`            | Pulse given gpio for us duration                       |
+| `sniff <gpio>`                 | Monitor the pin and log level transitions until you press [ENTER]     |
+| `pwm <gpio> [freq] [duty]`     | Generate a PWM signal on the gpio (freq hz, duty in %)                          |
+| `servo <gpio <angle>`         | Move an RC servo connected to gpio to the given angle (0–180°)                             |
+| `toggle <gpio> <ms>`           | Toggle the gpio state every ms until ENTER is pressed                   |
+| `measure <gpio> [ms]`          | Count raising and falling edges to calculate frequency                 |
+| `jam <gpio> [min_us] [max_us]`       | Randomly switch gpio state with randomized us delay                 |
+| `reset <gpio`                 | Reset the gpio: detach PWM, set to INPUT with no pull-up               |
 
 ---
 
 ## 📝 Notes
 
-- All pin numbers must be valid GPIOs.
+- All numbers must be valid GPIOs.
 - `pwm` uses a lower resolution for very high frequency.
 - `servo` uses 50 Hz PWM with 1–2 ms pulses.
 - `sniff` will log every rising/falling edge of the pin.
@@ -51,12 +51,12 @@ pullup 19         # Enable internal pull-up on GPIO 19
 pulse 1 50        # Set pin 1 to HIGH for 50 us
 sniff 22          # Monitor GPIO 22 transitions
 pwm 5 1000 75     # Output PWM at 1kHz, 75% duty on GPIO 5
-servo 1 90        # Move servo on pin 1 at 90 degres angle
-toggle 1 100      # Toggle pin 1 every 100ms
+servo 1 90        # Move servo on GPIO 1 at 90 degres angle
+toggle 1 100      # Toggle GPIO 1 every 100ms
 measure 5         # Calculate falling/raising edges for 1sec
 measure 5 2000    # Calculate edges for 2 sec
 jam 1             # Randomly switch pin state with 5-100us random delay
-reset 5           # Reset pin 5 to neutral state
+reset 5           # Reset GPIO 5 to neutral state
 ```
 
 ## ▶️ Demo
