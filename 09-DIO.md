@@ -29,7 +29,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 ## 📝 Notes
 
-- All numbers must be valid GPIOs.
+- All numbers must be valid and not protected GPIOs.
 - `pwm` uses a lower resolution for very high frequency.
 - `servo` uses 50 Hz PWM with 1–2 ms pulses.
 - `sniff` will log every rising/falling edge of the pin.
