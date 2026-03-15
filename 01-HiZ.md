@@ -18,10 +18,10 @@ You can still use global commands like:
 | `profile`           | Opens a shell to load and save pins configuration |
 | `alias`         | Create shortcuts for a command or multiple commands
 | `repeat <count> <cmd>`         | Repeat a command or multiple commands
-| `wizard <pin>`           | Monitor a pin and detect signal type |
-| `listen <pin>`           | Pin activity to audio, using I2S configured output |
-| `logic <pin>`   | Display a logic analyzer on the ESP32 screen         |
-| `analogic <pin>`  | Read and display analog values of the given pin on the ESP32 screen                 |
+| `wizard <gpio>`           | Monitor a GPIO and detect signal type |
+| `listen <gpio>`           | GPIO activity to audio, using I2S configured output |
+| `logic <gpio>`   | Display a logic analyzer on the ESP32 screen         |
+| `analogic <gpio>`  | Read and display analog values of the given GPIO on the ESP32 screen                 |
 | `help`          | Display available commands         |
 | `P`, `p`        | Pull-up management (has no effect in HiZ mode) |
 
@@ -30,8 +30,8 @@ You can still use global commands like:
 ## 📝 Notes
 
 > ⚠️ **Note on ESP32 hardware limitations**:
-> The term **HiZ** comes from the original Bus Pirate, where pins could be fully tri-stated.  
-> On the ESP32, there is **no true "disconnected" state** — instead, we configure all pins as inputs with no pull-up or pull-down resistors.
+> The term **HiZ** comes from the original Bus Pirate, where GPIOs could be fully tri-stated.  
+> On the ESP32, there is **no true "disconnected" state** — instead, we configure all GPIOS as inputs with no pull-up or pull-down resistors.
 
 
 ---
