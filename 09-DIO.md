@@ -23,7 +23,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `toggle <gpio> <ms>`           | Toggle the gpio state every ms until ENTER is pressed                   |
 | `measure <gpio> [ms]`          | Count raising and falling edges to calculate frequency                 |
 | `jam <gpio> [min_us] [max_us]`       | Randomly switch gpio state with randomized us delay                 |
-| `reset <gpio`                 | Reset the gpio: detach PWM, set to INPUT with no pull-up               |
+| `reset <gpio>`                 | Reset the gpio: detach PWM, set to INPUT with no pull-up               |
 
 ---
 
