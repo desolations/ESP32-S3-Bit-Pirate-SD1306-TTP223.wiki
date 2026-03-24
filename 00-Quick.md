@@ -53,8 +53,8 @@ Additional protocol support and features can be enabled by connecting external m
 
 
 - [Accessories from the Original Bus Pirate ecosystem](https://buspirate.com) 
-- [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock).
-- [ESP32 Bus Expander for WiFi 5GHZ](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
+- [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
+- [ESP32 Bus Expander for WiFi 5GHZ](https://github.com/geo-tp/ESP32-Bus-Expander)
 
 ---
 
