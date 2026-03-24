@@ -25,6 +25,7 @@ Think of it as a **modern, scriptable toolbox** running on ESP32, with a large r
 
 To get started with ESP32 Bus Pirate, you only need a few basic components.
 
+<img width="200" alt="ESP32S3 Board" src="https://github.com/user-attachments/assets/19fed0c9-b2b0-442c-ae62-88eccc37fe32" />
 <img width="200" alt="Dupont cables" src="https://github.com/user-attachments/assets/b41af0d3-04c8-49d0-bef4-dd905d43a88d" />
 <img width="200" alt="Grove cable" src="https://github.com/user-attachments/assets/190ad2f3-1d80-419a-ac79-5ce62debcbd5" />
 
@@ -44,6 +45,8 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 Additional protocol support can be enabled by connecting external modules:
 
 
+<img width="200" alt="CC1101 radio module" src="https://github.com/user-attachments/assets/d9edacbe-f27f-4f12-adf7-11878c4df502" />
+<img width="200" alt="Original Bus Pirate SPI adapters" src="https://github.com/user-attachments/assets/37414bf5-ca60-4a79-b3c7-9e55e3ca69c5" />
 
 
 - You can also reuse accessories from the original Bus Pirate ecosystem (probes, cables, adapters, etc.)
