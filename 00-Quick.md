@@ -32,8 +32,8 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 
 
 - An **ESP32-S3 board**
-  - Recommended: **at least 8MB Flash**, no PSRAM required
-
+  - Any ESP32N8 or ESP32N8R8 or ESP32N8R2 **at least 8MB Flash**, no PSRAM required
+  - For maximum compatibility, use the boards listed in the README
 - Wiring:
   - Dupont jumper wires (male/female)
   - Or Grove → Dupont / Qwiic → Dupont cables
