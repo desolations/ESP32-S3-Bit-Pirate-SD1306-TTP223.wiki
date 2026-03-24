@@ -34,7 +34,7 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 
 
 - An **ESP32-S3 board**
-  - Any ESP32N8 or ESP32N16, **at least 8MB Flash**, no PSRAM required
+  - Any ESP32S3N8 or ESP32S3N16, **at least 8MB Flash**, no PSRAM required
   - For maximum compatibility, use the boards listed in the [README](https://github.com/geo-tp/ESP32-Bus-Pirate?tab=readme-ov-file#supported-devices)
   - You can install the firmware in one click using the [Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
 - Wiring:
