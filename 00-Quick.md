@@ -58,11 +58,6 @@ Additional protocol support and features can be enabled by connecting external m
 
 ---
 
-Most core features (I2C, SPI, UART, 1-Wire, etc.) work with just the ESP32 and wires.
-Advanced features require external modules. Always check voltage levels when connecting hardware.
-
----
-
 
 ## Basic Concept
 
