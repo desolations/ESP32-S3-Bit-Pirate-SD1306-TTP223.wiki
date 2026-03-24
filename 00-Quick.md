@@ -25,10 +25,11 @@ Think of it as a **modern, scriptable toolbox** running on ESP32, with a large r
 
 To get started with ESP32 Bus Pirate, you only need a few basic components.
 
-<img width="200" alt="ESP32S3 Board" src="https://github.com/user-attachments/assets/19fed0c9-b2b0-442c-ae62-88eccc37fe32" />
-<img width="200" alt="Dupont cables" src="https://github.com/user-attachments/assets/b41af0d3-04c8-49d0-bef4-dd905d43a88d" />
-<img width="200" alt="Grove cable" src="https://github.com/user-attachments/assets/190ad2f3-1d80-419a-ac79-5ce62debcbd5" />
-<img width="220" alt="test hooks" src="https://github.com/user-attachments/assets/e0a3e5f6-2545-4999-b5bb-97189c6d50d8" />
+<img width="200" height="200" alt="568630861-19fed0c9-b2b0-442c-ae62-88eccc37fe32" src="https://github.com/user-attachments/assets/b9ffca22-95bd-45cf-91f8-fc001c90df09" />
+<img width="200" height="200" alt="568627997-190ad2f3-1d80-419a-ac79-5ce62debcbd5" src="https://github.com/user-attachments/assets/22e46aff-4188-4f79-bf95-319d426fba3d" />
+<img width="200" height="200" alt="568627898-b41af0d3-04c8-49d0-bef4-dd905d43a88d" src="https://github.com/user-attachments/assets/a2721a20-1f61-481c-814f-4adda2f38e6a" />
+<img width="220" height="199" alt="568632135-e0a3e5f6-2545-4999-b5bb-97189c6d50d8" src="https://github.com/user-attachments/assets/8e0476ab-f563-4d0d-b370-9330b1fb67ee" />
+
 
 
 - An **ESP32-S3 board**
@@ -45,12 +46,12 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 
 Additional protocol support and features can be enabled by connecting external modules:
 
+<img width="200" height="200" alt="568631174-d9edacbe-f27f-4f12-adf7-11878c4df502" src="https://github.com/user-attachments/assets/f968f66f-7070-45da-9ca4-6541e41e4320" />
+<img width="200" height="200" alt="568633519-5f0afe52-606f-480b-9129-241bbbb055fb" src="https://github.com/user-attachments/assets/7d89d737-e8ca-4d6a-aab9-37fe16a91451" />
+<img width="200" height="200" alt="568632742-4c7113a9-0d81-4d5b-b46e-dfda51d7b6ae" src="https://github.com/user-attachments/assets/678795ab-7d66-4dae-aaad-e4cc78082db5" />
+<img width="200" height="200" alt="568638081-aa359678-d140-46ad-bdaa-39b91ca2d969" src="https://github.com/user-attachments/assets/a38641f9-885c-4d0f-8c16-135c6b8d2ce3" />
 
-<img width="200" alt="CC1101 SubGhz radio module" src="https://github.com/user-attachments/assets/d9edacbe-f27f-4f12-adf7-11878c4df502" />
-<img width="200" alt="Original Bus Pirate SPI DIP8 adapters"  src="https://github.com/user-attachments/assets/aa359678-d140-46ad-bdaa-39b91ca2d969" />
 
-<img width="200" alt="NRF24 2.4GHZ radio module" src="https://github.com/user-attachments/assets/4c7113a9-0d81-4d5b-b46e-dfda51d7b6ae" />
-<img width="200" alt="Original Bus Pirate SPI SOC8 adapters" src="https://github.com/user-attachments/assets/5f0afe52-606f-480b-9129-241bbbb055fb" />
 
 
 - [Accessories from the Original Bus Pirate ecosystem](https://buspirate.com/get/) 
