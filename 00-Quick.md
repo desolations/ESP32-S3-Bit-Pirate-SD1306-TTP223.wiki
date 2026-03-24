@@ -45,8 +45,9 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 Additional protocol support can be enabled by connecting external modules:
 
 
-<img width="200" alt="CC1101 radio module" src="https://github.com/user-attachments/assets/d9edacbe-f27f-4f12-adf7-11878c4df502" />
+<img width="200" alt="CC1101 SubGhz radio module" src="https://github.com/user-attachments/assets/d9edacbe-f27f-4f12-adf7-11878c4df502" />
 <img width="200" alt="Original Bus Pirate SPI adapters" src="https://github.com/user-attachments/assets/37414bf5-ca60-4a79-b3c7-9e55e3ca69c5" />
+<img width="200" alt="NRF24 2.4GHZ radio module" src="https://github.com/user-attachments/assets/4c7113a9-0d81-4d5b-b46e-dfda51d7b6ae" />
 
 
 
