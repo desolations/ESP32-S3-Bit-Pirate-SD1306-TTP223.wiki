@@ -46,10 +46,10 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 
 Additional protocol support and features can be enabled by connecting external modules:
 
-<img width="200" height="200" alt="568631174-d9edacbe-f27f-4f12-adf7-11878c4df502" src="https://github.com/user-attachments/assets/f968f66f-7070-45da-9ca4-6541e41e4320" />
-<img width="200" height="200" alt="568633519-5f0afe52-606f-480b-9129-241bbbb055fb" src="https://github.com/user-attachments/assets/7d89d737-e8ca-4d6a-aab9-37fe16a91451" />
-<img width="200" height="200" alt="568632742-4c7113a9-0d81-4d5b-b46e-dfda51d7b6ae" src="https://github.com/user-attachments/assets/678795ab-7d66-4dae-aaad-e4cc78082db5" />
-<img width="200" height="200" alt="568638081-aa359678-d140-46ad-bdaa-39b91ca2d969" src="https://github.com/user-attachments/assets/a38641f9-885c-4d0f-8c16-135c6b8d2ce3" />
+<img width="200" height="200" alt="CC1101 radio module for subghz" src="https://github.com/user-attachments/assets/f968f66f-7070-45da-9ca4-6541e41e4320" />
+<img width="200" height="200" alt="Bus Pirate DIP8 adapter" src="https://github.com/user-attachments/assets/7d89d737-e8ca-4d6a-aab9-37fe16a91451" />
+<img width="200" height="200" alt="NRF24 module for 2.4Ghz" src="https://github.com/user-attachments/assets/678795ab-7d66-4dae-aaad-e4cc78082db5" />
+<img width="200" height="200" alt="Bus Pirate SOC8 adapter" src="https://github.com/user-attachments/assets/a38641f9-885c-4d0f-8c16-135c6b8d2ce3" />
 
 
 
