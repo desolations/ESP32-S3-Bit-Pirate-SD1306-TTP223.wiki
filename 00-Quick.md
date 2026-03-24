@@ -25,10 +25,10 @@ Think of it as a **modern, scriptable toolbox** running on ESP32, with a large r
 
 To get started with ESP32 Bus Pirate, you only need a few basic components.
 
-<img width="200" height="200" alt="568630861-19fed0c9-b2b0-442c-ae62-88eccc37fe32" src="https://github.com/user-attachments/assets/b9ffca22-95bd-45cf-91f8-fc001c90df09" />
-<img width="200" height="200" alt="568627997-190ad2f3-1d80-419a-ac79-5ce62debcbd5" src="https://github.com/user-attachments/assets/22e46aff-4188-4f79-bf95-319d426fba3d" />
-<img width="200" height="200" alt="568627898-b41af0d3-04c8-49d0-bef4-dd905d43a88d" src="https://github.com/user-attachments/assets/a2721a20-1f61-481c-814f-4adda2f38e6a" />
-<img width="220" height="199" alt="568632135-e0a3e5f6-2545-4999-b5bb-97189c6d50d8" src="https://github.com/user-attachments/assets/8e0476ab-f563-4d0d-b370-9330b1fb67ee" />
+<img width="200" height="200" alt="ESP32 S3 devkit board" src="https://github.com/user-attachments/assets/b9ffca22-95bd-45cf-91f8-fc001c90df09" />
+<img width="200" height="200" alt="Grove cable" src="https://github.com/user-attachments/assets/22e46aff-4188-4f79-bf95-319d426fba3d" />
+<img width="200" height="200" alt="Dupont wires male/female" src="https://github.com/user-attachments/assets/a2721a20-1f61-481c-814f-4adda2f38e6a" />
+<img width="220" height="199" alt="Test hooks / grippers" src="https://github.com/user-attachments/assets/8e0476ab-f563-4d0d-b370-9330b1fb67ee" />
 
 
 
