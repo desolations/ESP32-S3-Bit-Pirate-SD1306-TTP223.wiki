@@ -46,12 +46,15 @@ Additional protocol support and features can be enabled by connecting external m
 
 
 <img width="200" alt="CC1101 SubGhz radio module" src="https://github.com/user-attachments/assets/d9edacbe-f27f-4f12-adf7-11878c4df502" />
-<img width="200" alt="Original Bus Pirate SPI DIP8 adapters" src="https://github.com/user-attachments/assets/37414bf5-ca60-4a79-b3c7-9e55e3ca69c5" />
+<img width="200" alt="Original Bus Pirate SPI DIP8 adapters"  src="https://github.com/user-attachments/assets/aa359678-d140-46ad-bdaa-39b91ca2d969" />
+
 <img width="200" alt="NRF24 2.4GHZ radio module" src="https://github.com/user-attachments/assets/4c7113a9-0d81-4d5b-b46e-dfda51d7b6ae" />
 <img width="200" alt="Original Bus Pirate SPI SOC8 adapters" src="https://github.com/user-attachments/assets/5f0afe52-606f-480b-9129-241bbbb055fb" />
 
 
-You can  reuse accessories from the [original Bus Pirate ecosystem (probes, cables, adapters, etc.)](https://buspirate.com) with the [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock).
+- You can use accessories from the [Original Bus Pirate ecosystem](https://buspirate.com) 
+- A dock to interface with these accessories: [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock).
+- An expander ESP32-C5 to support WiFi 5GHZ: [ESP32 Bus Expander](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
 
 ---
 
