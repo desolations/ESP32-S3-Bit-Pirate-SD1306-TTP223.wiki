@@ -52,9 +52,9 @@ Additional protocol support and features can be enabled by connecting external m
 <img width="200" alt="Original Bus Pirate SPI SOC8 adapters" src="https://github.com/user-attachments/assets/5f0afe52-606f-480b-9129-241bbbb055fb" />
 
 
-- You can use accessories from the [Original Bus Pirate ecosystem](https://buspirate.com) 
-- A dock to interface with these accessories: [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock).
-- An expander ESP32-C5 to support WiFi 5GHZ: [ESP32 Bus Expander](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
+- [Accessories from the Original Bus Pirate ecosystem](https://buspirate.com) 
+- [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock).
+- [ESP32 Bus Expander for WiFi 5GHZ](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
 
 ---
 
