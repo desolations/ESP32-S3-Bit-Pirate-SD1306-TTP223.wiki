@@ -28,7 +28,8 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 <img width="200" height="200" alt="ESP32 S3 devkit board" src="https://github.com/user-attachments/assets/b9ffca22-95bd-45cf-91f8-fc001c90df09" />
 <img width="200" height="200" alt="Grove cable" src="https://github.com/user-attachments/assets/22e46aff-4188-4f79-bf95-319d426fba3d" />
 <img width="200" height="200" alt="Dupont wires male/female" src="https://github.com/user-attachments/assets/a2721a20-1f61-481c-814f-4adda2f38e6a" />
-<img width="220" height="199" alt="Test hooks / grippers" src="https://github.com/user-attachments/assets/8e0476ab-f563-4d0d-b370-9330b1fb67ee" />
+<img width="200" height="200" alt="test hooks grippers" src="https://github.com/user-attachments/assets/f23466a1-e4c7-48b4-853a-b92c0b66d334" />
+
 
 
 
