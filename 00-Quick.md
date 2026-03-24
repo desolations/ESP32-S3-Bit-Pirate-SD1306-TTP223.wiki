@@ -79,6 +79,39 @@ mode      (prompt for mode)
 mode uart (direct mode access)
 m dio     (direct mode access)
 ```
+---
+
+## What You Need
+
+To get started with ESP32 Bus Pirate, you only need a few basic components.
+
+<img width="200" alt="Dupont cables" src="https://github.com/user-attachments/assets/b41af0d3-04c8-49d0-bef4-dd905d43a88d" />
+<img width="200" alt="Grove cable" src="https://github.com/user-attachments/assets/190ad2f3-1d80-419a-ac79-5ce62debcbd5" />
+
+
+
+- An **ESP32-S3 board**
+  - Recommended: **at least 8MB Flash**, no PSRAM required
+
+- Wiring:
+  - Dupont jumper wires (male/female)
+  - Or Grove → Dupont / Qwiic → Dupont cables
+  - Test hooks / grabbers
+
+
+## Optional accessories
+
+Additional protocol support can be enabled by connecting external modules:
+
+
+
+
+- You can also reuse accessories from the original Bus Pirate ecosystem (probes, cables, adapters, etc.)
+
+---
+
+Most core features (I2C, SPI, UART, 1-Wire, etc.) work with just the ESP32 and wires.
+Advanced features require external modules. Always check voltage levels when connecting hardware.
 
 ---
 
