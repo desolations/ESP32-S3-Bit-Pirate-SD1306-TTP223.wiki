@@ -35,8 +35,6 @@ Once saved, the assistant can start translating requests into firmware commands.
 - It remains available for future sessions on the same browser unless manually cleared
 
 
----
-
 ## ⚠️ Limitations
 
 - Requires internet access
