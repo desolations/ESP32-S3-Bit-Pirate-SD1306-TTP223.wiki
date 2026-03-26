@@ -67,7 +67,7 @@ The connection details, references, and information for each module are describe
 ## Basic Concept
 
 Everything is done using commands.
-Don’t worry though, **most commands are intentionally kept very simple**. 
+Don’t worry though, **most commands are intentionally kept very simple**. You even have a [Pirate Assistant](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Assistant) on the web UI to translate what you want to do into commands.
 
 In many cases, **you only need to type a single word** with no arguments or flags at all, such as `read`, `receive`, or `scan`.
 Some commands do accept arguments, but they follow straightforward and **intuitive formats**.
