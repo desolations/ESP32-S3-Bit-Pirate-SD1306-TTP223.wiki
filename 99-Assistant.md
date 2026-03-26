@@ -35,7 +35,7 @@ Once saved, the assistant can start translating requests into firmware commands.
 - It remains available for future sessions on the same browser unless manually cleared
 
 ## Also available on mobile
-<img width="300" alt="38455953-9CEE-4E4B-965B-B1AC43C3CAEC" src="https://github.com/user-attachments/assets/185feae9-6848-4576-b83c-1695c641ab12" />
+<img width="400" alt="38455953-9CEE-4E4B-965B-B1AC43C3CAEC" src="https://github.com/user-attachments/assets/185feae9-6848-4576-b83c-1695c641ab12" />
 
 
 ## ⚠️ Limitations
