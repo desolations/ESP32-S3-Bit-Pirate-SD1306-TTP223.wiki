@@ -11,7 +11,7 @@ The **Pirate Assistant** is an integrated smart interface that translates human 
 ## Example 3 - Monitor I2C registers
 <img width="800" alt="aibox3" src="https://github.com/user-attachments/assets/0da989ea-d214-43dd-a094-1916a3d8a855" />
 
-### Example 4 - PWMs on mobile phone
+## Example 4 - PWMs on mobile phone
 <img width="400" alt="38455953-9CEE-4E4B-965B-B1AC43C3CAEC" src="https://github.com/user-attachments/assets/185feae9-6848-4576-b83c-1695c641ab12" />
 
 
