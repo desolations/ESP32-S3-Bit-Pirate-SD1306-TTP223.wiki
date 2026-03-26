@@ -40,6 +40,7 @@
 - [99-Instructions Syntax](99-Instructions)
 - [99-Using Python with Bus Pirate](99-Python)
 - [99-LittleFS File System](99-LittleFS)
+- [99-Pirate Assistant](99-Assistant)
 - [99-Devices Pinout](99-Pinout)
 
 
