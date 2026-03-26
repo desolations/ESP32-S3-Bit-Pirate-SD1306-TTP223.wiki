@@ -14,7 +14,8 @@ The **Pirate Assistant** is an integrated smart interface that translates human 
 
 ## 🔐 Gemini API Key
 
-The Pirate Assistant uses the Gemini API for natural language translation.
+The Pirate Assistant uses the Gemini API for natural language translation. See [API Quickstart](https://ai.google.dev/gemini-api/docs/quickstart) to get a key (free).
+
 
 ### How to use it
 
@@ -23,8 +24,7 @@ The Pirate Assistant uses the Gemini API for natural language translation.
 2. Click **API Key**
 3. Paste your Gemini API key
 
-Once saved, the assistant can start translating requests into firmware commands. See [API Quickstart](https://ai.google.dev/gemini-api/docs/quickstart) to get a key (free).
-
+Once saved, the assistant can start translating requests into firmware commands.
 
 
 ### Where the key is stored
