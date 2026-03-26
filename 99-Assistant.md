@@ -3,13 +3,13 @@
 The **Pirate Assistant** is an integrated smart interface that translates human intent into executable commands for the firmware. It's simplify the usage of the Bus Pirate by allowing users to describe what they want to do, without needing to know exact commands.
 
 ## Example 1 - Monitor pins
-<img width="800" alt="aibox6" src="https://github.com/user-attachments/assets/8f62be8b-33bb-4208-8570-9ba708b3e19e" />
+<img width="900" alt="aibox6" src="https://github.com/user-attachments/assets/8f62be8b-33bb-4208-8570-9ba708b3e19e" />
 
 ## Example 2 - Set PWMs
-<img width="800" alt="aibox4" src="https://github.com/user-attachments/assets/d57404d0-df76-4c42-bde9-3ea6bd95d4ad" />
+<img width="900" alt="aibox4" src="https://github.com/user-attachments/assets/d57404d0-df76-4c42-bde9-3ea6bd95d4ad" />
 
 ## Example 3 - Monitor I2C registers
-<img width="800" alt="aibox3" src="https://github.com/user-attachments/assets/0da989ea-d214-43dd-a094-1916a3d8a855" />
+<img width="900" alt="aibox3" src="https://github.com/user-attachments/assets/0da989ea-d214-43dd-a094-1916a3d8a855" />
 
 ## Example 4 - PWMs on mobile phone
 <img width="400" alt="38455953-9CEE-4E4B-965B-B1AC43C3CAEC" src="https://github.com/user-attachments/assets/185feae9-6848-4576-b83c-1695c641ab12" />
