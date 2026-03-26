@@ -1,8 +1,6 @@
 # Pirate Assistant
 
-The **Pirate Assistant** is an integrated smart interface that translates human intent into executable commands for the firmware.
-
-Simplify the usage of the Bus Pirate by allowing users to describe what they want to do, without needing to know exact commands.
+The **Pirate Assistant** is an integrated smart interface that translates human intent into executable commands for the firmware. It's simplify the usage of the Bus Pirate by allowing users to describe what they want to do, without needing to know exact commands.
 
 ## Example 1 - Monitor pins
 <img width="800" alt="aibox6" src="https://github.com/user-attachments/assets/8f62be8b-33bb-4208-8570-9ba708b3e19e" />
