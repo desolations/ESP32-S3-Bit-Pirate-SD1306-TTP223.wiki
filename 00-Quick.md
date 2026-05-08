@@ -1,11 +1,11 @@
 # Quick Start
 
-<img width="900" alt="ESP32 Bus Pirate Logo and Supported Protocols" src="https://github.com/user-attachments/assets/08328b5e-a526-46b0-8579-016e55dc7295" />
+<img width="900" alt="ESP32 Bit Pirate Logo and Supported Protocols" src="https://github.com/user-attachments/assets/08328b5e-a526-46b0-8579-016e55dc7295" />
 
 
-## What is ESP32 Bus Pirate?
+## What is ESP32 Bit Pirate?
 
-ESP32 Bus Pirate is a **multi-protocol exploration and debugging tool** for hardware hacking.
+ESP32 Bit Pirate is a **multi-protocol exploration and debugging tool** for hardware hacking.
 
 It allows you to:
 
@@ -23,7 +23,7 @@ Think of it as a **modern, scriptable toolbox** running on ESP32, with a large r
 
 ## What You Need
 
-To get started with ESP32 Bus Pirate, you only need a few basic components.
+To get started with ESP32 Bit Pirate, you only need a few basic components.
 
 <img width="200" height="200" alt="ESP32 S3 devkit board" src="https://github.com/user-attachments/assets/b9ffca22-95bd-45cf-91f8-fc001c90df09" />
 <img width="200" height="200" alt="Grove cable" src="https://github.com/user-attachments/assets/22e46aff-4188-4f79-bf95-319d426fba3d" />
@@ -36,7 +36,7 @@ To get started with ESP32 Bus Pirate, you only need a few basic components.
 - An **ESP32-S3 board**
   - Any ESP32S3N8 or ESP32S3N16, **at least 8MB Flash**, no PSRAM required
   - For maximum compatibility, use the boards listed in the [README](https://github.com/geo-tp/ESP32-Bus-Pirate?tab=readme-ov-file#supported-devices)
-  - You can install the firmware in one click using the [Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
+  - You can install the firmware in one click using the [Web Flasher](https://geo-tp.github.io/ESP32-Bit-Pirate/webflasher/)
 - Wiring:
   - Dupont jumper wires (male/female)
   - Or Grove → Dupont / Qwiic → Dupont cables
@@ -56,7 +56,7 @@ Additional protocol support and features can be enabled by connecting external m
 
 
 - [Accessories from the Original Bus Pirate ecosystem](https://buspirate.com/get/) 
-- [ESP32 Bus Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
+- [ESP32 Bit Pirate Dock for ESP32S3 DevKit](https://github.com/AndreiVladescu/ESP32-Bus-Pirate-Dock)
 - [ESP32 Bus Expander for WiFi 5GHZ](https://github.com/geo-tp/ESP32-Bus-Expander)
 
 The connection details, references, and information for each module are described in the corresponding [mode](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki).
