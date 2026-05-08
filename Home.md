@@ -1,4 +1,4 @@
-# 📖 ESP32 Bus Pirate Wiki
+# 📖 ESP32 Bit Pirate Wiki
 <img width="772" alt="bus_pirate_wiki" src="https://github.com/user-attachments/assets/5caa5793-9e5c-4682-886d-169bf0a3f3b5" />
 
 ## Introduction
