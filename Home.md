@@ -1,8 +1,8 @@
 # 📖 ESP32 Bit Pirate Wiki
-<img width="772" alt="bus_pirate_wiki" src="https://github.com/user-attachments/assets/5caa5793-9e5c-4682-886d-169bf0a3f3b5" />
+<img width="772" alt="bit_pirate_wiki" src="https://github.com/user-attachments/assets/5caa5793-9e5c-4682-886d-169bf0a3f3b5" />
 
 ## Introduction
-- [00-Web Flasher](https://geo-tp.github.io/ESP32-Bus-Pirate/webflasher/)
+- [00-Web Flasher](https://geo-tp.github.io/ESP32-Bit-Pirate/webflasher/)
 - [00-Terminal Selection](00-Terminal)
 - [00-Quick Start](00-Quick)
 
@@ -38,7 +38,7 @@
 
 - [99-Connect to Serial](99-Serial)
 - [99-Instructions Syntax](99-Instructions)
-- [99-Using Python with Bus Pirate](99-Python)
+- [99-Using Python with Bit Pirate](99-Python)
 - [99-LittleFS File System](99-LittleFS)
 - [99-Pirate Assistant](99-Assistant)
 - [99-Devices Pinout](99-Pinout)
