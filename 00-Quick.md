@@ -1,7 +1,6 @@
 # Quick Start
 
-<img width="900" alt="ESP32 Bit Pirate Logo and Supported Protocols" src="https://github.com/user-attachments/assets/08328b5e-a526-46b0-8579-016e55dc7295" />
-
+<img width="900" alt="ESP32 Bit Pirate Logo and Supported Protocols src="https://github.com/user-attachments/assets/af23e2bd-bb4e-4662-87a2-755824aa80cb" />
 
 ## What is ESP32 Bit Pirate?
 
