@@ -414,12 +414,9 @@ In other words, this mode is mainly a **USB control interface for the CC1101**, 
 ### What it is useful for
 
 - Controlling a CC1101 module from a computer over USB.
-- Testing CC1101 wiring and basic radio initialization.
-- Tuning to a SubGHz frequency from a host script.
 - Receiving raw OOK timing frames.
 - Transmitting raw mark/space timing sequences.
 - Building custom Python tools around the adapter.
-- Debugging your own SubGHz receiver/transmitter workflow.
 - Experimenting with 315 MHz, 433.92 MHz, 868 MHz, or 915 MHz setups depending on the CC1101 module and local regulations.
 
 ### Compatible tools
