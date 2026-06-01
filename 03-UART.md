@@ -11,6 +11,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | Command                | Description                                                                 |
 |------------------------|-----------------------------------------------------------------------------|
 | `scan`                | Monitor a group of pins to detect UART activity      |
+| `sniff [raw]` | Passively watch UART activity |
 | `autobaud`                | Automatically detect the baud rate on the RX line by analyzing signal timing      |
 | `ping`                | Sends probes and collects replies to test if a UART device is responsive    |
 | `read`                | Continuously reads ASCII from UART until [ENTER] is pressed                       |
