@@ -20,7 +20,7 @@ This makes it possible to reuse mature tools such as `flashrom`, `avrdude`, `Ope
 
 # Available USB adapters
 
-- [USB-UART Bride](#usb-uart-adapter)
+- [USB-UART Bridge](#usb-uart-adapter)
 - [Flashrom SPI Programmer](#flashrom-spi-adapter)
 - [AVRDUDE Bus Pirate SPI Programmer](#avrdude-bus-pirate-spi-adapter)
 - [SUMP logic analyzer](#sump-logic-analyzer)
