@@ -432,26 +432,6 @@ Useful host-side tools are mostly generic serial tools:
 - Custom serial tools
 - Firmware-specific test scripts
 
-### Wiring
-
-| Adapter pin | CC1101 pin |
-|---|---|
-| SCK GPIO | SCK |
-| MISO GPIO | MISO |
-| MOSI GPIO | MOSI |
-| CS GPIO | CS / SS |
-| GDO0 GPIO | GDO0 |
-| GND | GND |
-| 3.3 V | VCC |
-
-Additional notes:
-
-- Use a CC1101 module that matches the frequency band you want to test.
-- Respect local radio regulations.
-- Start with low TX power when testing.
-- Keep antenna wiring reasonable; bad antennas can make reception and transmission look broken.
-- The adapter uses raw timings, not high-level protocol decoding.
-
 ### Serial protocol
 
 The protocol is line-oriented ASCII over USB CDC.
