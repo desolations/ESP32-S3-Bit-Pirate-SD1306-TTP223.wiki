@@ -405,23 +405,32 @@ lircd --driver=irtoy --device=/dev/ttyACM0 --nodaemon
 
 ### Description
 
-The SubGHz Raw CDC adapter exposes a CC1101 radio module through a simple USB CDC serial protocol.
+The SubGHz Raw CDC adapter is not really meant to emulate an existing desktop tool or a well-known adapter protocol.
 
-It is designed for raw SubGHz OOK-style experiments where a host script or terminal sends commands to configure the radio, receive raw timings, or transmit raw data.
+It exposes the CC1101 radio module over USB CDC with a small, firmware-specific ASCII protocol. The host sees a serial port, and a terminal or script can use text commands to tune the radio, start or stop raw reception, measure RSSI, and transmit raw OOK timings.
+
+In other words, this mode is mainly a **USB control interface for the CC1101**, useful when you want to drive the radio from Python, shell scripts, or quick terminal experiments without using the normal interactive firmware UI.
 
 ### What it is useful for
 
-- Testing CC1101 wiring.
-- Receiving raw SubGHz OOK signals.
-- Transmitting raw SubGHz test signals.
-- Building Python tools around a simple serial protocol.
-- Experimenting with 315 MHz, 433.92 MHz, 868 MHz, or 915 MHz setups depending on the CC1101 module and legal constraints.
-- Debugging your own receivers and transmitters.
+- Controlling a CC1101 module from a computer over USB.
+- Testing CC1101 wiring and basic radio initialization.
+- Tuning to a SubGHz frequency from a host script.
+- Receiving raw OOK timing frames.
+- Transmitting raw mark/space timing sequences.
+- Building custom Python tools around the adapter.
+- Debugging your own SubGHz receiver/transmitter workflow.
+- Experimenting with 315 MHz, 433.92 MHz, 868 MHz, or 915 MHz setups depending on the CC1101 module and local regulations.
 
 ### Compatible tools
 
+There is no standard desktop tool specifically targeting this protocol yet.
+
+Useful host-side tools are mostly generic serial tools:
+
 - `screen`
 - `picocom`
+- `minicom`
 - Python scripts using `pyserial`
 - Custom serial tools
 - Firmware-specific test scripts
@@ -444,27 +453,57 @@ Additional notes:
 - Respect local radio regulations.
 - Start with low TX power when testing.
 - Keep antenna wiring reasonable; bad antennas can make reception and transmission look broken.
+- The adapter uses raw timings, not high-level protocol decoding.
 
-### Examples
+### Serial protocol
 
-Open a raw terminal:
+The protocol is line-oriented ASCII over USB CDC.
 
-```bash
-screen /dev/ttyACM0 38400
+Commands are sent as printable text followed by `\n` or `\r\n`. Short commands such as `V`, `?`, `R`, `X00`, and `X21` may also be handled immediately by the firmware.
+
+Responses are also ASCII text:
+
+- `OK` means the command was accepted.
+- `ERR:<reason>` means the command failed.
+- `RAW:<timings>` is an incoming raw RF frame.
+- `RSSI:<value>` reports a received signal strength value.
+- `V 1.0 ESP32-BitPirate SubGHz Raw CDC` is the version response.
+
+### Commands
+
+| Command | Description | Example |
+|---|---|---|
+| `V` | Print adapter version. | `V` |
+| `?` | Print protocol help. | `?` |
+| `F<freq>` | Tune the CC1101 to a frequency in MHz. | `F433.920` |
+| `P<freq>` | Apply the raw OOK/sniff preset for a frequency. | `P433.920` |
+| `X00` | Disable raw RX reporting. | `X00` |
+| `X21` | Enable raw RX reporting. | `X21` |
+| `X` | Show current RX reporting state. | `X` |
+| `R` | Measure peak RSSI. | `R` |
+| `G<timings>` | Transmit raw timings in microseconds. | `G+350,-1050,+350,-350` |
+
+### Raw timing format
+
+Raw RF data is represented as signed durations in microseconds.
+
+Positive values are marks/high levels, and negative values are spaces/low levels after the firmware polarity normalization. A transmitted sequence must contain at least two timings and must contain an even number of entries.
+
+Example TX command:
+
+```text
+G+350,-1050,+350,-350
 ```
 
-Open with `picocom`:
+The firmware also accepts the same payload with a `RAW:` prefix internally when parsing timings:
 
-```bash
-picocom -b 38400 /dev/ttyACM0
+```text
+GRAW:+350,-1050,+350,-350
 ```
 
-Example Python test script:
+When RX reporting is enabled with `X21`, received frames are printed like this:
 
-```bash
-python3 test_subghz_raw_cdc_big_cmd.py --port /dev/ttyACM0 --freq 433.920 --max-len 32768 --pairs 100
+```text
+RAW:+350,-1050,+350,-350,+350,-1050
+RSSI:-54
 ```
-
-Example interactive commands depend on the firmware serial protocol. Typical commands include version query, frequency configuration, receive mode, transmit mode, and raw payload transfer.
-
----
