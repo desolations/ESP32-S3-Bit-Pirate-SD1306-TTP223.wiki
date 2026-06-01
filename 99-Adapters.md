@@ -237,10 +237,6 @@ Open PulseView:
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e323e2d6-9ce2-4077-b950-4835fcaca356" />
 
-```bash
-pulseview
-```
-
 In PulseView, select a SUMP/Open Bench Logic Sniffer compatible driver and use the serial port exposed by the device, for example `/dev/ttyACM0`.
 
 Capture with `sigrok-cli`:
