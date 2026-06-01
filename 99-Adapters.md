@@ -1,5 +1,7 @@
 # USB Adapters
 
+<img width="800" alt="ezgif-7bf3420f770591ec" src="https://github.com/user-attachments/assets/a5d61b94-9b84-430b-b280-22f788f61999" />
+
 ## What is a USB adapter?
 
 A USB adapter mode temporarily turns the device into a dedicated USB tool instead of the normal interactive CLI.
