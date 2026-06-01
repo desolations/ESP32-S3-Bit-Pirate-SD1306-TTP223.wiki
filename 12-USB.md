@@ -3,7 +3,6 @@
 
 This mode allows you to emulate USB HID devices, expose a USB mass storage interface, or turns the device into a dedicated USB tool.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -24,7 +23,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `reset`                     | Resets the USB interface                                                     |
 | `config`                    | Sets the SPI pins used for the USB storage interface                         |
 
----
 
 ## 📝 Notes
 
@@ -43,13 +41,11 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
   - Use Web UI instead for uninterrupted control.
   - Reboot device if USB gets stuck or disconnected.
 
----
 
 ## 🔌 Adapters
 
 The `adapters` command let you choose an USB adapter and reboot the device into dedicated USB modes such as UART bridge, flashrom, AVRDUDE, SUMP logic analyzer, OpenOCD, IR Toy, or SubGHz CC1101 control. [See the full adapter documentation](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Adapters).
 
----
 
 ## 📌 Example Usage
 
