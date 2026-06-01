@@ -105,7 +105,6 @@ This mode is mainly designed for external SPI NOR flash chips.
 
 Additional notes:
 
-- Use **3.3 V flash chips only**, or add proper level shifting.
 - Connect `WP#` and `HOLD#` high if the chip requires it.
 - Power the chip correctly before starting `flashrom`.
 - In-circuit flashing may fail if the rest of the board drives the SPI bus.
