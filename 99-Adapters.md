@@ -23,6 +23,14 @@ This makes it possible to reuse mature tools such as `flashrom`, `avrdude`, `Ope
 <img width="450" height="237" alt="image" src="https://github.com/user-attachments/assets/59fd9a77-e369-404b-b9e6-7dfdd4b889d9" />
 
 
+- [USB-UART adapter](#usb-uart-adapter)
+- [Flashrom SPI adapter](#flashrom-spi-adapter)
+- [AVRDUDE Bus Pirate SPI adapter](#avrdude-bus-pirate-spi-adapter)
+- [SUMP logic analyzer](#sump-logic-analyzer)
+- [OpenOCD Bus Pirate adapter](#openocd-bus-pirate-adapter)
+- [USB IR Toy / LIRC adapter](#usb-ir-toy--lirc-adapter)
+- [SubGHz Raw CDC CC1101 adapter](#subghz-raw-cdc-cc1101-adapter)
+
 ## USB-UART adapter
 
 ### Description
