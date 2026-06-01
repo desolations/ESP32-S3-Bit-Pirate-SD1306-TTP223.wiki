@@ -1,9 +1,7 @@
 
 # USB Mode
 
-This mode allows you to emulate USB HID devices or expose a USB mass storage interface.
-
-⚠️ USB Warning: Using USB commands while connected over Serial terminal may interrupt the session.
+This mode allows you to emulate USB HID devices, expose a USB mass storage interface, or turns the device into a dedicated USB tool.
 
 ---
 
