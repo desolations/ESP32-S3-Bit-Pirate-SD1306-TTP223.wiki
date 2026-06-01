@@ -18,6 +18,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `server [name]`         | Starts a BLE HID server named `name` (default: *Bus-Pirate-Bluetooth*)      |
 | `keyboard`              | Bridge mode, forwarding all terminal keystrokes as an BLE HID keyboard. Press a esp32 button to stop (requires `server` to be started)|
 | `keyboard <text>`       | Sends a text string over BLE HID keyboard (requires `server` to be started) |
+| `mouse`         | Opens dedicated mouse shell to launch actions                                            |
 | `mouse <x> <y>`         | Sends a relative mouse movement (requires `server` to be started)                                             |
 | `mouse move <x> <y>`    | Alternative form to move the BLE mouse cursor (requires `server` to be started)                            |
 | `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval, requires `server` to be started)                                       |
