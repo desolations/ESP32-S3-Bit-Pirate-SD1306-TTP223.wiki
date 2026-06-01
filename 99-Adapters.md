@@ -163,8 +163,6 @@ It is intended for AVR ISP programming over SPI. The CS pin is used as the AVR R
 
 Additional notes:
 
-- The adapter does **not** supply target power.
-- Power the AVR separately.
 - Use a safe SPI speed first, especially with low-clocked AVR chips.
 
 ### Examples
