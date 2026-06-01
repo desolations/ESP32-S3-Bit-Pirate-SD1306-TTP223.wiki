@@ -47,6 +47,10 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 ---
 
+## Adapters
+
+Reboot the device into dedicated USB modes such as UART bridge, flashrom, AVRDUDE, SUMP logic analyzer, OpenOCD, IR Toy, or SubGHz CC1101 control. [See the full adapter documentation](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Adapters).
+
 ## 📌 Example Usage
 
 ```bash
