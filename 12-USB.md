@@ -20,6 +20,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `sysctrl [action]`             | Emulates hardware controll button press               |
 | `stick`                     | Starts USB Mass Storage mode (via SD card)                                   |
 | `host`                     | Enable USB host mode to connect USB devices to the ESP32 and dump descriptors                                 |
+| `adapters`                     | Turns the device into a dedicated USB tool (see [USB Adapters](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Adapters))                                                     |
 | `reset`                     | Resets the USB interface                                                     |
 | `config`                    | Sets the SPI pins used for the USB storage interface                         |
 
