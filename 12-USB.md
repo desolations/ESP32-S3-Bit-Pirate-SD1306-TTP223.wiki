@@ -14,8 +14,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `keyboard`              | Bridge mode, forwarding all terminal keystrokes as an USB HID keyboard. Press an esp32 button to stop |
 | `keyboard <text>`           | Sends the provided text via USB Keyboard HID                                 |
 | `mouse`            | Enter mouse shell operations                           |
-| `mouse <x> <y>`             | Moves the USB mouse cursor by the given X/Y values                           |
-| `mouse click`               | Sends a left-click mouse event                                               |
+| `mouse [action]`             | Moves or click the USB mouse                           |
 | `mouse jiggle [ms]`   | Randomly move the mouse each interval [ms] until ENTER is pressed (default 1sec interval)                                          |
 | `gamepad [key]`             | Emulates a gamepad button press (e.g., `A`, `B`, `LEFT`, etc.)               |
 | `sysctrl [action]`             | Emulates hardware controll button press               |
