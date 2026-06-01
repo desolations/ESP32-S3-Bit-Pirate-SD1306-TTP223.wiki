@@ -10,6 +10,7 @@ This mode provides access to JTAG-related utilities.
 |-------------|---------------------------------------------------------------|
 | `scan swd`  | Attempts to detect a SWD device by brute-force pin scanning   |
 | `scan jtag` | Performs a JTAGULATOR-style brute-force JTAG pinout scan         |
+| `openocd` | Transforms the device into OpenOCD adapter (See [USB Adapter](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Adapters#openocd-bus-pirate-adapter))         |
 | `config`    | Configure which GPIOs are used for scanning                   |
 
 ---
