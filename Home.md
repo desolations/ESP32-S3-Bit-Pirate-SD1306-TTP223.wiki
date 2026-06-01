@@ -41,6 +41,7 @@
 - [99-Using Python with Bit Pirate](99-Python)
 - [99-LittleFS File System](99-LittleFS)
 - [99-Pirate Assistant](99-Assistant)
+- [99-USB Adapters](99-Adapters)
 - [99-Devices Pinout](99-Pinout)
 
 
