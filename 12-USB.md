@@ -54,13 +54,15 @@ The `adapters` command let you choose an USB adapter and reboot the device into 
 mode usb
 keyboard
 keyboard Hello World
+mouse
 mouse 100 -120
 mouse 10 127
 mouse click
 mouse jiggle
+adapters
 gamepad A
 gamepad left
-stick
+storage
 reset
 ```
 
