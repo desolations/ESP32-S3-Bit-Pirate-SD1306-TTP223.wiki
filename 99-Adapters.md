@@ -491,7 +491,13 @@ When RX reporting is enabled with `X21`, received frames are printed like this:
 RAW:+350,-1050,+350,-350,+350,-1050
 RSSI:-54
 ```
-Transmit a long random TX sequence for testing (replace ttyACM0 if needed):
+One line script to send a long random TX sequence for testing (replace ttyACM0 if needed):
 ```bash
 PORT=/dev/ttyACM0 python3 -c "import os,random,serial,time,sys; n=2000; p=os.environ.get('PORT','/dev/ttyACM0'); t=[str(random.randint(100,5000)*(1 if i%2==0 else -1)) for i in range(n)]; cmd='G'+','.join(t)+'\n'; print(f'PORT={p} CMDlen={len(cmd)} timings={n}'); s=serial.Serial(p,115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); t0=time.time(); s.write(cmd.encode()); exec(\"ok=False\\nwhile time.time()-t0<20 and not ok:\\n    b=s.readline()\\n    line=b.decode(errors='ignore').strip() if b else ''\\n    if line: print('RESP:',line)\\n    ok=('OK:TX:' in line or line.startswith('ERR:'))\\n    if not b: time.sleep(0.05)\"); print('RESULT:',('OK' if ok else 'TIMEOUT'),'elapsed=%.2fs'%(time.time()-t0)); s.close(); sys.exit(0 if ok else 1)"
+```
+
+One line script to wait and receive sequences (replace ttyACM0 if needed):
+
+```
+PORT=/dev/ttyACM0 FREQ=433.92 python3 -c "import os,time,serial; p=os.environ.get('PORT','/dev/ttyACM0'); f=os.environ.get('FREQ','433.92'); s=serial.Serial(p,115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); s.write(f'F{f}\nX21\n'.encode()); print(f'Start listening on {p} @ {f} MHz (Ctrl+C to stop)'); exec('while True:\n b=s.readline()\n if b: print(b.decode(errors=\"ignore\").rstrip())')"
 ```
