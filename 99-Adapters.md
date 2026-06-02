@@ -478,12 +478,12 @@ RSSI:-54
 ```
 ### Examples
 
-One line script to send a long sequence of random timing for testing TX (replace ttyACM0 if needed):
+One line script to send a long sequence of random timing for testing TX (replace ttyACM0 and freq if needed):
 ```bash
 PORT=/dev/ttyACM0 FREQ=433.92 python3 -c "import os,random,serial,time,sys; n=2000; p=os.environ.get('PORT','/dev/ttyACM0'); f=os.environ.get('FREQ','433.92'); t=[str(random.randint(100,5000)*(1 if i%2==0 else -1)) for i in range(n)]; cmd='G'+','.join(t)+'\n'; print(f'PORT={p} FREQ={f} CMDlen={len(cmd)} timings={n}'); s=serial.Serial(p,115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); s.write(f'F{f}\n'.encode()); print('Sending...'); t0=time.time(); s.write(cmd.encode()); exec(\"ok=False\\nwhile time.time()-t0<20 and not ok:\\n    b=s.readline()\\n    line=b.decode(errors='ignore').strip() if b else ''\\n    if line: print('RESP:',line)\\n    ok=('OK:TX:' in line or line.startswith('ERR:'))\\n    if not b: time.sleep(0.05)\"); print('RESULT:',('OK' if ok else 'TIMEOUT'),'elapsed=%.2fs'%(time.time()-t0)); s.close(); sys.exit(0 if ok else 1)"
 ```
 
-One line script to wait and receive timings for testing RX (replace ttyACM0 if needed):
+One line script to wait and receive timings for testing RX (replace ttyACM0 and freq if needed):
 
 ```bash
 PORT=/dev/ttyACM0 FREQ=433.92 python3 -c "import os,time,serial; p=os.environ.get('PORT','/dev/ttyACM0'); f=os.environ.get('FREQ','433.92'); s=serial.Serial(p,115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); s.write(f'F{f}\nX21\n'.encode()); print(f'Start listening on {p} @ {f} MHz (Ctrl+C to stop)'); exec('while True:\n b=s.readline()\n if b: print(b.decode(errors=\"ignore\").rstrip())')"
