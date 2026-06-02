@@ -323,21 +323,6 @@ JTAG target example:
 openocd -f interface/buspirate.cfg -c "buspirate port /dev/ttyACM0; transport select jtag" -f target/stm32f1x.cfg
 ```
 
-Connect with GDB:
-
-```bash
-arm-none-eabi-gdb firmware.elf
-```
-
-Then inside GDB:
-
-```gdb
-target extended-remote localhost:3333
-monitor reset halt
-load
-continue
-```
-
 ---
 
 ## USB IR Toy / LIRC adapter
