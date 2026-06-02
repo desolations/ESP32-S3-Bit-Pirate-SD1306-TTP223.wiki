@@ -31,7 +31,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - `keyboard` starts a bridge mode where all the keys received in the terminal are sent to USB HID, press any esp32 button to return.
 - `keyboard <text>` sends the text provided once.
 - `mouse` move values are capped to -127 to 127.
-- The `stick` command exposes the SD card over USB as a storage drive (may take up to 30 seconds).
+- The `storage` command exposes the SD card over USB as a storage drive (may take up to 30 seconds).
 - `host` requires 5V power on the USB port, for the S3devkit, you must bridge "USB-OTG" pad to use this feature.
 - The `config` command lets you define the SPI pins used for the SD card:
   - CS (Chip Select)
