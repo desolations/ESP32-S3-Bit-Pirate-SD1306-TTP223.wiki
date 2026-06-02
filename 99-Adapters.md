@@ -483,6 +483,6 @@ PORT=/dev/ttyACM0 FREQ=433.92 python3 -c "import os,random,serial,time,sys; n=20
 
 One line script to wait and receive sequences (replace ttyACM0 if needed):
 
-```
+```bash
 PORT=/dev/ttyACM0 FREQ=433.92 python3 -c "import os,time,serial; p=os.environ.get('PORT','/dev/ttyACM0'); f=os.environ.get('FREQ','433.92'); s=serial.Serial(p,115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); s.write(f'F{f}\nX21\n'.encode()); print(f'Start listening on {p} @ {f} MHz (Ctrl+C to stop)'); exec('while True:\n b=s.readline()\n if b: print(b.decode(errors=\"ignore\").rstrip())')"
 ```
