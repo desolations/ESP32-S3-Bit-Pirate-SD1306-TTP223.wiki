@@ -491,3 +491,17 @@ When RX reporting is enabled with `X21`, received frames are printed like this:
 RAW:+350,-1050,+350,-350,+350,-1050
 RSSI:-54
 ```
+
+Run a long random TX sequence for testing:
+```bash
+python3 -c "import random,serial,time,sys; n=4000; t=[str(random.randint(100,5000)*(1 if i%2==0 else -1)) for i in range(n)]; cmd='G'+','.join(t)+'\n'; print(f'CMD len={len(cmd)} chars timings={n}'); s=serial.Serial('/dev/ttyACM0',115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); t0=time.time(); s.write(cmd.encode()); got=[]; ok=False; 
+while time.time()-t0<20:
+    b=s.readline()
+    if b:
+        line=b.decode(errors='ignore').strip(); got.append(line); print('RESP:',line); 
+        if 'OK:TX:' in line or line.startswith('ERR:'): ok=True; break
+    else:
+        time.sleep(0.05)
+print('RESULT:', 'OK' if ok else 'TIMEOUT', 'elapsed=%.2fs'%(time.time()-t0)); s.close(); sys.exit(0 if ok else 1)"
+
+```
