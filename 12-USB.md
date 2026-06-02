@@ -38,9 +38,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
   - CLK (Clock)
   - MISO (Master In Slave Out)
   - MOSI (Master Out Slave In)
-- If you're using USB Serial to interact with the Cardputer, note that **activating USB HID or mass storage may interrupt your session**.
-  - Use Web UI instead for uninterrupted control.
-  - Reboot device if USB gets stuck or disconnected.
 
 
 ## 🔌 Adapters
