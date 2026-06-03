@@ -385,12 +385,6 @@ Record a remote:
 irrecord -H irtoy -d /dev/ttyACM0 remote.conf
 ```
 
-Run LIRC manually for testing:
-
-```bash
-lircd --driver=irtoy --device=/dev/ttyACM0 --nodaemon
-```
-
 ---
 
 ## SubGHz Raw CDC CC1101 adapter
