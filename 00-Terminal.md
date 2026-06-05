@@ -40,7 +40,7 @@ The **M5Stack Cardputer** includes a built-in keyboard and a screen, so:
 
 ![s3-devkit](https://github.com/user-attachments/assets/809a5f81-f376-44ac-89db-601ec4a137c2)
 
-These devices have no built-in screen or keyboard, so initial Wi-Fi setup must be done **via Serial** or **WI-Fi Hotspot.
+These devices have no built-in screen or keyboard, so initial Wi-Fi setup must be done **via Serial** or **WI-Fi Hotspot**.
 
 ### Boot Procedure and LED Feedback
 
