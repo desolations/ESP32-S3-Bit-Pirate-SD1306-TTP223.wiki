@@ -18,11 +18,9 @@ All modes offer the same commands and features, but their setup differs dependin
 
 Since the **M5Stick** has no built-in keyboard, you must:
 
-1. Connect to the device via **Serial** using USB (see [Serial](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Serial)).
+1. Connect to the device via **Serial** or **Wi-Fi HotSpot** (see [Serial](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Serial)).
 2. Select WiFi mode and use the `connect` command to join your Wi-Fi.
 3. Restart the device and select **WiFi Connect** to use the browser-based CLI.
-
-You can also select **WiFi Hotspot** to create a direct Wi-Fi network and access the Web CLI without an existing router or saved credentials.
 
 ## Instant Setup with Cardputer
 
@@ -42,22 +40,7 @@ The **M5Stack Cardputer** includes a built-in keyboard and a screen, so:
 
 ![s3-devkit](https://github.com/user-attachments/assets/809a5f81-f376-44ac-89db-601ec4a137c2)
 
-These devices have no built-in screen or keyboard, so initial Wi-Fi setup must be done **via Serial**.
-
-### First-Time Setup
-
-Before using **WiFi Connect**:
-
-1. Open a terminal (see [Serial](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Serial)).
-2. Type:
-
-   ```text
-   mode wifi
-   connect
-   ```
-
-3. Select the network and password. The credentials are saved to NVS.
-4. Reboot the device.
+These devices have no built-in screen or keyboard, so initial Wi-Fi setup must be done **via Serial** or **WI-Fi Hotspot.
 
 ### Boot Procedure and LED Feedback
 
