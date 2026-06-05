@@ -160,6 +160,7 @@ It is intended for AVR ISP programming over SPI. The CS pin is used as the AVR R
 ### Compatible tools
 
 - `avrdude`
+- `avrdudess`
 
 ### Wiring
 
@@ -176,6 +177,10 @@ Additional notes:
 - Use a safe SPI speed first, especially with low-clocked AVR chips.
 
 ### Examples
+
+<img width="600" alt="avrdudess" src="https://github.com/user-attachments/assets/82fbf2dd-c028-4411-9b1c-1b597d63b8ba" />
+
+
 
 Probe an ATmega328P:
 
