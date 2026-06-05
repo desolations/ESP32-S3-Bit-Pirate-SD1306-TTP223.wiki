@@ -20,12 +20,30 @@ All modes offer the same commands and features, but their setup differs dependin
 <img width="290" alt="image" src=https://github.com/user-attachments/assets/f499afc9-8e34-447b-9d07-fd29ca97c30d>
 
 
+Since the **M5Stick** has no built-in keyboard, you can use one of the following methods.
 
-Since the **M5Stick** has no built-in keyboard, you must:
+### WiFi Connect
 
-1. Connect to the device via **Serial** using USB (see [Serial](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Serial)).  
-2. Select WiFi mode and use the `connect` command to join your Wi-Fi.
-3. Restart the device and select **WiFi Web** mode to use the browser-based CLI.
+1. Connect to the device via **Serial** using USB. See [Serial](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Serial).
+2. Select Wi-Fi mode and use the `connect` command:
+
+   ```text
+   mode wifi
+   connect
+   ```
+
+3. Select your Wi-Fi network and enter its password.
+4. Restart the device and select **WiFi Connect** to use the browser-based CLI.
+
+The Wi-Fi credentials are saved in NVS and reused on the next connection.
+
+### WiFi Hotspot
+
+Select **WiFi Hotspot** during startup to make the device create its own Wi-Fi network.
+
+Connect your phone or computer directly to this network and open the Web CLI address displayed by the device.
+
+WiFi Hotspot does not require saved credentials or an existing Wi-Fi network.
 
 
 ## Instant Setup with Cardputer
@@ -33,12 +51,16 @@ Since the **M5Stick** has no built-in keyboard, you must:
 
 The **M5Stack Cardputer** includes a built-in keyboard and a screen, so:
 
-- Choose **Standalone** mode to use on its own, no connection or serial needed.
-- For the **Standalone** mode, use `arrows up/down` to scroll and `esc` to scroll down line by line.
-- For the **Standalone** mode, use `tab` to retype automatically previous commands.
-- You can **type your Wi-Fi credentials directly** on the device to connect to the Web CLI.
-- You can also use it with the normal serial connection.
+- Choose **Standalone** mode to use it on its own, with no connection or Serial terminal required.
+- Choose **WiFi Connect** to connect to an existing Wi-Fi network.
+- Choose **WiFi Hotspot** to create a direct Wi-Fi network for the Web CLI.
+- Use it with a normal USB Serial connection.
 
+### Standalone Controls
+
+- Use the `up/down arrows` to scroll.
+- Use `esc` to scroll down line by line.
+- Use `tab` to automatically restore previous commands.
 
 ---
 
