@@ -108,7 +108,3 @@ https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
 <img width="1536" alt="illustration10" src="https://github.com/user-attachments/assets/320fe4b5-3dca-48f9-a369-d3a303a5a6b9" />
 
 </details>
-
-## More assets and big resolutions
-
-[See here for more](https://github.com/geo-tp/ESP32-Bus-Pirate/tree/main/images/assets)
