@@ -21,7 +21,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 <details> <summary><strong>Presentations</strong></summary> <br>
 
-<img width="1000" height="2682" alt="iPhone 16 Plus - 4" src="https://github.com/user-attachments/assets/3f3b76ff-e8bf-493b-aed5-bf797bd91c28" />
+<img width="1000" alt="iPhone 16 Plus - 4" src="https://github.com/user-attachments/assets/3f3b76ff-e8bf-493b-aed5-bf797bd91c28" />
 <img width="1000" alt="iPhone 16 Plus - 4(1)" src="https://github.com/user-attachments/assets/8e4febed-a892-4dea-8794-3ba4fe598a3e" />
 <img width="1000" alt="Frame 15(1)" src="https://github.com/user-attachments/assets/fbcf7699-a3d0-4aaf-8b86-53c032e6721f" />
 <img width="1000" alt="Frame 16" src="https://github.com/user-attachments/assets/2250dc89-4ce7-48a9-86ae-ba56e9c1644a" />
