@@ -11,13 +11,13 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="Frame 7(1)" src="https://github.com/user-attachments/assets/b0ee1187-9284-4136-b5b5-784f38d61fac" />
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3eb48666-4854-4557-a598-d535cd954ff4" />
-
+<img width="900" alt="Frame 21(1)" src="https://github.com/user-attachments/assets/0e6734b8-f4e9-4faa-a5d1-d646114eb6ed" />
 <img width="900" alt="logo_mono" src="https://github.com/user-attachments/assets/53dcb9a3-b806-4b99-8789-93bb9a76036d" />
 <img width="900" alt="logo_mono2" src="https://github.com/user-attachments/assets/ec554777-af4d-44d7-9c33-f7f24fbdaa4e" />
 <img width="900" alt="Frame x1(2)" src="https://github.com/user-attachments/assets/a4ad0d61-bd73-4f33-8b4e-5a5e4d93b5e8" />
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a27016e8-ab92-4fca-8e2c-cd4deec3dbea" />
 <img width="900" alt="mediaimg" src="https://github.com/user-attachments/assets/eeb0fb7c-4d98-4331-a48c-a22ec26514ef" />
-<img width="900" alt="Frame 21(1)" src="https://github.com/user-attachments/assets/0e6734b8-f4e9-4faa-a5d1-d646114eb6ed" />
+
 
 
 
