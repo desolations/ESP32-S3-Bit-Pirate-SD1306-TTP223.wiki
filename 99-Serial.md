@@ -20,6 +20,10 @@ If you're using M5Burner, plug in the device while M5Burner is open — the COM 
 - Supports serial (COMx) mode easily.
 - Simple raw text display for command-line interaction.
 
+<img width="900" alt="capturewindowsputty" src="https://github.com/user-attachments/assets/e851710a-8243-4410-b51b-d1228d37eec2" />
+<img width="900" alt="Captureputty2" src="https://github.com/user-attachments/assets/77f447fd-2b84-47f6-ae60-e86c2d8b9a6d" />
+
+
 ### 🔄 Alternatives:
 - [**CoolTerm**](https://freeware.the-meiers.org/) — Visual, easy to configure.
 - [**RealTerm**](https://realterm.sourceforge.net/) — Advanced features, older UI.
