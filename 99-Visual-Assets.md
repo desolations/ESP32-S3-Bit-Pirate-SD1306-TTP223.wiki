@@ -17,7 +17,6 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="Frame x1(2)" src="https://github.com/user-attachments/assets/a4ad0d61-bd73-4f33-8b4e-5a5e4d93b5e8" />
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a27016e8-ab92-4fca-8e2c-cd4deec3dbea" />
 <img width="900" alt="mediaimg" src="https://github.com/user-attachments/assets/eeb0fb7c-4d98-4331-a48c-a22ec26514ef" />
-<img width="900" alt="Frame 22" src="https://github.com/user-attachments/assets/11d41c81-e033-4247-90ba-1945a05741aa" />
 <img width="900" alt="Frame 21(1)" src="https://github.com/user-attachments/assets/0e6734b8-f4e9-4faa-a5d1-d646114eb6ed" />
 
 
