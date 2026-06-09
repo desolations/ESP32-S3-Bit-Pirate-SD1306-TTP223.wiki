@@ -4,31 +4,18 @@
 These visuals can be **freely used in blog posts, documentation, videos, or articles** to help explain and promote the firmware.
 
 <details> <summary><strong>Logos</strong></summary> <br>
+<img width="900" alt="Frame 22" src="https://github.com/user-attachments/assets/ed8330e4-1df3-4d8a-acf4-dd64102cbd12" />
 
-<img width="900" alt="logo_square" src="https://github.com/user-attachments/assets/b12c46df-5427-41ea-9a5d-1f6bc9eaffd3" />
-<img width="900" alt="logo_square_transparent" src="https://github.com/user-attachments/assets/db483327-699b-48d7-ad5d-ff611d8576b9" />
+<img width="900" alt="Frame 11" src="https://github.com/user-attachments/assets/28567fba-8274-46f1-a105-d4d404a64fc1" />
+<img width="900" alt="Frame 13" src="https://github.com/user-attachments/assets/115f5d50-77c8-4152-9a36-4bd6091c4fee" />
+<img width="900" alt="Frame 7(1)" src="https://github.com/user-attachments/assets/b0ee1187-9284-4136-b5b5-784f38d61fac" />
 
-<img width="900" alt="logo_banner" src="https://github.com/user-attachments/assets/44c52664-80d3-4801-9150-3d409acf3539" />
-<img width="900" alt="logo_banner_transparent" src="https://github.com/user-attachments/assets/780ed82f-a5bd-4604-a946-aa6f2093095f" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3eb48666-4854-4557-a598-d535cd954ff4" />
 
-
-<img width="900" alt="logo_protocols_square" src="https://github.com/user-attachments/assets/64cbd65a-58fe-407c-a8fc-3efcb0238ee3" />
-<img width="900" alt="Logo_bus" src="https://github.com/user-attachments/assets/fdaa5007-6075-4467-ba6b-1ebc771d68b1" />
-
-
-<img width="900" alt="logo_protocols_banner_small" src="https://github.com/user-attachments/assets/948e9e35-ee9f-4903-986e-44fecb5f9346" />
-<img width="900" alt="logo_speaks_all_protocols" src="https://github.com/user-attachments/assets/66ca1159-8da8-4057-b9d0-057b4ecf6c0e" />
-<img width="900" alt="speaks all" src="https://github.com/user-attachments/assets/d8475ee7-e0ef-42a3-b584-512221f616c0" />
-
-<img width="900"  alt="logo_speaks_all_protocols_square" src="https://github.com/user-attachments/assets/115f4811-5d06-4347-9233-3d3db1833c86" />
-<img width="1200" alt="logo_speaks_all_protocols_banner" src="https://github.com/user-attachments/assets/3e0dd85e-a603-4e99-99f7-831f788cfbe0" />
-
-<img width="900" alt="logo_square_transparent_gs" src="https://github.com/user-attachments/assets/aee84fec-b08c-44f9-8e97-ce765838f347" />
-
-<img width="900" alt="logo_banner_transparent_gs" src="https://github.com/user-attachments/assets/5f326ae4-767b-4142-9d6c-74d2f2d4658a" />
-<img width="900" alt="logo_speaks_all_protocols_gs" src="https://github.com/user-attachments/assets/c1e90389-d1f9-4bc3-af77-4298cc874274" />
-
-<img width="900" alt="bus_pirate_dock" src="https://github.com/user-attachments/assets/58432f07-8822-4eb6-aa55-3b1a14cd19cf" />
+<img width="900" alt="logo_mono" src="https://github.com/user-attachments/assets/53dcb9a3-b806-4b99-8789-93bb9a76036d" />
+<img width="900" alt="logo_mono2" src="https://github.com/user-attachments/assets/ec554777-af4d-44d7-9c33-f7f24fbdaa4e" />
+<img width="900" alt="Frame x1(2)" src="https://github.com/user-attachments/assets/a4ad0d61-bd73-4f33-8b4e-5a5e4d93b5e8" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a27016e8-ab92-4fca-8e2c-cd4deec3dbea" />
 
 </details>
 
