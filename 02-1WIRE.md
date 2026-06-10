@@ -1,7 +1,6 @@
 # 1WIRE Mode
 
-This mode allows communication with devices using the 1-Wire protocol, such as iButtons, EEPROM or temperature sensors (e.g. DS18B20).  
-It supports basic scanning, reading, writing, and sniffing features.
+This mode allows communication with devices using the 1-Wire protocol, such as iButtons, EEPROM or temperature sensors (e.g. DS18B20).
 
 ---
 
