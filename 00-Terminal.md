@@ -14,7 +14,7 @@ All modes offer the same commands and features, but their setup differs dependin
 
 The Web Serial Terminal provides direct access to the Serial CLI from a compatible browser, without installing PuTTY, minicom, or another terminal application.
 
-[Open the ESP32 Bit Pirate Web Serial Terminal](https://geo-tp.github.io/ESP32-Bit-Pirate/webserial/)
+[Open the ESP32 Bit Pirate Web Serial Terminal](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/)
 
 The terminal communicates directly with the device through USB and behaves like a regular serial terminal, with support for interactive commands, keyboard shortcuts, copy and paste, and ANSI terminal output.
 
