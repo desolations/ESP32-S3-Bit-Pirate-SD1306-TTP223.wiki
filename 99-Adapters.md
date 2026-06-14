@@ -23,7 +23,7 @@ This makes it possible to reuse mature tools such as `flashrom`, `avrdude`, `Ope
 ## Web Serial Tools
 
 
-Some adapter modes can also be used directly from a web browser through the [ESP32 Bit Pirate Web Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/), without installing additional desktop software. It works with ESP32 Bit Pirate and other compatible devices.
+Some adapter modes can also be used directly from a web browser through the [ESP32 Bit Pirate Web Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/), without installing additional desktop software. It works with ESP32 Bit Pirate and any other compatible devices.
 
 <img width="600" alt="Capture d’écran_2026-06-15_00-55-38" src="https://github.com/user-attachments/assets/14d3fd12-1f1e-4dd0-8e98-dcab3ca50b03" />
 
