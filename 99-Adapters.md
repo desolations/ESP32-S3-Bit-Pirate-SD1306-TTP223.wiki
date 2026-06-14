@@ -8,8 +8,6 @@ A USB adapter mode temporarily turns the device into a dedicated USB tool instea
 
 In normal mode, the firmware behaves like a multi-protocol terminal. In adapter mode, it reboots into one specific USB-compatible protocol so that existing desktop tools can use the ESP32 as if it were a real hardware adapter.
 
-The available tools include a Web Serial terminal, SPI flash programmer, AVR programmer, and logic analyzer.
-
 Typical flow:
 
 1. Open the normal firmware CLI.
