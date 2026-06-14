@@ -10,11 +10,11 @@ Whether you're using Windows, macOS, or Linux, several tools are available to op
 The Web Serial Terminal provides direct access to the Serial CLI from a compatible browser, without installing PuTTY, minicom, or another terminal application.
 
 [Open the ESP32 Bit Pirate Web Serial Terminal](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/)
+<img width="600" height="620" alt="Capture d’écran_2026-06-15_00-55-38" src="https://github.com/user-attachments/assets/0bc73570-7443-4da6-a570-29b8b906bb3f" />
+
+
 
 The terminal communicates directly with the device through USB and behaves like a regular serial terminal, with support for interactive commands, keyboard shortcuts, copy and paste, and ANSI terminal output.
-
-The page must be opened in a browser that supports the Web Serial API.
-Your serial data remains local between the browser and the connected device.
 
 If the port does not appear, verify that the board exposes a USB CDC serial interface and that the correct USB connector is being used.
 
