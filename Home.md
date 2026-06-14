@@ -37,6 +37,7 @@
 ## Other Resources
 
 - [99-Connect to Serial](99-Serial)
+- [99-Web Serial Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools)
 - [99-Instructions Syntax](99-Instructions)
 - [99-Using Python with Bit Pirate](99-Python)
 - [99-LittleFS File System](99-LittleFS)
