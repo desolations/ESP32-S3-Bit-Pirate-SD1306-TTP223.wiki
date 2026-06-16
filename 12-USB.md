@@ -44,8 +44,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 The `adapters` command let you choose an USB adapter and reboot the device into dedicated USB modes such as UART bridge, flashrom, AVRDUDE, SUMP logic analyzer, OpenOCD, IR Toy, or SubGHz CC1101 control. [See the full adapter documentation](https://github.com/geo-tp/ESP32-Bit-Pirate/wiki/99-Adapters).
 
-<img width="600" alt="ESP32 Bit Pirate Serial Web Tools" src="https://github.com/user-attachments/assets/1def7bf8-1823-492b-b2f7-210bbe6c566b" />
-
+<img width="600" alt="ESP32 Bit Pirate Web Serial Tools" src="https://github.com/user-attachments/assets/674a84e5-a6e5-48bf-9a02-4f8a641d91e3" />
 
 
 ## 📌 Example Usage
