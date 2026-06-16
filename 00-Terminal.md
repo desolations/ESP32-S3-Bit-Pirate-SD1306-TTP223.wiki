@@ -16,7 +16,8 @@ The Web Serial Terminal provides direct access to the Serial CLI from a compatib
 
 - [Open the ESP32 Bit Pirate Web Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/)
 
-<img width="600" alt="ESP32 Bit Pirate Web tools" src="https://github.com/user-attachments/assets/1ccb419a-1cc8-4581-ba0d-2db2c4077761" />
+<img width="600" alt="ESP32 Bit Pirate Web Serial Tools" src="https://github.com/user-attachments/assets/c946ff16-2073-4285-85d5-00b7b65d5c6f" />
+
 
 
 The terminal communicates directly with the device through USB and behaves like a regular serial terminal, with support for interactive commands, keyboard shortcuts, copy and paste, and ANSI terminal output.
