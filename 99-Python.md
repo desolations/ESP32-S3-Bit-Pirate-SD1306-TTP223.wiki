@@ -1,24 +1,24 @@
 
-# Python Scripts for ESP32 Bus Pirate
+# Python Scripts for ESP32 Bit Pirate
 
-<img width="800" alt="bus_pirate_scripts" src="https://github.com/user-attachments/assets/a967e3bf-ab25-40dd-9a15-fb1beb900cbe" />
-
-
+<img width="800" alt="bit pirate scripts" src="https://github.com/user-attachments/assets/a967e3bf-ab25-40dd-9a15-fb1beb900cbe" />
 
 
-https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts
+
+
+https://github.com/geo-tp/ESP32-Bit-Pirate-Scripts
 
 This repository provides a collection of ready-to-use Python scripts to **interact**, **log**, and **automate hardware actions** using the ESP32 Bus Pirate via serial communication.
 
 ## Create Your Script
 
-On the [ESP32 Bus Pirate Scripts Repo](
-https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts). The `BusPirate` class abstracts serial communication and provides methods like:
+On the [ESP32 Bit Pirate Scripts Repo](
+https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts). The `BitPirate` class abstracts serial communication and provides methods like:
 
 ```python
-from bus_pirate.bus_pirate import BusPirate
+from bus_pirate.bus_pirate import BitPirate
 
-bp = BusPirate.auto_connect()  # Auto-detect the ESP32 Bus Pirate
+bp = BitPirate.auto_connect()  # Auto-detect the ESP32 Bit Pirate
 bp.start()                     # Init connection + clear 
 bp.change_mode("dio")          # Switch to I2C, UART, WiFi, etc.
 bp.send("set 1 LOW")           # Send a command (string)
@@ -28,6 +28,6 @@ lines = bp.receive_all(2)      # Read lines from the device until a given silent
 bp.stop()                      # Close connection
 ```
 
-Additional `Helper` class to parse and manipulate response from the ESP32 Bus Pirate.
+Additional `Helper` class to parse and manipulate response from the ESP32 Bit Pirate.
 
 
