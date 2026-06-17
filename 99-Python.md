@@ -1,6 +1,8 @@
 
 # Python Scripts for ESP32 Bus Pirate
-<img width="800"  alt="bus_pirate_scripts" src="https://github.com/user-attachments/assets/a161c32e-cd8a-4fc5-9088-0200094a0eb1" />
+
+<img width="800" alt="bus_pirate_scripts" src="https://github.com/user-attachments/assets/a967e3bf-ab25-40dd-9a15-fb1beb900cbe" />
+
 
 
 
