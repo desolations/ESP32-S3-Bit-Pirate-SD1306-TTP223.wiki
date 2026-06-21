@@ -133,7 +133,7 @@ m dio     (direct mode access)
 
 ## Web Serial Tools
 
-The [ESP32 Bit Pirate Web Serial Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/) provides direct access to the Serial CLI from a compatible browser, without installing PuTTY, minicom, flashrom, pulseview or another application.
+The [ESP32 Bit Pirate Web Serial Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/) provide direct browser access to embedded hardware utilities, without installing PuTTY, minicom, flashrom, PulseView, or other desktop applications.
 
 <img width="800" alt="web tools demo" src="https://github.com/user-attachments/assets/8b1e145a-6b85-422a-8d67-85d8ac2c9cd2" />
 
