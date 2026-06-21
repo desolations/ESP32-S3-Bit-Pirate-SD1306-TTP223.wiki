@@ -121,7 +121,6 @@ mode      (prompt for mode)
 mode uart (direct mode access)
 m dio     (direct mode access)
 ```
----
 
 ## Example 1 – Some I2C operations
 
@@ -131,15 +130,12 @@ m dio     (direct mode access)
 
 ![466254812-6c6752c8-dc4e-47a8-b10c-7e178987f9b1](https://github.com/user-attachments/assets/e3c2dc1e-886f-41a8-8fd3-e51864dd302c)
 
----
 
-## Bytecode Instructions
+## Web Serial Tools
 
-ESP32 Bus Pirate also supports **instruction-based execution**(similar to bytecode).
-See [Instruction Syntax](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Instructions).
+The [ESP32 Bit Pirate Web Serial Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/) provides direct access to the Serial CLI from a compatible browser, without installing PuTTY, minicom, flashrom, pulseview or another application.
 
-
-![demo17](https://github.com/user-attachments/assets/e89bd841-4366-4cdb-ba7f-279c2281c8de)
+<img width="800" alt="web tools demo" src="https://github.com/user-attachments/assets/8b1e145a-6b85-422a-8d67-85d8ac2c9cd2" />
 
 
 
