@@ -139,8 +139,6 @@ The [ESP32 Bit Pirate Web Serial Tools](https://geo-tp.github.io/ESP32-Bit-Pirat
 
 
 
----
-
 ## Python Scripting
 
 You can control ESP32 Bus Pirate from Python over Serial. See [Python Automation](https://github.com/geo-tp/ESP32-Bus-Pirate/wiki/99-Python)
