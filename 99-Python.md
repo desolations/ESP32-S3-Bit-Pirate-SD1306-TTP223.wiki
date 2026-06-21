@@ -15,16 +15,17 @@ This repository provides a collection of ready-to-use Python scripts to **intera
 `python -m pip install bit-pirate`
 
 ```python
-from bus_pirate.bus_pirate import BitPirate
+from bitpirate import BitPirate
 
-bp = BitPirate.auto_connect()  # Auto-detect the ESP32 Bit Pirate
-bp.start()                     # Init connection + clear 
-bp.change_mode("dio")          # Switch to I2C, UART, WiFi, etc.
-bp.send("set 1 LOW")           # Send a command (string)
-bp.wait()                      # Wait for response (default 300ms)
-lines = bp.receive()           # Read lines from the device
-lines = bp.receive_all(2)      # Read lines from the device until a given silent time
-bp.stop()                      # Close connection
+bp = BitPirate.auto_connect()
+bp.start()
+bp.change_mode("i2c")
+bp.send("scan")
+bp.wait()
+print(bp.receive())
+bp.stop()
+
+
 ```
 
 Additional `Helper`, `bpio2` class to parse, bit bang and manipulate response from the ESP32 Bit Pirate.
