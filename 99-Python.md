@@ -12,8 +12,7 @@ This repository provides a collection of ready-to-use Python scripts to **intera
 
 ## Create Your Script
 
-On the [ESP32 Bit Pirate Scripts Repo](
-https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts). The `BitPirate` class abstracts serial communication and provides methods like:
+`python -m pip install bit-pirate`
 
 ```python
 from bus_pirate.bus_pirate import BitPirate
@@ -28,6 +27,6 @@ lines = bp.receive_all(2)      # Read lines from the device until a given silent
 bp.stop()                      # Close connection
 ```
 
-Additional `Helper` class to parse and manipulate response from the ESP32 Bit Pirate.
+Additional `Helper`, `bpio2` class to parse, bit bang and manipulate response from the ESP32 Bit Pirate.
 
 
