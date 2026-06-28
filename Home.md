@@ -2,7 +2,7 @@
 <img width="772" alt="bit_pirate_wiki" src="https://github.com/user-attachments/assets/5caa5793-9e5c-4682-886d-169bf0a3f3b5" />
 
 ## Introduction
-- [00-Web Flasher](https://geo-tp.github.io/ESP32-Bit-Pirate/webflasher/)
+- [00-Web Site (Flasher, Web Tools, Recipes...)](https://geo-tp.github.io/ESP32-Bit-Pirate/)
 - [00-Terminal Selection](00-Terminal)
 - [00-Quick Start](00-Quick)
 
