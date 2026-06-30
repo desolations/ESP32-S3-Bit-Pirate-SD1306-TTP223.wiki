@@ -10,6 +10,10 @@ https://github.com/geo-tp/ESP32-Bit-Pirate-Scripts
 
 This repository provides a collection of ready-to-use Python scripts to **interact**, **log**, and **automate hardware actions** using the ESP32 Bus Pirate via serial communication.
 
+https://github.com/geo-tp/Bit-Pirate-Python
+
+This repository provides the `bit-pirate` python package used with the scripts.
+
 ## Create Your Script
 
 `python -m pip install bit-pirate`
