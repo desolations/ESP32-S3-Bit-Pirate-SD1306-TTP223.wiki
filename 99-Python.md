@@ -14,6 +14,13 @@ https://github.com/geo-tp/Bit-Pirate-Python
 
 This repository provides the `bit-pirate` python package used with the scripts.
 
+## Use the Web Python Lab
+
+<img width="1000" alt="The ESP32 Bit Pirate Python Lab interface" src="https://github.com/user-attachments/assets/43d6a01d-738a-4be9-a569-5e54cc50e226" />
+
+[Open ESP32 Bit Pirate Python Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/python-lab/)
+
+
 ## Create Your Script
 
 `python -m pip install bit-pirate`
