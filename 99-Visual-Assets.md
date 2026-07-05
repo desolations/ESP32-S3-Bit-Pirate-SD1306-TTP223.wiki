@@ -90,14 +90,12 @@ https://github.com/user-attachments/assets/96bce599-2ce5-41d3-a5e9-c465a2dd845e
 
 <details> <summary><strong>Video (GIF)</strong></summary> <br>
 
-![help](https://github.com/user-attachments/assets/4d553167-99b4-4f1e-a950-698bafc06c7a)
-![littlefs](https://github.com/user-attachments/assets/c31d3979-6c21-490b-a5ea-a2fc3620a95b)
-![infrared](https://github.com/user-attachments/assets/7e5ba2a6-2eff-4d0a-aa89-a6590d193e94)
-![i2c](https://github.com/user-attachments/assets/4fd7e4a3-138a-45ed-99df-576368642d42)
-![dio](https://github.com/user-attachments/assets/ea60b219-96a5-4268-90fc-31cac78219ac)
-![spiflash](https://github.com/user-attachments/assets/2572cd12-d0b3-4236-941f-c33bcb3270d6)
-![rf24](https://github.com/user-attachments/assets/679732f9-1aed-4a0c-a83e-5f376f6c2abd)
-![subghz](https://github.com/user-attachments/assets/445343e3-765c-4356-b382-e728894f0dd7)
+<img width="800" alt="ESP32 Bit Pirate SUBGHZ" src="https://github.com/user-attachments/assets/48661f63-058a-47ac-bab8-096fba533076" />
+<img width="800" alt="ESP32 Bit Pirate Infrared" src="https://github.com/user-attachments/assets/07adca09-6195-47e7-a1c0-4d143282653c" />
+<img width="800" alt="ESP32 Bit Pirate I2C" src="https://github.com/user-attachments/assets/f92cab9b-ddd9-451d-b342-9545b734bdd4" />
+<img width="800" alt="ESP32 Bit Pirate UART" src="https://github.com/user-attachments/assets/2559dec0-cf6a-43cd-bc46-1c9b60431c63" />
+<img width="800"alt="ESP32 Bit Pirate Wizard" src="https://github.com/user-attachments/assets/a5effa74-d1f6-4098-ae80-bd7e9ed7b6e7" />
+
 
 </details>
 
