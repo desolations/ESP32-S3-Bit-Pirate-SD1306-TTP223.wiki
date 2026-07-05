@@ -57,11 +57,14 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 <details> <summary><strong>Captures</strong></summary> <br>
 
-<img width="1000" alt="capture_web_cli" src="https://github.com/user-attachments/assets/005f0014-c737-4aae-8c61-3d24cf2e3587" />
-<img width="895" alt="capture_serial_cli" src="https://github.com/user-attachments/assets/efca273a-5859-46b6-895e-d8cdb0d53849" />
-<img width="610" alt="capture_mobile1" src="https://github.com/user-attachments/assets/685a6dd3-5f38-492a-8bcb-9fd464ea2429" />
-<img width="610"  alt="bus_pirate_mobile" src="https://github.com/user-attachments/assets/c538c516-840a-4d26-9d8d-c40d3a517f15" />
-<img width="610"" alt="image" src="https://github.com/user-attachments/assets/831b7bbd-6e12-4cf9-a0c1-2191a53d2556" />
+<img width="800" alt="ESP32 Bit Pirate supported mode" src="https://github.com/user-attachments/assets/804b5b74-2a1a-4ec7-85bc-5ea0899ad0a9" />
+<img width="800" alt="ESP32 Bit Pirate I2C operations" src="https://github.com/user-attachments/assets/fdfccd0b-5d3b-4a60-91f8-2463ff1afeb4" />
+
+<img width="800" alt="ESP32 Bit Piratre Subghz operations" src="https://github.com/user-attachments/assets/de994985-18ac-4afc-885e-8e3973742d39" />
+
+
+<img width="800" alt="Wizard running on ESP32 Bit Pirate" src="https://github.com/user-attachments/assets/94a4f116-ffa8-4193-a435-55d36af2a302" />
+
 </details>
 
 <details> <summary><strong>Video (MP4)</strong></summary> <br>
