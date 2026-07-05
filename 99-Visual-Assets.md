@@ -66,19 +66,22 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 <details> <summary><strong>Video (MP4)</strong></summary> <br>
 
-https://github.com/user-attachments/assets/77d26e21-7426-460d-b234-6cc1618edd29
+https://github.com/user-attachments/assets/15383c8a-996f-44ad-8736-0ab243756c61
 
-https://github.com/user-attachments/assets/c409cd13-c84e-4e86-a601-90b789085724
 
-https://github.com/user-attachments/assets/ee3947df-29b4-4c38-bc78-2bde0b78bfd5
+https://github.com/user-attachments/assets/7971bbef-0f87-4f81-8139-9fca792420ce
 
-https://github.com/user-attachments/assets/3e7e1f4e-6a79-41fd-9d05-160d59ecce50
 
-https://github.com/user-attachments/assets/77e80d57-dc11-4e25-ba04-c982a4f40aba
+https://github.com/user-attachments/assets/9ff32e7a-ab7e-4350-895e-780beb66b928
 
-https://github.com/user-attachments/assets/7292cdf9-e372-45ab-b4f7-605f96c473ef
 
-https://github.com/user-attachments/assets/81036808-4fa9-4223-8d69-4433c090a631
+https://github.com/user-attachments/assets/4b691614-83cb-4936-be29-8ef37328c0ca
+
+
+https://github.com/user-attachments/assets/1001d9d2-f554-453b-97d7-2ebdb5371338
+
+
+
 
 </details>
 
