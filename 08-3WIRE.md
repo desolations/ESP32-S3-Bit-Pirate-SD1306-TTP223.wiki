@@ -2,7 +2,7 @@
 
 This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76/86 series. It supports both 8-bit and 16-bit memory organization depending on the ORG pin.
 
----
+
 
 ## 🧩 Commands
 
@@ -11,7 +11,12 @@ This mode allows interaction with 3-wire EEPROM chips such as the 93C46/56/66/76
 | `eeprom`              | Launch an interactive EEPROM shell with 3WIRE EEPROM operations              |
 | `config`                    | Configure 3-wire pin mapping                    |
 
----
+## 🧪 Recipes
+
+- [Dump a 93Cxx Microwire EEPROM](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/dump-microwire-93c-eeprom/)
+- [Write bytes to a 93Cxx EEPROM](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/write-93cxx-eeprom-bytes/)
+- [Erase a lab 93Cxx EEPROM](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/erase-lab-93cxx-eeprom/)
+
 
 ## ⚙️ EEPROM Shell
 
