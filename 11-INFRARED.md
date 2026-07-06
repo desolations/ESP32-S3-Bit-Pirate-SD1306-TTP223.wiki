@@ -4,7 +4,7 @@
 This mode allows communication using infrared signals to send and receive remote control commands.  
 It supports sending specific codes, learning signals from remotes, broadcasting Device-B-Gone codes, wide protocol selection, and universal remote builtin.
 
----
+
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
@@ -21,7 +21,13 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `jam`                           | Transmits infrared bursts to evaluate how well an infrared receiver handles noise        |
 | `config`                        | Configure IR TX and RX pins                                                 |
 
----
+## 🧪 Recipes
+
+- [Capture an infrared remote signal](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/capture-infrared-remote/)
+- [Load and send a Flipper IR file](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/load-flipper-ir-file/)
+- [Record an infrared remote to a .ir file](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/record-infrared-remote-file/)
+- [Use the infrared universal remote shell](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-infrared-universal-remote-shell/)
+- [Use the USB IR Toy LIRC adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-usb-ir-toy-lirc-adapter/)
 
 
 ## 📂 Load (`.ir` files)
