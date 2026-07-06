@@ -25,7 +25,11 @@ You can still use global commands like:
 | `help`          | Display available commands         |
 | `P`, `p`        | Pull-up management (has no effect in HiZ mode) |
 
----
+
+## 🧪 Recipes
+
+- [Check logic levels before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-logic-levels-before-wiring/)
+- [Choose the right GPIO pinout before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/choose-gpio-pinout-before-wiring/)
 
 ## 📝 Notes
 
@@ -34,7 +38,6 @@ You can still use global commands like:
 > On the ESP32, there is **no true "disconnected" state** — instead, we configure all GPIOS as inputs with no pull-up or pull-down resistors.
 
 
----
 
 ## 📌 Example Usage
 
@@ -57,8 +60,5 @@ p
 
 ![system](https://github.com/user-attachments/assets/7a036f24-90f1-4d0c-a964-d8482c6f1555)
 
-## Recipes
 
-- [Check logic levels before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-logic-levels-before-wiring/)
-- [Choose the right GPIO pinout before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/choose-gpio-pinout-before-wiring/)
 
