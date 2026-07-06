@@ -44,7 +44,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - If unsure about your LED model, use `scan` or try `setprotocol`.
 
 
----
 
 ## 📌 Example Usage
 
