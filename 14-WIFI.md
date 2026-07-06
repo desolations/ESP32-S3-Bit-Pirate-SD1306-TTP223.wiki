@@ -7,7 +7,6 @@ The credentials will be **saved automatically** to enable future use of the Web 
 
 ⚠️ Wi-Fi Warning: Avoid using Wi-Fi commands (like disconnect, sniff, or reset) while connected via Web CLI, it will break the connection.
 
----
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
@@ -43,7 +42,19 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `reset`                     | Resets the Wi-Fi interface                                                  |
 
 
----
+## 🧪 Recipes
+
+- [Scan Wi-Fi and find local devices](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/scan-wifi-find-local-devices/)
+- [Check an HTTP endpoint](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-http-endpoint/)
+- [Open a Modbus TCP session](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-modbus-tcp-session/)
+- [Test a raw TCP service with nc or telnet](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/test-raw-tcp-nc-telnet/)
+- [Check open ports with nmap mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-open-ports-nmap/)
+- [Start the Web CLI through Wi-Fi hotspot](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/start-web-cli-hotspot/)
+- [Run a passive Wi-Fi sniffer session](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/run-passive-wifi-sniffer-session/)
+- [Look up a MAC address vendor](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/lookup-mac-address-vendor/)
+- [Look up IP address details](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/lookup-ip-address-details/)
+- [Start a Wi-Fi access point](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/start-wifi-access-point-mode/)
+- [Analyze a URL with HTTP APIs](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/analyze-url-with-http-apis/)
 
 ## 📝 Notes
 
