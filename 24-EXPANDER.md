@@ -1,5 +1,6 @@
 # EXPANDER
-<img width="800" alt="logo" src="https://github.com/user-attachments/assets/53a75d70-eaf4-4fa5-a544-3daa050f01b5" />
+
+<img width="700" alt="bus_pirate_exp" src="https://github.com/user-attachments/assets/64744956-b26c-4fff-9558-d43510119c64" />
 
 https://github.com/geo-tp/ESP32-Bus-Expander
 
