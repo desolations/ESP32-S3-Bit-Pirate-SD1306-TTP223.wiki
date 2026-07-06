@@ -75,7 +75,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - See https://github.com/geo-tp/ESP32-Bus-Pirate-Scripts to log WiFi data in a file.
 - ⚠️ *Running Wi-Fi commands while using Web CLI may disconnect your session. Prefer USB serial in that case.*
 
----
 
 ## 📌 Example Usage
 
