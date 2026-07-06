@@ -28,8 +28,21 @@ You can still use global commands like:
 
 ## 🧪 Recipes
 
-- [Check logic levels before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-logic-levels-before-wiring/)
-- [Choose the right GPIO pinout before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/choose-gpio-pinout-before-wiring/)
+- [Open a Web Serial terminal](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-web-serial-terminal/)
+- [Make the first serial connection](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/first-serial-connection-firmware/)
+- [Select a protocol mode quickly](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/select-protocol-mode-cli/)
+- [Use help and man before a workflow](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-help-and-man-firmware/)
+- [Open the system status shell](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-system-status-shell/)
+- [Use Bus Pirate-style bytecode instructions](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-bytecode-instructions/)
+- [Choose the right GPIO pinout](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/choose-gpio-pinout-before-wiring/)
+- [Save pin profiles and aliases](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/save-pin-profiles-and-aliases/)
+- [Create command aliases for common tasks](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/create-command-alias-shortcuts/)
+- [Repeat commands for quick testing](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/repeat-commands-for-testing/)
+- [Chain commands with delays](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/chain-commands-with-delays-cli/)
+- [Enable smart pull-ups per mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/enable-smart-pullups-per-mode/)
+- [Manage LittleFS files from the Web UI](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/manage-littlefs-files-webui/)
+- [Open Python Scripting Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-python-scripting-lab/)
+- [Use Python automation over serial](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-python-automation-over-serial/)
 
 ## 📝 Notes
 
