@@ -2,7 +2,6 @@
 
 This is the **default mode** when the firmware starts, it disables all lines.
 
----
 
 ## 🧩 Commands
 
