@@ -43,8 +43,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - On **M5Stick (ESP32)** the Ethernet stack is **disabled** to avoid IRAM overflow.
 
 
----
-
 ## ⚙️ `config`
 
 Configure the SPI bus pins/params and the MAC used by the Ethernet interface.
