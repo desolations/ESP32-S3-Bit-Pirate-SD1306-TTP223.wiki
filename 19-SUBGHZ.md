@@ -23,7 +23,16 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `setfrequency` | Set the operating **frequency** (choose a band list or enter a **Custom** MHz value) |
 | `config`       | Interactive setup of **SPI pins** and **GDO0**, then initializes CC1101 |
 
----
+
+## 🧪 Recipes
+
+- [Wire a CC1101 Sub-GHz module](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/wire-cc1101-subghz-module/)
+- [Find active Sub-GHz frequencies](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/scan-subghz-frequency-cc1101/)
+- [Receive and analyze a Sub-GHz frame](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/receive-subghz-frame/)
+- [Sweep SubGHz frequency activity](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/sweep-subghz-frequency-activity/)
+- [Record a SubGHz signal to LittleFS](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/record-subghz-signal-littlefs/)
+- [Load a Flipper SubGHz .sub file](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/load-subghz-flipper-sub-file/)
+- [Use the SubGHz Raw CDC adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-subghz-raw-cdc-adapter/)
 
 ## ⚠️ Important Warning (Jamming / Transmission)
 
@@ -31,7 +40,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - **Jamming** can interfere with legitimate devices (alarms, remotes, sensors). Use **only in controlled lab environments** and ensure compliance with local laws.  
 - Keep output power and duty cycle minimal when testing. You are responsible for how you use these features.
 
----
 
 
 ## ⚙️ `config`
@@ -44,7 +52,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - **CC1101 Pinout**
 ### ![e9lninwf098d1](https://github.com/user-attachments/assets/67be792e-1611-4f78-85d0-c82503045292)
 
----
 
 ## 📂 Load (`.sub` files)
 
@@ -66,7 +73,6 @@ The `load` command can play back Sub-GHz files from the [**Flipper Sub-GHz DB**]
    Auto-configure the CC1101 from the file’s metadata (frequency, preset, protocol).  
    If multiple frames are present, you can iterate and replay as needed.
 
----
 
 ## 📝 Notes
 
@@ -100,7 +106,6 @@ load                 # Load .sub files from LittleFS
 ear               # RSSI variation to audio tone
 ```
 
----
 
 ## ▶️ Demo
 ![subghz](https://github.com/user-attachments/assets/bd448839-4c3a-4fa1-bd67-5fb769d27513)
