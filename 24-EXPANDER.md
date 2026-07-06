@@ -12,7 +12,7 @@ The expander acts as a **radio coprocessor**, extending the capabilities of the 
 - [Bridge the ESP32-C5 Expander](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-esp32-c5-expander/)
 
 
----
+
 
 ## ⚡ Flash it
 
