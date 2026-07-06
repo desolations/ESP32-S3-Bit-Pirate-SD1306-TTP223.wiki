@@ -2,7 +2,6 @@
 
 RFID mode targets **13.56 MHz NFC/RFID** tags using the **PN532** reader (I²C). It supports common tag families such as **MIFARE Classic (1K/4K/Mini)**, **NTAG/Ultralight**, and basic **FeliCa** operations.
 
----
 
 ## 🧩 Commands
 
@@ -14,7 +13,13 @@ RFID mode targets **13.56 MHz NFC/RFID** tags using the **PN532** reader (I²C
 | `erase`  | Wipes user data on the tag (Classic or NTAG/Ultralight) once the tag is detected |
 | `config` | Interactive setup of **I²C pins (SDA/SCL)** and PN532 initialization |
 
----
+## 🧪 Recipes
+
+- [Wire a PN532 RFID reader in I2C mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/wire-pn532-rfid-reader-i2c/)
+- [Read a PN532 RFID tag UID](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-rfid-tag-pn532/)
+- [Write a test page to an NFC tag](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/write-rfid-ntag-page-pn532/)
+- [Erase a lab NFC/RFID tag](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/erase-rfid-test-tag-pn532/)
+- [Clone a MIFARE UID to a magic card](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/clone-mifare-uid-magic-card/)
 
 ## 📝 Notes
 
@@ -27,7 +32,6 @@ RFID mode targets **13.56 MHz NFC/RFID** tags using the **PN532** reader (I²C
 - **Erase** on Classic performs per‑block authentication. If keys are not default, you’ll get **authentication failed** and the erase will stop.
 - Original code from Rennan Cockles (https://github.com/rennancockles), adapted for the ESP32 Bus Pirate.
 
----
 
 ## ⚙️ `config`
 
@@ -39,7 +43,6 @@ RFID mode targets **13.56 MHz NFC/RFID** tags using the **PN532** reader (I²C
 - The PN532 must be in I2C MODE.
 <img width="500" height="358" alt="i2c-mode" src="https://github.com/user-attachments/assets/926b9483-760e-425d-9b4a-28c39bdaeca6" />
 
----
 
 ## 📌 Example Usage
 
@@ -51,7 +54,6 @@ clone              # Read source → write UID to target (magic Classic only)
 erase              # Erase user data (auth required on Classic)
 ```
 
----
 
 ## ▶️ Demo
 ![rfid](https://github.com/user-attachments/assets/b91e17d4-7cf4-42d2-9c93-d062dabf8be6)
