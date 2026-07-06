@@ -102,5 +102,7 @@ http analyze https//exmpl.com    # HTTPS analyze on url
 
 
 ## 🔧 Hardware
+- [W5500 Ethernet module](https://geo-tp.github.io/ESP32-Bit-Pirate/modules/w5500/) — wired TCP, HTTP, nmap and Modbus target.
+
 ![w5500-ethernet-netzwerk-internet-modul-192960](https://github.com/user-attachments/assets/48cec3b8-b936-4770-b871-51feb6d98cb5)
 
