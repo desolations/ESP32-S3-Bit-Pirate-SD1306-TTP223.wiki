@@ -48,7 +48,6 @@ The **`sdcard`** command provides an interactive environment to explore, manage,
 - Tested with cards from **128 MB** up to **32 GB**.
 - Large file operations may take several seconds depending on SPI speed.
 
----
 
 ## ⚙️ SPI EEPROM Shell
 The **`eeprom`** command provides an interactive environment to explore, manage, and erase SPI eeprom chips.
@@ -88,7 +87,6 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 - Standard SPI `eeprom` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
----
 
 ## ⚙️ SPI Flash Shell
 
@@ -115,7 +113,6 @@ Common series include **W25Qxx**, **MX25Lxx**, **GD25Qxx**, **IS25LPxx**, and si
 - Standard SPI `flash` pinout:
 <img width="224" height="119" alt="image" src="https://github.com/user-attachments/assets/892e8eaf-a034-4e4b-bdbf-80a44f3f1463" />
 
----
 
 ## 📝 Notes
 
@@ -124,7 +121,6 @@ Common series include **W25Qxx**, **MX25Lxx**, **GD25Qxx**, **IS25LPxx**, and si
 
 
 
----
 
 ## 📌 Example Usage
 
