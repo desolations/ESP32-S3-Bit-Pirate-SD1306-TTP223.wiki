@@ -84,7 +84,6 @@ The `load` command can play back Sub-GHz files from the [**Flipper Sub-GHz DB**]
 - `ear` uses the I2S pins for audio output, which are configured by default if a speaker is present on the device.
 - For better reliability, prefer **USB Serial** logging over Wi‑Fi (lower latency).
 
----
 
 ## 📌 Example Usage
 
