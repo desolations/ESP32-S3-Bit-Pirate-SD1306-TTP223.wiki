@@ -65,6 +65,7 @@ The adapter TX pin is an ESP32 output and must be connected to the target RX pin
 - `pyserial`
 - `esptool.py` in some cases, if the target is already in bootloader mode or reset/boot is handled externally
 - Any program able to open a serial port
+- [Web Serial Terminal](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/web-serial-terminal/)
 
 ### Wiring
 
@@ -111,6 +112,7 @@ This mode is mainly designed for external SPI NOR flash chips.
 
 - `flashrom`
 - Scripts that can speak the `serprog` protocol
+- [Web SPI Flash Programmer](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/spi-flash-programmer/)
 
 ### Wiring
 
@@ -170,6 +172,7 @@ It is intended for AVR ISP programming over SPI. The CS pin is used as the AVR R
 
 - `avrdude`
 - `avrdudess`
+- [Web AVR Programmer](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/avr-programmer/)
 
 ### Wiring
 
