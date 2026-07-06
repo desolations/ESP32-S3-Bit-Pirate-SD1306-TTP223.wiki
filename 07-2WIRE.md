@@ -55,7 +55,7 @@ The **`smartcard`** command provides an interactive environment to explore, mana
 
 ![Smart-Card-Pin-out-3](https://github.com/user-attachments/assets/4d87a135-2fb2-4d9a-9c31-18aba80b8dc2)
 
----
+
 
 ## 📌 Example Usage
 
