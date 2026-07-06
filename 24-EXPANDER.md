@@ -9,6 +9,8 @@ The **EXPANDER mode** allows the Bit Pirate to communicate with an external **ES
 
 The expander acts as a **radio coprocessor**, extending the capabilities of the main Bus Pirate firmware, notably by **adding 5 GHz Wi-Fi support**.
 
+- [Bridge the ESP32-C5 Expander](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-esp32-c5-expander/)
+
 
 ---
 
