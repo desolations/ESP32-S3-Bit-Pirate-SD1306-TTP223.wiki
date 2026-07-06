@@ -54,7 +54,7 @@ status          # Check controller status and errors
 ```
 
 ## 🔧 Hardware
-
+- [MCP2515 CAN module](https://geo-tp.github.io/ESP32-Bit-Pirate/modules/mcp2515/) — CAN sniff/send target.
 
 ![71t8urCvZWL _UF1000,1000_QL80_](https://github.com/user-attachments/assets/91fdcd07-5331-4cfb-abe8-7923dd10cde4)
 
