@@ -2,7 +2,6 @@
 
 This mode is designed for interacting with smartcards and synchronous serial devices over a simple 2-wire interface, typically used in memory cards.
 
----
 
 ## 🧩 Commands
 
@@ -13,7 +12,12 @@ This mode is designed for interacting with smartcards and synchronous serial dev
 | `smartcard`      | Open an interactive shell for smartcard (SLE44XX) operations |
 | `[0xAB r:4]`           | Raw instruction syntax for 2WIRE bit patterns [NYI]      |
 
----
+
+## 🧪 Recipes
+
+- [Read an SLE4442 smartcard](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-sle4442-smartcard/)
+- [Probe an SLE4442 smartcard ATR](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/probe-sle4442-smartcard-atr/)
+- [Check SLE4442 security status](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-sle4442-security-status/)
 
 ## 💳 Smartcard SLE44XX Shell
 
