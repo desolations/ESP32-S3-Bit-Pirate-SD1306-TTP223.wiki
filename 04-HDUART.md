@@ -31,7 +31,6 @@ This mode enables **half-duplex UART** communication, where TX and RX share a si
 - HDUART instructions (`[0x... D:N r:N]`) give full control over transmitted bytes, delays, and response length.
 - Since TX and RX share the same line, timing and collisions must be managed carefully.
 
----
 
 ## 📌 Example Usage
 
