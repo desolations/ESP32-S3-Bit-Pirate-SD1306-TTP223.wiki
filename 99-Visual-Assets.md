@@ -70,6 +70,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 <img width="800" alt="The ESP32 Bit Pirate Scripting Lab" src="https://github.com/user-attachments/assets/ea227a71-02b9-454d-94a3-7b6cef817edb" />
 
+<img width="800" alt="The Web SPI Flash Programmer" src="https://github.com/user-attachments/assets/9a4e8729-47fb-434e-a15c-60dab71f66a7" />
+
+
 </details>
 
 <details> <summary><strong>Video (MP4)</strong></summary> <br>
@@ -89,6 +92,9 @@ https://github.com/user-attachments/assets/7a91992c-a178-42d5-9190-0e34c8640e72
 
 
 https://github.com/user-attachments/assets/96bce599-2ce5-41d3-a5e9-c465a2dd845e
+
+
+https://github.com/user-attachments/assets/ab055961-8aa8-4d50-ba58-4e63e5a58af8
 
 
 
