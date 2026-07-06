@@ -87,6 +87,14 @@ eeprom    # open interactive shell
 ## ▶️ Demo
 ![demo5](https://github.com/user-attachments/assets/a211d7ce-524f-4cdf-b8ff-50592703cc58)
 
+## Recipes
+
+- [Read an iButton ID](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-ibutton-id/)
+- [Read a DS18B20 temperature sensor](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-ds18b20-temperature/)
+- [Dump a 1-Wire EEPROM](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/dump-one-wire-eeprom/)
+- [Sniff 1-Wire bus timing](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/sniff-one-wire-bus-timing/)
+- [Copy an RW1990 iButton](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/copy-rw1990-ibutton-shell/)
+- [Write a 1-Wire scratchpad test pattern](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/write-one-wire-scratchpad-pattern/)
 
 
 ## 🔧 Hardware
