@@ -3,7 +3,7 @@
 This mode allows interaction with devices using the Serial Peripheral Interface (SPI) protocol.  
 It supports sniffing, sd operations, and accessing SPI flash and eeprom chips.
 
----
+
 
 ## 🧩 Commands
 
@@ -17,7 +17,15 @@ It supports sniffing, sd operations, and accessing SPI flash and eeprom chips.
 | `config`              | Configure SPI pins and settings     |
 | `[0x9F r:3]`           | Send raw SPI instructions (e.g., JEDEC ID)  |
 
----
+## 🧪 Recipes
+
+- [Dump a SPI flash chip from your browser](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/dump-spi-flash-browser/)
+- [Open the SPI SD card shell](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-spi-sd-card-shell/)
+- [Analyze a SPI flash from the CLI](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/analyze-spi-flash-cli/)
+- [Read a SPI flash JEDEC ID](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-spi-flash-jedec-id/)
+- [Dump a SPI EEPROM 25X chip](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/dump-spi-eeprom-25x/)
+- [Program an AVR with AVRDUDE](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/program-avr-with-avrdude/)
+- [Write a SPI flash image with Flashrom](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/write-spi-flash-with-flashrom/)
 
 ## 💾 SD Card Shell
 
