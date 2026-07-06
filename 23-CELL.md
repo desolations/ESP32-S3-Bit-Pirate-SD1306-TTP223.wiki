@@ -3,7 +3,6 @@
 The **CELL mode** interfaces with a **cellular modem module** to interact with GSM/LTE networks.  
 It allows you to query modem status, dump the SIM card informations, send SMS messages, place calls, and execute USSD commands.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -23,7 +22,15 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `setmode`      | Change modem operating mode |
 | `config`       | Configure modem settings and communication parameters |
 
----
+## 🧪 Recipes
+
+- [Check cellular modem status](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-cellular-modem-status/)
+- [Dump SIM card information from a cellular modem](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/dump-sim-card-info-cellular-modem/)
+- [Check GSM/LTE network registration](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-cellular-network-registration/)
+- [Send a USSD request from a modem](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-ussd-cellular-modem/)
+- [List SIM phonebook contacts](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/list-sim-phonebook-contacts/)
+- [Send an SMS from a cellular modem](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-sms-from-cellular-modem/)
+- [Use the UART AT command helper](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-uart-at-shell-modem/)
 
 ## 📝 Notes
 - All SIMCom 2G, 3G, and 4G modem modules supporting the standard AT interface should be compatible.
@@ -36,8 +43,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 <img width="267" alt="image" src="https://github.com/user-attachments/assets/f4158da9-6091-4522-ad60-91add3eb600b" />
 
 
-
----
 
 ## 🔧 Hardware
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e778138b-b882-4857-aefc-ccf893e99be1" />
