@@ -4,7 +4,6 @@ This mode allows full manual control of any GPIO pin on the ESP32.
 Use it to read, write, sniff, or generate PWM signals on individual pins.  
 It’s useful for testing, probing and debugging.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -25,7 +24,17 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `jam <gpio> [min_us] [max_us]`       | Randomly switch gpio state with randomized us delay                 |
 | `reset <gpio>`                 | Reset the gpio: detach PWM, set to INPUT with no pull-up               |
 
----
+## 🧪 Recipes
+
+- [Measure a GPIO signal frequency](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/measure-gpio-frequency/)
+- [Generate PWM or move a servo](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/generate-pwm-servo-signal/)
+- [Pulse a GPIO in microseconds](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/pulse-gpio-microseconds/)
+- [Sniff GPIO edges from the CLI](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/sniff-gpio-edges-cli/)
+- [Detect an unknown GPIO signal with wizard](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/detect-unknown-pin-with-wizard/)
+- [View GPIO logic on the device screen](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/view-logic-on-device-screen/)
+- [View analog GPIO values on screen](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/view-analog-gpio-on-screen/)
+- [Listen to GPIO activity as audio](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/listen-gpio-activity-as-audio/)
+- [Check logic levels before wiring](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-logic-levels-before-wiring/)
 
 ## 📝 Notes
 
@@ -36,7 +45,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - `reset` also detaches any PWM channel previously attached.
 - `measure` can take the duration in ms as a paramaters (max 5000ms).
 
----
 
 ## 📌 Example Usage
 
