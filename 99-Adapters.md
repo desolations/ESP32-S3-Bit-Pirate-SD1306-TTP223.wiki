@@ -241,7 +241,7 @@ The selected GPIOs are mapped to logic analyzer channels `D0` to `D7`. The sampl
 - PulseView
 - `sigrok-cli`
 - Tools compatible with SUMP or Open Bench Logic Sniffer devices
-
+- [Web Logic Analyzer](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/logic-analyzer/)
 
 
 ### Wiring
