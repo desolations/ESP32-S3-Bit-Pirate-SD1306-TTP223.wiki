@@ -4,7 +4,6 @@
 These commands are available to manage operations on the CAN bus.  
 They allow you to configure and interact with the CAN bus via the MCP2515 module.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -17,7 +16,13 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `status`             | Show MCP2515 controller status and error flags    |
 | `config`             | Configure CAN speed (kbps), pins, and settings    |
 
----
+## 🧪 Recipes
+
+- [Wire an MCP2515 CAN module](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/wire-mcp2515-can-module/)
+- [Sniff CAN frames with MCP2515](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/sniff-can-frames-mcp2515/)
+- [Send a CAN frame with MCP2515](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-can-frame-mcp2515/)
+- [Receive a specific CAN frame ID](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/receive-specific-can-frame-id/)
+- [Check MCP2515 CAN status](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-mcp2515-can-status/)
 
 ## 📝 Notes
 
