@@ -112,7 +112,7 @@ ear               # RSSI variation to audio tone
 
 
 ## 🔧 Hardware
-
+- [CC1101 Sub-GHz module](https://geo-tp.github.io/ESP32-Bit-Pirate/modules/cc1101/) — Sub-GHz scan, receive and raw CDC target.
 
 ![61nc3Go5p6L](https://github.com/user-attachments/assets/9d04a417-a9dc-4ee9-96f0-2cb60d0806f7)
 
