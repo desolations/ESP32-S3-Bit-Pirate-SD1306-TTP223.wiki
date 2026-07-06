@@ -38,7 +38,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 
 
----
 
 ## 📌 Example Usage
 
