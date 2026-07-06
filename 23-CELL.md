@@ -45,5 +45,8 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 
 
 ## 🔧 Hardware
+
+- [SIMCom cellular AT modem](https://geo-tp.github.io/ESP32-Bit-Pirate/modules/cellular-at-modem/) — UART AT, SIM, SMS, USSD and modem target.
+
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e778138b-b882-4857-aefc-ccf893e99be1" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/8ce14655-79ba-4a07-a471-81fdefe65707" />
