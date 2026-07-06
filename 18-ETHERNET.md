@@ -2,7 +2,6 @@
 
 Commands to configure and use the **Ethernet (W5500)** interface on ESP32.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -25,7 +24,14 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `reset`                   | Hardware reset of the Ethernet module                             |
 | `config`                  | Configure SPI pins, IRQ, SPI speed, and MAC address               |
 
----
+## 🧪 Recipes
+
+- [Wire a W5500 Ethernet module](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/wire-w5500-ethernet-module/)
+- [Connect a W5500 Ethernet module](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/connect-w5500-ethernet/)
+- [Check an HTTP endpoint](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-http-endpoint/)
+- [Open a Modbus TCP session](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-modbus-tcp-session/)
+- [Test a raw TCP service with nc or telnet](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/test-raw-tcp-nc-telnet/)
+- [Check open ports with nmap mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/check-open-ports-nmap/)
 
 ## 📝 Notes
 
