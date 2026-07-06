@@ -3,7 +3,7 @@
 UART mode allows communication over a standard serial interface using TX/RX pins.  
 This mode is useful for probing unknown serial devices, sending and receiving data, or bridging traffic.
 
----
+
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -27,7 +27,18 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `config`              | Interactive configuration: RX/TX pins, baud rate, data bits, parity, etc.   |
 | `['Hello' r:64] ...`  | Sends custom instruction sequences using bytecode-like syntax               |
 
----
+## 🧪 Recipes
+
+- [Sniff UART between two boards](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/sniff-uart-between-two-boards/)
+- [Auto-detect an unknown UART baud rate](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/detect-uart-baudrate-autobaud/)
+- [Bridge a UART console](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-uart-console/)
+- [Transfer files over UART with XMODEM](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/transfer-uart-xmodem-sd/)
+- [Use the UART AT command helper](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-uart-at-shell-modem/)
+- [Emulate a UART peripheral for firmware tests](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/emulate-uart-gps-device/)
+- [Auto-reply when UART text appears](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/auto-reply-uart-trigger-pattern/)
+- [Send repeated UART text with spam](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-uart-spam-pattern/)
+- [Read UART as raw hex bytes](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-uart-raw-hex-stream/)
+- [Probe a UART device with ping](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/probe-uart-device-with-ping/)
 
 ## 📝 Notes
 
@@ -48,7 +59,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
   - Inversion (for certain logic-level devices)
 - The custom instruction syntax (`['Hello' r:64]`) lets you build sequences of writes, delays, and reads manually.
 
----
 
 ## 📌 Example Usage
 
