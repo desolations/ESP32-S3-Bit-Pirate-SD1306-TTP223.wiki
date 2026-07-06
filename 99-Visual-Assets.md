@@ -109,6 +109,7 @@ https://github.com/user-attachments/assets/ab055961-8aa8-4d50-ba58-4e63e5a58af8
 <img width="800" alt="ESP32 Bit Pirate I2C" src="https://github.com/user-attachments/assets/f92cab9b-ddd9-451d-b342-9545b734bdd4" />
 <img width="800" alt="ESP32 Bit Pirate UART" src="https://github.com/user-attachments/assets/2559dec0-cf6a-43cd-bc46-1c9b60431c63" />
 <img width="800"alt="ESP32 Bit Pirate Wizard" src="https://github.com/user-attachments/assets/a5effa74-d1f6-4098-ae80-bd7e9ed7b6e7" />
+<img width="800" alt="ESP32 Bit Pirate web tools demo" src="https://github.com/user-attachments/assets/b0b8b9c8-2a0f-4752-b06b-85649a9e82b1" />
 
 
 </details>
