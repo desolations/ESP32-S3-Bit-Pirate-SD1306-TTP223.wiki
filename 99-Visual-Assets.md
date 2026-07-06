@@ -110,6 +110,9 @@ https://github.com/user-attachments/assets/ab055961-8aa8-4d50-ba58-4e63e5a58af8
 <img width="800" alt="ESP32 Bit Pirate UART" src="https://github.com/user-attachments/assets/2559dec0-cf6a-43cd-bc46-1c9b60431c63" />
 <img width="800"alt="ESP32 Bit Pirate Wizard" src="https://github.com/user-attachments/assets/a5effa74-d1f6-4098-ae80-bd7e9ed7b6e7" />
 <img width="800" alt="ESP32 Bit Pirate web tools demo" src="https://github.com/user-attachments/assets/b0b8b9c8-2a0f-4752-b06b-85649a9e82b1" />
+<img width="800" alt="pirate assistant" src="https://github.com/user-attachments/assets/a337d205-7c0d-423d-9c4f-9fde42a26144" />
+
+<img width="800" alt="bit pirate uart help" src="https://github.com/user-attachments/assets/47eaadd6-2642-4a3f-8df5-85d1a809acc0" />
 
 
 </details>
