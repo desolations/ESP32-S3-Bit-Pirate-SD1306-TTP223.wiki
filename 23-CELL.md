@@ -30,7 +30,6 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - [Send a USSD request from a modem](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-ussd-cellular-modem/)
 - [List SIM phonebook contacts](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/list-sim-phonebook-contacts/)
 - [Send an SMS from a cellular modem](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-sms-from-cellular-modem/)
-- [Use the UART AT command helper](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-uart-at-shell-modem/)
 
 ## 📝 Notes
 - All SIMCom 2G, 3G, and 4G modem modules supporting the standard AT interface should be compatible.
