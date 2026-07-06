@@ -3,7 +3,6 @@
 This mode enables **half-duplex UART** communication, where TX and RX share a single data line.  
 
 
----
 
 ## 🧩 Commands
 
@@ -13,7 +12,12 @@ This mode enables **half-duplex UART** communication, where TX and RX share a si
 | `config`              | Configure pin, baud rate, data bits, parity, stop bits, and inversion   |
 | `[0x01 D:10 r:255]`    | Execute custom instruction sequences using HDUART bytecode syntax       |
 
----
+
+## 🧪 Recipes
+
+- [Bridge a half-duplex UART console](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-half-duplex-uart/)
+- [Bridge a half-duplex UART bus](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/open-hduart-bridge-session/)
+- [Send a timed HDUART query](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-hduart-bytecode-query/)
 
 ## 📝 Notes
 
