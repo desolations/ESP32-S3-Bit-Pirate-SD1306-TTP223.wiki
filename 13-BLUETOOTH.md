@@ -2,7 +2,6 @@
 
 This mode enables various Bluetooth operations such as device scanning, pairing, spoofing, sending HID data (keyboard, mouse), and passive sniffing.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -25,7 +24,12 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `mouse click`           | Sends a single mouse left-click over BLE HID (requires `server` to be started)                          |
 | `reset`                 | Stops any active Bluetooth session and resets the Bluetooth subsystem       |
 
----
+## 🧪 Recipes
+
+- [Scan nearby Bluetooth devices](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/scan-bluetooth-devices/)
+- [Test BLE HID keyboard and mouse mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-ble-hid-server/)
+- [Start a BLE HID keyboard server](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/start-ble-hid-keyboard-server/)
+- [Use BLE mouse movement](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-ble-mouse-movement/)
 
 ## 📝 Notes
 
