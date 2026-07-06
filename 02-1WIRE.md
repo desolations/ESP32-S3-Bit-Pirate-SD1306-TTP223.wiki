@@ -58,7 +58,6 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 - Pull-up resistor is required on the **DQ** (IO) line.
 - <img width="381" height="383" alt="Pin-Configuration-of-DALLAS-DS2431" src="https://github.com/user-attachments/assets/36fc1787-11ee-4acb-8595-9795368b8739" />
 
----
 
 ## 📝 Notes
 
@@ -72,7 +71,7 @@ The **`eeprom`** command provides an interactive environment to explore, manage,
 - `ibutton` Operations on Rom ID for classic iButtons. Works with RW1990 tag (rewrittable)
 - The instruction syntax (`[0x... r:N]`) allows precise control of low-level communication, including bit-level reads, delays, and raw hex sequences.
 
----
+
 
 ## 📌 Example Usage
 
