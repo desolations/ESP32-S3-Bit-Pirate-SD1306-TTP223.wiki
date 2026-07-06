@@ -6,7 +6,6 @@ Supports all major chipsets via FastLED (WS2812, APA102, SK6812, etc.).
 
 ⚠️ Warning: Connecting too many LEDs may overload your USB port or damage your battery. Ensure you don't exceed the power limitations to avoid potential harm.
 
----
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.
@@ -24,7 +23,12 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `wave`                           | Display a wave-style sine animation                                      |
 | `setprotocol`                    | Select the LED protocol manually (WS2812, APA102, etc.)                  |
 | `config`                         | Configure LED pin, length and protocol                                   |
----
+
+## 🧪 Recipes
+
+- [Test an addressable LED strip](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/test-addressable-led-strip/)
+- [Configure an addressable LED strip](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/configure-addressable-led-strip/)
+- [Set one LED pixel by index](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/set-one-led-pixel-index/)
 
 ## 📝 Notes
 
