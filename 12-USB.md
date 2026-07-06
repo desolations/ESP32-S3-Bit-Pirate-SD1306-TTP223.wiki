@@ -24,6 +24,18 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 | `reset`                     | Resets the USB interface                                                     |
 | `config`                    | Sets the SPI pins used for the USB storage interface                         |
 
+## 🧪 Recipes
+
+- [Use USB HID keyboard and mouse mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-usb-hid-keyboard-mouse/)
+- [Expose an SD card as USB storage](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/usb-mass-storage-sd-card/)
+- [Read USB host descriptors](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/read-usb-host-descriptors/)
+- [Press a USB HID gamepad button](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/press-usb-hid-gamepad-button/)
+- [Send a USB system control action](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-usb-system-control-action/)
+- [Choose a dedicated USB adapter mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/choose-dedicated-usb-adapter-mode/)
+- [Use ESP32 as a USB-UART dongle](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-usb-uart-adapter/)
+- [Use the logic analyzer with PulseView](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-logic-analyzer-pulseview/)
+- [Use OpenOCD adapter mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-openocd-jtag-adapter/)
+- [Use the SubGHz Raw CDC adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-subghz-raw-cdc-adapter/)
 
 ## 📝 Notes
 
