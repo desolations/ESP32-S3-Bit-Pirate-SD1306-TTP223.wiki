@@ -45,7 +45,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - Keyboard and mouse actions follow standard HID protocol behavior.
 - **Bluetooth HID commands will not work unless `server` has been started** and a device is connected.
 
----
+
 
 ## 📌 Example Usage
 
