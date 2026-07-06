@@ -60,5 +60,8 @@ erase              # Erase user data (auth required on Classic)
 
 
 ## 🔧 Hardware
+
+- [PN532 NFC/RFID module](https://geo-tp.github.io/ESP32-Bit-Pirate/modules/pn532/) — RFID/NFC reader target.
+
 ![08240_3](https://github.com/user-attachments/assets/c6e77f70-fa5b-4735-97e3-5d52884202db)
 
