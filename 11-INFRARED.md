@@ -50,7 +50,6 @@ The `load` command uses infrared remote files from the [**Flipper IR DB**](https
    Use the file’s metadata (frequency, preset, protocol) to send the command.  
    If multiple commands are present, you can iterate and replay as needed.
 
----
 
 ## 📝 Notes
 
@@ -66,7 +65,6 @@ The `load` command uses infrared remote files from the [**Flipper IR DB**](https
 - `jam` prompts for mode, carrier frequency (khz), and transmission density before running.
 - See https://github.com/probonopd/irdb for a massive database of IR remotes (`device` `subdevice` `function`) to use with the `send` command
 
----
 
 ## 📌 Example Usage
 
