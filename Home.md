@@ -59,4 +59,4 @@
 [![Tutorial to start with the Bit Pirate](https://img.youtube.com/vi/v68XM6ulDfg/mqdefault.jpg)](https://www.youtube.com/watch?v=v68XM6ulDfg)
 
 
-If you create a tutorial video or article that could be useful to ESP32 Bit Pirate users, feel free to [open an issue](https://github.com/geo-tp/ESP32-Bit-Pirate/issues/new) and request that it be linked here.
+If you create a tutorial video that could be useful to ESP32 Bit Pirate users, feel free to [open an issue](https://github.com/geo-tp/ESP32-Bit-Pirate/issues/new) and request that it be linked here.
