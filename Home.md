@@ -60,3 +60,11 @@
 
 
 If you create a tutorial video that could be useful to ESP32 Bit Pirate users, feel free to [open an issue](https://github.com/geo-tp/ESP32-Bit-Pirate/issues/new) and request that it be linked here.
+
+## Project Supporters
+
+ESP32 Bit Pirate is proudly supported by these manufacturers and partners:
+
+| [M5Stack](https://m5stack.com/) | [Seeed Studio](https://www.seeedstudio.com/) | [Heltec Automation](https://heltec.org/) | [PCBWay](https://www.pcbway.com/) | [LILYGO](https://lilygo.cc/) |
+|:---:|:---:|:---:|:---:|:---:|
+| [![M5Stack logo](https://github.com/m5stack.png?size=120)](https://m5stack.com/) | [![Seeed Studio logo](https://github.com/Seeed-Studio.png?size=120)](https://www.seeedstudio.com/) | [![Heltec Automation logo](https://github.com/HelTecAutomation.png?size=120)](https://heltec.org/) | [![PCBWay logo](https://github.com/PCBWay.png?size=120)](https://www.pcbway.com/) | [![LILYGO logo](https://github.com/Xinyuan-LilyGO.png?size=120)](https://lilygo.cc/) |
