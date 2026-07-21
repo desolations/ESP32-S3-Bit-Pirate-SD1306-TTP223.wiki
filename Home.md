@@ -57,3 +57,6 @@
 
 [![Video showing how to use Bit Pirate in UART MODE](https://img.youtube.com/vi/NBTONYLY584/mqdefault.jpg)](https://www.youtube.com/watch?v=NBTONYLY584)
 [![Tutorial to start with the Bit Pirate](https://img.youtube.com/vi/v68XM6ulDfg/mqdefault.jpg)](https://www.youtube.com/watch?v=v68XM6ulDfg)
+
+
+If you create a video that could be useful to ESP32 Bit Pirate users, feel free to [open an issue](https://github.com/geo-tp/ESP32-Bit-Pirate/issues/new) and request that it be linked here.
