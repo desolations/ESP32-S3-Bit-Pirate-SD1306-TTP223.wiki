@@ -54,3 +54,6 @@
 ## Media
 
 - [99-Visual Assets](99-Visual-Assets)
+
+[![ESP32 Bit Pirate video](https://img.youtube.com/vi/NBTONYLY584/mqdefault.jpg)](https://www.youtube.com/watch?v=NBTONYLY584)
+
