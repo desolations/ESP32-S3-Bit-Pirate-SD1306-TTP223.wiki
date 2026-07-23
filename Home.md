@@ -44,6 +44,7 @@
 - [99-Pirate Assistant](99-Assistant)
 - [99-USB Adapters](99-Adapters)
 - [99-Devices Pinout](99-Pinout)
+- [99-Visual Assets](99-Visual-Assets)
 
 
 ## Contribute
@@ -52,8 +53,6 @@
 - [99-How To Contribute](99-Contribute)
 
 ## Media
-
-- [99-Visual Assets](99-Visual-Assets)
 
 [![Video showing how to use Bit Pirate in UART MODE](https://img.youtube.com/vi/NBTONYLY584/mqdefault.jpg)](https://www.youtube.com/watch?v=NBTONYLY584)
 [![Tutorial to start with the Bit Pirate](https://img.youtube.com/vi/v68XM6ulDfg/mqdefault.jpg)](https://www.youtube.com/watch?v=v68XM6ulDfg)
