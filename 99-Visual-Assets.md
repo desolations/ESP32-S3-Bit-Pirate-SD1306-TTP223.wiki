@@ -18,6 +18,7 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a27016e8-ab92-4fca-8e2c-cd4deec3dbea" />
 <img width="900" alt="mediaimg" src="https://github.com/user-attachments/assets/eeb0fb7c-4d98-4331-a48c-a22ec26514ef" />
 
+### For PCB : [libraries.zip](https://github.com/user-attachments/files/30353013/libraries.zip)
 
 
 
