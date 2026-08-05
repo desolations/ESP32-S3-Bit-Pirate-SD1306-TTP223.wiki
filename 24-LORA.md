@@ -36,6 +36,16 @@ Command | Description
 * Jamming can interfere with legitimate radio communications. Use only in controlled test environments.
 * Always use an antenna suitable for the selected frequency.
 
+## 🧪 Recipes
+
+* [Wire an SX1262 LoRa module](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/wire-sx1262-lora-module/)
+* [Configure an SX1262 LoRa profile](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/configure-sx1262-lora-radio/)
+* [Receive a LoRa packet with SX1262](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/receive-lora-packet-sx1262/)
+* [Send a LoRa packet with SX1262](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/send-lora-packet-sx1262/)
+* [Scan LoRa frequency activity with SX1262](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/scan-lora-frequency-sx1262/)
+* [Record and load a LoRa packet](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/record-load-lora-packet-sx1262/)
+
+
 
 ## ⚙️ `config`
 
