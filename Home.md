@@ -31,8 +31,9 @@
 - [21-RF24](21-RF24)
 - [22-FM](22-FM)
 - [23-CELL](23-CELL)
+- [24-LORA](24-LORA)
 - [24-EXPANDER](24-EXPANDER)
-- [25-LORA](25-LORA)
+- [25-EXPANDER](25-EXPANDER)
 - [99-General Commands](99-General)
 
 ## Other Resources
