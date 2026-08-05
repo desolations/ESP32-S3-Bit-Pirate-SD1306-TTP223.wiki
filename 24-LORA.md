@@ -79,10 +79,6 @@ Default profile: **868 MHz, 125 kHz bandwidth, SF9, CR 4/7, 14 dBm**.
 
 
 ## 🔧 Hardware
+- [Sx1262 LoRa Module](https://geo-tp.github.io/ESP32-Bit-Pirate/modules/sx1262/)
 
-LoRa mode requires an **SX1262** transceiver, either integrated into the board or connected as an external SPI module.
-
-The SX1262 uses SPI together with **RESET**, **BUSY** and **DIO1** control lines.
-
-> ⚠️ Voltage Warning: Devices should only operate at 3.3V or 5V.
-> Do not connect peripherals using other voltage levels — doing so may damage your ESP32.
+<img width="400" alt="SX1262 lora module" src="https://github.com/user-attachments/assets/816ecbed-334d-43f1-b2bb-383dd79ed480" />
