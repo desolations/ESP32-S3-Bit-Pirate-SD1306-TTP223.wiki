@@ -32,7 +32,6 @@
 - [22-FM](22-FM)
 - [23-CELL](23-CELL)
 - [24-LORA](24-LORA)
-- [24-EXPANDER](24-EXPANDER)
 - [25-EXPANDER](25-EXPANDER)
 - [99-General Commands](99-General)
 
