@@ -34,7 +34,7 @@
 - [24-EXPANDER](24-EXPANDER)
 - [25-LORA](24-LORA)
 - [25-General Commands](25-General)
-- [99-General Commands](25-General)
+- [99-General Commands](99-General)
 ## Other Resources
 
 - [99-Connect to Serial](99-Serial)
