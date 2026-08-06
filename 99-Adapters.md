@@ -38,7 +38,7 @@ Some adapter modes can also be used directly from a web browser through the [ESP
 - [OpenOCD Bus Pirate adapter](#openocd-bus-pirate-adapter)
 - [USB IR Toy / LIRC adapter](#usb-ir-toy--lirc-adapter)
 - [SubGHz Raw CDC CC1101 adapter](#subghz-raw-cdc-cc1101-adapter)
-- [BPIO2 adapter](#bpio2-adapter)
+- [BPIO2 GPIO/I2C/SPI adapter](#bpio2-gpio--i2c--spi-adapter)
 
 ## USB-UART adapter
 
