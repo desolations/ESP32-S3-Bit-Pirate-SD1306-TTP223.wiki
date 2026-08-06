@@ -38,6 +38,7 @@ Some adapter modes can also be used directly from a web browser through the [ESP
 - [OpenOCD Bus Pirate adapter](#openocd-bus-pirate-adapter)
 - [USB IR Toy / LIRC adapter](#usb-ir-toy--lirc-adapter)
 - [SubGHz Raw CDC CC1101 adapter](#subghz-raw-cdc-cc1101-adapter)
+- [BPIO2 adapter](#bpio2-adapter)
 
 ## USB-UART adapter
 
@@ -499,3 +500,99 @@ One line script to wait and receive timings for testing RX (replace ttyACM0 and 
 ```bash
 PORT=/dev/ttyACM0 FREQ=433.92 python3 -c "import os,time,serial; p=os.environ.get('PORT','/dev/ttyACM0'); f=os.environ.get('FREQ','433.92'); s=serial.Serial(p,115200,timeout=0.2); time.sleep(0.3); s.reset_input_buffer(); s.write(f'F{f}\nX21\n'.encode()); print(f'Start listening on {p} @ {f} MHz (Ctrl+C to stop)'); exec('while True:\n b=s.readline()\n if b: print(b.decode(errors=\"ignore\").rstrip())')"
 ```
+
+## BPIO2 GPIO / I2C / SPI adapter
+
+### Description
+
+The BPIO2 adapter exposes eight ESP32 GPIOs over USB CDC using the BPIO2 binary protocol.
+
+It provides a host-controlled interface for direct GPIO access and for I2C and SPI transactions. Unlike the normal interactive CLI, BPIO2 is designed for software and browser tools that need structured, repeatable control of the hardware.
+
+The adapter supports three modes:
+
+- `HiZ` — all eight IOs are available as general-purpose GPIOs.
+- `I2C` — IO1 and IO2 are reserved for SCL and SDA.
+- `SPI` — IO0 to IO3 are reserved for CS, SCK, MOSI and MISO.
+
+### What it is useful for
+
+- Controlling and monitoring GPIOs from a computer.
+- Scanning an I2C bus.
+- Reading and writing I2C registers or devices.
+- Sending and receiving SPI data.
+- Testing SPI peripherals with configurable mode, bit order and clock speed.
+- Building repeatable GPIO / I2C / SPI test sequences.
+- Automating hardware tests from the browser or Python.
+- Using ESP32 Bit Pirate as a generic BPIO2-compatible hardware interface.
+
+### Compatible tools
+
+- [Web BPIO2 GPIO, I2C and SPI Controller](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/bpio2/)
+- [ESP32 Bit Pirate Python Scripting Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/python-lab/)
+- Software implementing the BPIO2 protocol
+
+### Wiring
+
+The eight IO pins are selected when enabling the adapter.
+
+Generic GPIO mapping:
+
+| BPIO2 pin | Function |
+|---|---|
+| IO0 | GPIO / SPI CS |
+| IO1 | GPIO / SPI SCK / I2C SCL |
+| IO2 | GPIO / SPI MOSI / I2C SDA |
+| IO3 | GPIO / SPI MISO |
+| IO4 | GPIO |
+| IO5 | GPIO |
+| IO6 | GPIO |
+| IO7 | GPIO |
+| GND | Target GND |
+
+SPI mapping:
+
+| BPIO2 pin | SPI signal |
+|---|---|
+| IO0 | CS |
+| IO1 | SCK |
+| IO2 | MOSI |
+| IO3 | MISO |
+
+I2C mapping:
+
+| BPIO2 pin | I2C signal |
+|---|---|
+| IO1 | SCL |
+| IO2 | SDA |
+
+### Capabilities
+
+#### GPIO
+
+Each available IO can be configured as input (`HiZ`) or output and read or driven HIGH/LOW.
+
+In SPI or I2C mode, pins reserved by the active bus are controlled by the protocol engine while the remaining IOs stay available as auxiliary GPIOs.
+
+#### I2C
+
+The adapter supports configurable I2C clock speeds and combined write/read transactions, including the common register-read pattern.
+
+The Web BPIO2 controller provides:
+
+- I2C bus scanning.
+- 7-bit address transactions.
+- Write bytes.
+- Read bytes.
+- Combined register write/read operations.
+
+#### SPI
+
+SPI supports:
+
+- Modes 0, 1, 2 and 3.
+- MSB-first or LSB-first transfers.
+- Configurable CS idle level.
+- Half-duplex and full-duplex transfers.
+- Preset or custom clock speeds up to 40 MHz.
+- 8-bit transfers.
