@@ -70,11 +70,12 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 <img width="800" alt="Wizard running on ESP32 Bit Pirate" src="https://github.com/user-attachments/assets/94a4f116-ffa8-4193-a435-55d36af2a302" />
 
 <img width="800" alt="Pirate assistant on mobile" src="https://github.com/user-attachments/assets/6da93508-608e-4777-b8a8-0112428da6d3" />
-
+<img width="800" alt="Lora Mode on the Bit Pirate Web UI for mobile" src="https://github.com/user-attachments/assets/d1bf7ca0-0ade-41f0-9a3f-b43336d66eab" />
 
 <img width="800" alt="The ESP32 Bit Pirate Scripting Lab" src="https://github.com/user-attachments/assets/ea227a71-02b9-454d-94a3-7b6cef817edb" />
 
 <img width="800" alt="The Web SPI Flash Programmer" src="https://github.com/user-attachments/assets/9a4e8729-47fb-434e-a15c-60dab71f66a7" />
+
 
 
 </details>
