@@ -52,6 +52,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 ![IMG_2290 Copy Copysmal](https://github.com/user-attachments/assets/139631dd-9d3f-42ce-8c89-f9fc8a6f54aa)
 ![IMG_20260228_170357345_s](https://github.com/user-attachments/assets/1177da99-4804-4815-a00a-e7caefec1bad)
 
+<img width="800" alt="Heltec T190 board with Bit Pirate logo on screen" src="https://github.com/user-attachments/assets/95b1bbb6-b955-4d39-b26f-9ccf31e8fad9" />
+<img width="800" alt="Heltec T190 board with LoRa activity waterfall" src="https://github.com/user-attachments/assets/46513410-b1e5-426f-bfe7-f93bba588965" />
+
 
 </details>
 
