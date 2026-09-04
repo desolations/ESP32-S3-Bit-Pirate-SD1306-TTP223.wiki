@@ -8,7 +8,7 @@ https://github.com/geo-tp/ESP32-Bus-Expander
 The **EXPANDER mode** allows the Bit Pirate to communicate with an external **ESP32 Bus Expander** device.
 
 
-The expander acts as a **radio coprocessor**, extending the capabilities of the main Bit Pirate firmware, notably by **adding 5 GHz Wi-Fi support**.
+The expander acts as a **radio coprocessor**, extending the capabilities of the main Bit Pirate firmware, notably by **adding 5 GHz Wi-Fi and Zigbee support**.
 
 
 
