@@ -1,6 +1,6 @@
 # Serial Connection Guide
 
-This guide explains how to connect to the ESP32 Bus Pirate using a serial terminal on your computer.  
+This guide explains how to connect to the ESP32 Bit Pirate using a serial terminal on your computer.  
 Whether you're using Windows, macOS, or Linux, several tools are available to open a serial port and interact with the CLI.
 
 ---
@@ -118,5 +118,5 @@ If you're using M5Burner, plug in the device while M5Burner is open — the USB 
 
 - Make sure to select the correct serial port (e.g. `COM3`, `/dev/ttyUSB0` `/dev/ttyACMO`, or `/dev/tty.usbserial-*`).
 - Use **115200 baud rate**, 8 data bits, no parity, 1 stop bit.
-- If you don’t see the welcome message, **send any key** to “wake” the Bus Pirate and trigger the banner.
+- If you don’t see the welcome message, **send any key** to “wake” the Bit Pirate and trigger the banner.
 
